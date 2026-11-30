@@ -1,0 +1,26 @@
+%% Illustration uniquement : routes, payloads et durées fictifs, sans mesure du projet.
+flowchart TB
+    subgraph APRES["APRÈS · RÉPONSE ALLÉGÉE"]
+        direction TB
+        D["GET /companies/lite"]
+        E["<div style='text-align:left;font-family:monospace;white-space:pre;width:360px;line-height:1.5'>[<br/>  {<br/>    id: 42,<br/>    nom: 'Entreprise A'<br/>  }<br/>]</div>"]
+        F["Chargement de la liste<br/><b>400 ms</b>"]
+        D --> E --> F
+    end
+
+    subgraph AVANT["AVANT · RÉPONSE COMPLÈTE"]
+        direction TB
+        A["GET /companies"]
+        B["<div style='text-align:left;font-family:monospace;white-space:pre;width:360px;line-height:1.5'>[<br/>  {<br/>    id: 42,<br/>    nom: 'Entreprise A',<br/>    image: 'logo.png',<br/>    sites: [{<br/>      contacts: [...],<br/>      documents: [...]<br/>    }]<br/>  }<br/>]</div>"]
+        C["Chargement de la liste<br/><b>3 200 ms</b>"]
+        A --> B --> C
+    end
+
+    classDef endpoint fill:#f8fafc,stroke:#94a3b8,color:#0f172a,font-family:monospace;
+    classDef heavy fill:#fff1f2,stroke:#e11d48,color:#881337;
+    classDef lite fill:#ecfdf5,stroke:#059669,color:#064e3b;
+    class A,D endpoint;
+    class B,C heavy;
+    class E,F lite;
+    style AVANT fill:#ffffff,stroke:#e2e8f0
+    style APRES fill:#ffffff,stroke:#e2e8f0

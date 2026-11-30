@@ -5,9 +5,23 @@ type RelatedItem = {
   href?: string;
 };
 
+export type SkillIllustration = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  caption: string;
+};
+
 type SkillStory = {
   title: string;
   paragraphs: string[];
+  illustration?: SkillIllustration;
+  resultImages?: SkillIllustration[];
+  resultCarousel?: {
+    title: string;
+    images: SkillIllustration[];
+  };
   result?: string;
   valueAdded?: string;
   relatedItems?: RelatedItem[];

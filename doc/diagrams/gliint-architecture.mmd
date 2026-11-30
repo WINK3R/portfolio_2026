@@ -1,0 +1,35 @@
+%% Vue simplifiée des responsabilités, sans reprendre des noms de classes.
+flowchart TB
+    UI["Interface Next.js<br/>Éditeur et tuiles de contenu"]
+
+    subgraph SERVEUR["Côté serveur"]
+        CTRL["Contrôleurs<br/>Reçoivent les requêtes"]
+        SERVICE["Services<br/>Logique métier et coordination"]
+        REPO["Repositories<br/>Lecture et écriture des données"]
+        CONTRACT["Interface fournisseur<br/>Opérations attendues<br/>et format de retour commun"]
+        CTRL --> SERVICE
+        SERVICE --> REPO
+        SERVICE -->|utilise| CONTRACT
+    end
+
+    subgraph FOURNISSEURS["Fournisseurs de données"]
+        SCRAPING["Adaptateur de scraping<br/>Première version<br/>Adapte la réponse au format commun"]
+        OFFICIAL["Adaptateur d'API officielle<br/>Après obtention des accès<br/>Adapte la réponse au format commun"]
+    end
+
+    DB[("Supabase<br/>Profils, liens et paramètres")]
+    SCRAPING_API["API de scraping"]
+    OFFICIAL_API["API officielles"]
+
+    UI --> CTRL
+    REPO --> DB
+    SCRAPING -.->|implémente| CONTRACT
+    OFFICIAL -.->|implémente| CONTRACT
+    SCRAPING --> SCRAPING_API
+    OFFICIAL --> OFFICIAL_API
+
+    classDef default fill:#ffffff,stroke:#94a3b8,color:#172033;
+    classDef contract fill:#eff6ff,stroke:#64748b,color:#172033;
+    class CONTRACT contract;
+    style SERVEUR fill:#f8fafc,stroke:#cbd5e1
+    style FOURNISSEURS fill:#f8fafc,stroke:#cbd5e1
