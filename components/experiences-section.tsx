@@ -93,11 +93,11 @@ export const experiences: Experience[] = [
       src: "/images/experiences/inrae-logo.png",
       alt: "Logo INRAE",
     },
-    status: "Expérience projet",
+    status: "Projet puis CDD",
     responsibility: "Conception et développement",
     missions:
-      "Développement d'un serious game autour de la santé des jeunes et de leur alimentation, avec une attention portée à la pédagogie, au parcours utilisateur et à la clarté des interactions. J'ai ensuite été embauché pendant 2 mois pour réaliser la version mobile en Flutter.",
-    duration: "3 mois",
+      "Pendant trois mois, j'ai participé au développement d'un serious game autour de la santé des jeunes et de leur alimentation, avec une attention portée à la pédagogie, au parcours utilisateur et à la clarté des interactions. J'ai ensuite été recruté en CDD pour deux mois supplémentaires afin de réaliser la version mobile en Flutter, soit cinq mois d'expérience au total.",
+    duration: "3 mois + 2 mois de CDD",
     image: "/images/experiences/inrae-banner.jpg",
     taskBadges: ["Déploiement", "Conception", "Maquettage", "Flutter"],
     skillLinks: [

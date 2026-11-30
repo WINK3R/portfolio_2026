@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { NavigationBar } from "@/components/navigation-bar";
 import { SkillIcon } from "@/components/skill-icon";
 import { SkillRating } from "@/components/skill-rating";
+import { SkillScreenshotsCarousel } from "@/components/skill-screenshots-carousel";
 import {
   Collapsible,
   CollapsibleContent,
@@ -159,6 +160,30 @@ export default async function SkillDetailPage({ params }: SkillPageProps) {
                         ))}
                       </div>
 
+                      {story.illustration ? (
+                        <figure className="mt-8">
+                          <a
+                            href={story.illustration.src}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Ouvrir le schéma en grand dans un nouvel onglet"
+                            className="block overflow-hidden rounded-2xl border border-black/10 bg-white transition hover:border-black/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                          >
+                            <Image
+                              src={story.illustration.src}
+                              alt={story.illustration.alt}
+                              width={story.illustration.width}
+                              height={story.illustration.height}
+                              unoptimized
+                              className="h-auto w-full"
+                            />
+                          </a>
+                          <figcaption className="mt-3 text-sm leading-6 text-black/55">
+                            {story.illustration.caption}
+                          </figcaption>
+                        </figure>
+                      ) : null}
+
                       {story.result || story.valueAdded ? (
                         <div className="mt-6 space-y-4">
                           {story.result ? (
@@ -169,6 +194,39 @@ export default async function SkillDetailPage({ params }: SkillPageProps) {
                               <p className="mt-3 text-justify text-base leading-7 text-black/70">
                                 {story.result}
                               </p>
+                              {story.resultCarousel ? (
+                                <SkillScreenshotsCarousel
+                                  title={story.resultCarousel.title}
+                                  images={story.resultCarousel.images}
+                                />
+                              ) : null}
+                              {story.resultImages?.length ? (
+                                <div className="mt-6 space-y-7">
+                                  {story.resultImages.map((illustration) => (
+                                    <figure key={illustration.src}>
+                                      <a
+                                        href={illustration.src}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`Ouvrir en grand : ${illustration.alt}`}
+                                        className="block overflow-hidden rounded-xl border border-black/10 bg-white transition hover:border-black/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                                      >
+                                        <Image
+                                          src={illustration.src}
+                                          alt={illustration.alt}
+                                          width={illustration.width}
+                                          height={illustration.height}
+                                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 900px"
+                                          className="h-auto w-full"
+                                        />
+                                      </a>
+                                      <figcaption className="mt-3 text-sm leading-6 text-black/55">
+                                        {illustration.caption}
+                                      </figcaption>
+                                    </figure>
+                                  ))}
+                                </div>
+                              ) : null}
                             </div>
                           ) : null}
                           {story.valueAdded ? (

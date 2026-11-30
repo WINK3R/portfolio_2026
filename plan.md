@@ -1,5 +1,29 @@
 # Plan
 
+1. Simplifier le schéma Mermaid de l'architecture de Gliint autour des responsabilités décrites dans l'anecdote.
+2. L'exporter en image et l'ajouter à la deuxième anecdote d'architecture logicielle.
+3. Vérifier la lisibilité, les dimensions et l'affichage dans la page.
+
+## Historique precedent
+
+1. Ajouter les six captures de PMT Project aux ressources du portfolio.
+2. Les présenter dans un carrousel au niveau du résultat de l'anecdote Kanban de la compétence back-end, avec légendes et ouverture en grand.
+3. Vérifier la navigation, le défilement sur mobile et la compilation.
+
+## Historique precedent
+
+1. Ajouter les trois visuels Cikaba fournis dans les ressources de la compétence front-end.
+2. Relier le récit et le résultat aux vues de workflow, d'entreprise et d'action, avec des légendes précises.
+3. Afficher ces visuels dans le résultat de l'anecdote, puis vérifier leur chargement et le rendu sur ordinateur et mobile.
+
+## Historique precedent
+
+1. Exporter le schéma Mermaid de la liste d'entreprises en image, avec les routes, payloads et durées explicitement présentés comme fictifs.
+2. Ajouter cette illustration et sa légende à l'anecdote Cikaba de la compétence back-end.
+3. Vérifier l'image, son affichage sur la page et les contrôles du projet.
+
+## Historique precedent
+
 1. Réécrire la fiche SFHelper autour du besoin personnel de planifier des usines Satisfactory avant leur construction dans le jeu.
 2. Détailler la modélisation des recettes, la propagation des besoins et le traitement des recettes alternatives.
 3. Ajouter des anecdotes sur les dépendances circulaires, les arrondis de machines et la lisibilité des résultats.

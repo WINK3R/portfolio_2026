@@ -7,7 +7,7 @@ import Logo from "@/public/icons/logo.svg"
 const navItems = [
   { name: "À propos", href: "/about" },
   { name: "Compétences", href: "/#skills" },
-  { name: "Projets", href: "/projects" },
+  { name: "Réalisations", href: "/projects" },
   { name: "Parcours", href: "/#parcours" },
 ];
 

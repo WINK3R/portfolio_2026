@@ -13,7 +13,7 @@ export default function ProjectsPage() {
             Réalisations
           </p>
           <h1 className="mt-4 text-3xl font-semibold tracking-[-0.06em] text-black sm:text-5xl lg:text-6xl">
-            Mes projets
+            Mes réalisations
           </h1>
           <p className="mt-5 text-lg leading-8 text-black/60">
             Cinq réalisations regroupées sur une page commune, avec un accès

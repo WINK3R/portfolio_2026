@@ -56,7 +56,7 @@
               "3. Construire des composants cohérents et réutilisables dans Vue.js",
               "Une fois les éléments graphiques définis, j'ai travaillé sur leur intégration dans l'application Vue.js. L'un des objectifs était de disposer de composants pouvant être exploités dans différents contextes, sans devoir recréer à chaque fois leur structure ou leurs styles.",
               "Cette logique est particulièrement importante pour des éléments comme les champs de saisie, les listes déroulantes ou les fenêtres modales, qui apparaissent régulièrement dans les interfaces professionnelles. Le principe consiste à distinguer ce qui relève de l'identité commune du composant de ce qui dépend de son utilisation.",
-              "Par exemple, un champ de saisie peut être utilisé pour renseigner des informations différentes tout en conservant les mêmes règles de présentation. De la même manière, une fenêtre modale peut présenter des contenus variables tout en respectant un fonctionnement et une organisation visuelle communs.",
+              "Les vues de workflow, d'entreprise et d'action illustrent cette démarche. Elles reprennent une même structure de panneau latéral : les actions principales sont placées en haut, puis les informations sont réparties dans des sections. Le contenu reste propre à chaque fonctionnalité, mais les boutons, les champs, les statuts et les espacements suivent des règles communes. Dans le workflow, les réponses aux formulaires sont regroupées par pages repliables. Dans la fiche entreprise, les informations générales, les contacts liés et l'historique des statuts disposent chacun de leur section. La fiche action reprend cette organisation pour présenter les dates, les responsables et les commentaires.",
               "Cette réflexion m'a amené à considérer les composants non plus comme de simples éléments graphiques, mais comme des briques fonctionnelles qui participent à l'architecture globale de l'application.",
               "L'intérêt de cette approche est de faciliter les évolutions futures. Lorsqu'une modification graphique est nécessaire, elle peut être réalisée au niveau du composant commun plutôt que d'être répétée dans chaque écran concerné. Elle contribue également à limiter les différences visuelles entre plusieurs fonctionnalités et à maintenir une expérience utilisateur plus homogène.",
               "4. Préserver les fonctionnalités existantes et limiter les régressions",
@@ -77,7 +77,30 @@
               "La seconde difficulté concernait la hiérarchie visuelle des interfaces présentant une quantité importante d'informations. Dans le dashboard de visualisation des passages de sécurité, l'enjeu était de conserver les informations utiles tout en améliorant la clarté de leur présentation.",
               "Le recours aux maquettes Figma, aux variables du design system et à des composants visuellement homogènes m'a permis de disposer de règles communes pour guider les choix d'intégration. Ces difficultés m'ont appris qu'un développement front-end de qualité doit trouver un équilibre entre amélioration graphique, maintien des fonctionnalités et maîtrise de la complexité."
             ],
-            "result": "Le travail réalisé a contribué à améliorer la cohérence visuelle de la plateforme Cikaba, avec des composants présentant un style plus homogène, plus professionnel et davantage aligné sur les maquettes. La réutilisation d'éléments communs participe également à une meilleure organisation du code et permet de limiter la multiplication de composants présentant des différences inutiles. Le dashboard principal de visualisation des passages de sécurité constitue un exemple concret de cette démarche. Le travail effectué sur cette interface illustre ma capacité à intervenir sur un produit métier existant, en tenant compte à la fois de sa présentation, de la densité des informations affichées et de ses contraintes fonctionnelles. Au-delà des améliorations visuelles, cette expérience m'a permis de progresser dans ma compréhension de l'architecture front-end et dans ma manière d'aborder les évolutions d'une application professionnelle.",
+            "result": "Le résultat se traduit par une organisation commune entre plusieurs interfaces métier de Cikaba. Les trois visuels ci-dessous montrent comment les vues de workflow, d'entreprise et d'action reprennent un panneau latéral, une barre d'actions et des sections clairement identifiées. Les composants conservent une présentation cohérente tout en accueillant des contenus différents : progression et réponses aux formulaires pour un workflow, coordonnées et historique pour une entreprise, dates et responsables pour une action. Ces vues rendent concrète la démarche de réutilisation décrite dans cette anecdote : les informations propres à chaque fonctionnalité s'inscrivent dans un cadre visuel commun, avec des repères qui se retrouvent d'un écran à l'autre.",
+            "resultImages": [
+              {
+                "src": "/images/competences/front-end/cikaba-workflow.png",
+                "alt": "Vue Cikaba d'un workflow avec un panneau latéral présentant sa progression et les réponses aux formulaires regroupées par pages.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Workflow : la progression reste visible en haut du panneau et les réponses aux formulaires sont regroupées dans des sections repliables. Cliquer sur le visuel pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/front-end/cikaba-company.png",
+                "alt": "Vue Cikaba d'une fiche entreprise avec ses champs de saisie, ses contacts liés et l'historique de ses statuts dans un panneau latéral.",
+                "width": 3840,
+                "height": 2160,
+                "caption": "Entreprise : les informations générales, les contacts et l'historique sont répartis en sections dans un panneau qui reprend les mêmes règles de présentation. Cliquer sur le visuel pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/front-end/cikaba-action.png",
+                "alt": "Vue Cikaba d'une action avec les boutons principaux en haut et des sections pour les informations générales, les dates, les responsables et les commentaires.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Action : les boutons principaux sont regroupés en haut, puis les dates, les responsables et les commentaires suivent la même organisation visuelle. Cliquer sur le visuel pour l'agrandir."
+              }
+            ],
             "valueAdded": "Ma principale valeur ajoutée a été de contribuer à une approche plus cohérente du développement des interfaces, en faisant le lien entre les maquettes Figma et leur implémentation technique dans Vue.js. Je ne me suis pas limité à intégrer des éléments graphiques de manière isolée. J'ai cherché à construire des composants pouvant être réutilisés, tout en respectant l'identité visuelle du produit et les contraintes des fonctionnalités existantes. Cette démarche montre ma capacité à exploiter un design system, à adapter des bibliothèques de composants et à prendre en compte les problématiques de maintenabilité propres à un projet professionnel. Elle illustre également ma capacité à travailler sur des interfaces métier complexes, où l'amélioration de l'apparence ne doit pas se faire au détriment de la lisibilité ou du fonctionnement de l'application. Enfin, cette expérience a renforcé ma conviction qu'un bon développeur front-end doit être capable de dépasser la simple réalisation d'écrans pour participer à la construction d'une interface cohérente, évolutive et durable.",
             "relatedItems": [
               {
@@ -204,25 +227,70 @@
       "proof": {
         "intro": [
           "Mes compétences en back-end se sont principalement construites à travers les projets réalisés pendant mon parcours de formation, mais également grâce à certaines interventions effectuées dans mon entreprise Cikaba.",
-          "Contrairement au front-end, que je pratique quotidiennement, le back-end reste une compétence que j'utilise de manière plus ponctuelle dans mon activité professionnelle. J'ai néanmoins eu l'occasion de modifier des API existantes et d'intervenir sur des tâches full-stack, ce qui m'a permis de mieux comprendre les interactions entre l'interface utilisateur et la logique serveur.",
+          "Contrairement au front-end, que je pratique quotidiennement, le back-end reste une compétence que j'utilise de manière plus ponctuelle dans mon activité professionnelle. Chez Cikaba, j'ai notamment conçu une nouvelle route d'API pour accélérer le chargement d'une liste d'entreprises. Cette intervention m'a permis de travailler sur le format des données renvoyées par le serveur et sur ses conséquences directes pour l'affichage dans l'interface.",
           "L'un des projets les plus représentatifs de cette compétence est un outil de gestion de tickets sous forme de tableau Kanban, que j'ai entièrement développé seul pendant mon mastère. Ce projet m'a demandé de prendre en charge plusieurs aspects du développement back-end, de la gestion des données jusqu'aux droits d'accès des utilisateurs."
         ],
         "stories": [
           {
-            "title": "Développer le back-end complet d'un outil de gestion de tickets",
+            "title": "Développer le back-end de PMT Project, un outil de gestion de tickets",
             "paragraphs": [
-              "Pendant mon mastère à l'ISCOD, j'ai réalisé un projet consistant à développer une application de gestion de tickets organisée autour d'un tableau Kanban. L'objectif était de permettre à plusieurs utilisateurs de travailler dans un même espace, de créer des tickets, de les organiser dans différentes colonnes et de suivre leur avancement.",
+              "Pendant mon mastère à l'ISCOD, j'ai développé PMT Project, une application de gestion de tickets organisée autour d'un tableau Kanban. L'objectif était de permettre à plusieurs utilisateurs de travailler dans un même espace, de créer des tickets, de les organiser dans différentes colonnes et de suivre leur avancement.",
               "J'ai réalisé ce projet en autonomie, ce qui m'a amené à prendre en charge aussi bien la partie front-end que le back-end. Pour cette dernière, j'ai utilisé Spring Boot avec une base de données PostgreSQL, ainsi qu'un système d'authentification reposant sur des tokens.",
-              "La première partie du travail a consisté à développer les API nécessaires au fonctionnement de l'application. Il fallait notamment permettre la création et la gestion des tickets, leur organisation dans les différentes colonnes du tableau et leur déplacement grâce à un système de glisser-déposer.",
-              "Même si le déplacement d'un ticket paraît simple depuis l'interface, il implique également une logique côté serveur. L'application doit pouvoir prendre en compte les modifications réalisées par l'utilisateur et les enregistrer pour que l'organisation du tableau reste cohérente.",
-              "J'ai également développé un système d'invitation par e-mail afin de permettre à plusieurs personnes de rejoindre un espace de travail. Cette fonctionnalité apportait une dimension collaborative au projet, mais elle m'a surtout amené à réfléchir à la manière de gérer les différents utilisateurs et leurs autorisations.",
-              "La principale difficulté que j'ai rencontrée concernait justement la gestion fine des permissions.",
-              "Il ne suffisait pas de vérifier qu'un utilisateur était connecté. Il fallait également déterminer les ressources auxquelles il pouvait accéder et les actions qu'il était autorisé à effectuer.",
-              "Cette distinction m'a demandé un travail de réflexion supplémentaire, car certaines opérations devaient être accessibles à des utilisateurs précis, tandis que d'autres devaient être limitées selon leurs permissions.",
-              "J'ai donc dû intégrer cette logique dans le fonctionnement des API, afin que les autorisations ne reposent pas uniquement sur ce que l'interface permettait d'afficher ou de masquer. Ce projet m'a notamment permis de mieux comprendre qu'une restriction visible côté front-end ne remplace pas une vérification réalisée côté serveur.",
-              "Avec le recul, c'est cette partie du développement qui m'a le plus apporté. Elle m'a obligé à réfléchir au fonctionnement de l'application dans son ensemble, et pas seulement à développer les différentes fonctionnalités les unes après les autres."
+              "J'ai développé les API permettant de créer et de modifier les tickets, de les organiser en colonnes et de les déplacer par glisser-déposer. J'ai également mis en place un système d'invitation par e-mail pour permettre à plusieurs personnes de rejoindre un même espace de travail. Cette dimension collaborative m'a demandé de réfléchir aux droits de chaque utilisateur sur les ressources de l'application.",
+              "L'une des difficultés concernait les droits d'accès aux espaces de travail. J'ai retenu une règle simple : un utilisateur devait être connecté et membre de l'espace pour pouvoir consulter ou modifier les tickets de cet espace. L'authentification seule ne suffisait donc pas à autoriser une action.",
+              "J'ai placé cette vérification côté serveur, avant toute modification des données. Lorsqu'une requête concernait un ticket, le traitement retrouvait son espace de travail puis vérifiait que l'utilisateur connecté en était membre. Pour un déplacement, je contrôlais également que la colonne de destination appartenait au même espace. Cela évitait qu'une requête modifiée manuellement permette de déplacer un ticket vers une ressource non autorisée.",
+              "Le glisser-déposer nécessitait aussi de conserver l'organisation du tableau. Après le geste, l'interface transmettait l'identifiant du ticket, la colonne de destination et sa nouvelle position. Le serveur vérifiait les autorisations, enregistrait ces changements dans PostgreSQL et ajustait l'ordre des tickets concernés. Le déplacement était ainsi conservé après un rechargement de la page.",
+              "Pour vérifier ces règles, j'ai mis en place des tests automatisés couvrant les accès autorisés et les cas de refus. Ils contrôlaient notamment qu'un utilisateur extérieur à un espace ne pouvait pas modifier ses tickets et qu'un déplacement vers une colonne d'un autre espace était refusé, sans modifier les données. Ces tests permettaient de vérifier les protections côté serveur indépendamment des restrictions affichées dans l'interface.",
+              "Ces vérifications servaient également à prévenir les régressions. Après une évolution du code, je pouvais relancer les tests pour m'assurer que les règles d'autorisation existantes fonctionnaient toujours. Cette démarche m'a appris à traiter ensemble les droits d'accès, la cohérence des données et leur vérification : un déplacement doit être autorisé, enregistré correctement et restitué de la même manière lorsque l'utilisateur revient sur son tableau."
             ],
             "result": "Au terme du projet, j'ai obtenu une application de gestion de tickets disposant d'un back-end permettant de gérer les espaces de travail, les invitations par e-mail, les tickets, leur organisation dans un tableau Kanban et les autorisations des utilisateurs. Ce projet m'a permis de mettre en pratique plusieurs compétences techniques dans une même réalisation : le développement d'API avec Spring Boot, l'utilisation de PostgreSQL, la gestion de l'authentification par tokens et la prise en compte des permissions dans les traitements côté serveur. Il m'a également permis de comprendre comment différentes fonctionnalités qui semblent indépendantes doivent finalement fonctionner ensemble pour constituer une application cohérente.",
+            "resultCarousel": {
+              "title": "PMT Project : du projet au suivi des tickets",
+              "images": [
+                {
+                  "src": "/images/competences/back-end/pmt/kanban-board.png",
+                  "alt": "Tableau Kanban de PMT Project avec les colonnes To Do, In Progress, Canceled et Completed.",
+                  "width": 1920,
+                  "height": 1080,
+                  "caption": "Tableau Kanban : les tickets sont répartis par statut pour suivre leur avancement dans un projet. Cliquer sur la capture pour l'agrandir."
+                },
+                {
+                  "src": "/images/competences/back-end/pmt/create-ticket.png",
+                  "alt": "Fenêtre de création d'un ticket dans PMT Project avec description, catégorie, priorité, statut et échéance.",
+                  "width": 1920,
+                  "height": 1080,
+                  "caption": "Création d'un ticket : le formulaire rassemble les informations nécessaires à son suivi, notamment la priorité, le statut et l'échéance. Cliquer sur la capture pour l'agrandir."
+                },
+                {
+                  "src": "/images/competences/back-end/pmt/ticket-details.png",
+                  "alt": "Détail d'un ticket dans un panneau latéral de PMT Project, avec priorité, affectation et historique des modifications.",
+                  "width": 1920,
+                  "height": 1080,
+                  "caption": "Détail d'un ticket : le panneau latéral présente ses informations et l'historique des changements, tout en conservant le tableau en arrière-plan. Cliquer sur la capture pour l'agrandir."
+                },
+                {
+                  "src": "/images/competences/back-end/pmt/project-team.png",
+                  "alt": "Panneau d'un projet PMT Project montrant les membres de l'équipe, les rôles Owner et Member et un champ d'invitation par e-mail.",
+                  "width": 1920,
+                  "height": 1080,
+                  "caption": "Équipe du projet : les membres et leurs rôles sont visibles, avec un champ permettant d'inviter une personne par e-mail. Cliquer sur la capture pour l'agrandir."
+                },
+                {
+                  "src": "/images/competences/back-end/pmt/projects-list.png",
+                  "alt": "Liste des projets dans PMT Project, avec une carte de projet et une action de création.",
+                  "width": 1920,
+                  "height": 1080,
+                  "caption": "Liste des projets : chaque carte donne accès à un tableau de tickets et présente des indicateurs de suivi. Cliquer sur la capture pour l'agrandir."
+                },
+                {
+                  "src": "/images/competences/back-end/pmt/create-account.png",
+                  "alt": "Écran de création de compte dans PMT Project, avec un formulaire d'inscription et un lien de connexion.",
+                  "width": 1920,
+                  "height": 1080,
+                  "caption": "Création de compte : le parcours d'inscription constitue le point d'entrée avant l'accès aux projets et aux tickets. Cliquer sur la capture pour l'agrandir."
+                }
+              ]
+            },
             "valueAdded": "Ma principale valeur ajoutée sur ce projet a été ma capacité à prendre en charge seul l'ensemble du développement, tout en accordant une attention particulière à la logique métier et aux autorisations. Je n'ai pas simplement développé des API permettant de créer ou de modifier des données. J'ai également dû réfléchir aux conditions dans lesquelles ces opérations pouvaient être réalisées et aux conséquences qu'elles pouvaient avoir sur les autres utilisateurs. Cette expérience m'a apporté une vision plus complète du développement d'une application. Elle m'a aussi permis de mieux comprendre les contraintes rencontrées par les développeurs back-end, ce qui est aujourd'hui utile dans mon travail de développeur front-end lorsque je dois intégrer des API ou échanger sur leur fonctionnement.",
             "relatedItems": [
               {
@@ -231,16 +299,25 @@
             ]
           },
           {
-            "title": "Intervenir ponctuellement sur le back-end chez Cikaba",
+            "title": "Accélérer le chargement d'une liste d'entreprises chez Cikaba",
             "paragraphs": [
-              "Dans mon entreprise Cikaba, mon activité est principalement orientée vers le développement front-end, notamment avec Vue.js. Toutefois, mon travail ne se limite pas systématiquement à cette partie de l'application.",
-              "Il m'est arrivé de prendre en charge certaines tâches full-stack ou d'effectuer des modifications sur des API existantes lorsque les fonctionnalités sur lesquelles je travaillais nécessitaient également une intervention côté serveur.",
-              "Ces interventions sont restées plus limitées que mes responsabilités sur le front-end. Elles m'ont néanmoins permis de découvrir une autre approche du back-end : celle d'une application professionnelle déjà existante, avec son organisation, ses choix techniques et des fonctionnalités utilisées dans un contexte réel. J'ai également été confronté aux enjeux de maintenabilité d'une API pouvant reposer sur des versions plus anciennes de certaines technologies. Reprendre du code existant n'est pas toujours simple : il faut d'abord comprendre les choix effectués auparavant, tenir compte des dépendances déjà en place et faire évoluer les traitements sans provoquer de régression.",
-              "Contrairement à un projet de formation, dans lequel je peux organiser le développement selon mes propres choix, intervenir sur une application existante demande d'abord de comprendre ce qui a déjà été réalisé et comment les différentes parties fonctionnent ensemble.",
-              "J'ai ainsi pu constater l'importance de prendre connaissance du fonctionnement d'une API avant de la modifier, notamment pour comprendre les données échangées avec le front-end."
+              "Chez Cikaba, je suis intervenu sur un problème de lenteur lors du chargement d'une liste d'entreprises. L'utilisateur devait pouvoir parcourir cette liste, mais l'attente avant son affichage dégradait l'utilisation de l'interface. Même si le problème était visible dans le front-end, sa résolution nécessitait une intervention sur les données préparées par le serveur.",
+              "La route utilisée chargeait des entités d'entreprise complexes, avec leurs images et leurs entités sous-jacentes. Ces informations dépassaient le besoin de la liste : chaque ligne ne présentait qu'une partie des données récupérées. Le serveur traitait donc une structure plus lourde que celle nécessaire à cet affichage.",
+              "J'ai choisi de créer une nouvelle route dédiée à la liste, avec des représentations allégées des entreprises, appelées entités « lite ». L'objectif était de définir une réponse adaptée à cet usage précis, composée uniquement des informations nécessaires à l'affichage d'une ligne.",
+              "J'ai personnellement défini cette route et le format du payload de réponse, c'est-à-dire les données transmises au front-end. J'ai réduit le contenu des objets renvoyés pour ne plus y inclure les images et les entités sous-jacentes inutiles à la liste. Ce travail demandait de distinguer les informations utiles à une vue synthétique de celles qui appartenaient à une représentation plus complète de l'entreprise.",
+              "Ce choix permettait d'agir sur le volume de données traité et transmis, plutôt que de chercher uniquement à masquer l'attente dans l'interface. La liste disposait ainsi d'un contrat de réponse plus simple, directement lié à ce qu'elle devait afficher.",
+              "Après cette intervention, le traitement de la requête était sensiblement plus rapide et la liste s'affichait plus rapidement dans le front-end. Le gain observé portait donc à la fois sur la réponse du serveur et sur la réactivité du parcours utilisateur.",
+              "Cette expérience m'a appris qu'une API doit être conçue en fonction de son usage. Une entité complète peut contenir des informations pertinentes pour une fiche détaillée tout en étant trop coûteuse à charger pour une liste. Adapter la représentation des données au besoin de l'écran constitue ainsi un choix de conception back-end qui améliore directement l'expérience utilisateur."
             ],
-            "result": "Ces interventions m'ont permis de contribuer ponctuellement à des fonctionnalités nécessitant des modifications côté serveur, sans me limiter exclusivement à l'interface. Elles ont également renforcé ma compréhension des échanges entre les différentes parties de l'application et m'ont donné davantage de repères pour intervenir sur des tâches full-stack.",
-            "valueAdded": "Ma valeur ajoutée réside ici dans ma polyvalence. Même si je ne suis pas le développeur back-end principal de l'entreprise, mes connaissances me permettent de comprendre les traitements réalisés côté serveur et de participer à certaines modifications lorsque cela est nécessaire. Cela constitue aussi un avantage dans ma manière de développer le front-end. Je comprends mieux les contraintes techniques liées aux API et peux plus facilement faire le lien entre les besoins de l'interface et les données nécessaires à son fonctionnement.",
+            "illustration": {
+              "src": "/images/competences/back-end/company-list-optimization.png",
+              "alt": "Comparaison illustrative : GET /companies charge les images et les entités liées, tandis que GET /companies/lite renvoie uniquement les informations de la ligne. Les durées fictives de 3 200 ms et 400 ms illustrent le principe d'allègement.",
+              "width": 2560,
+              "height": 2356,
+              "caption": "Les informations réelles appartiennent à Cikaba. Les routes, payloads et durées sont donc fictifs et illustrent simplement le principe. Cliquez sur l'image pour l'agrandir."
+            },
+            "result": "La nouvelle route renvoie des objets allégés, limités aux informations nécessaires à chaque ligne de la liste d'entreprises. La suppression des données inutiles à cet affichage a réduit la lenteur du traitement de la requête et accéléré l'apparition de la liste dans l'interface. Le résultat est une amélioration observable des performances sur ce parcours.",
+            "valueAdded": "Ma contribution a consisté à relier un problème rencontré dans l'interface à la conception de la réponse d'API, puis à définir et mettre en place une route adaptée au besoin. Cette intervention illustre ma capacité à dépasser le périmètre du front-end pour faire évoluer les échanges avec le serveur et améliorer les performances d'une fonctionnalité existante.",
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
@@ -322,7 +399,30 @@
               "J'ai également cherché à concevoir des structures suffisamment génériques pour pouvoir être réutilisées dans plusieurs parties de l'application, plutôt que de créer une organisation différente pour chaque écran.",
               "Cette refonte m'a demandé de prendre du recul sur mes propres réalisations et de remettre en question certains choix que j'avais effectués trois ans auparavant."
             ],
-            "result": "Cette refonte a permis de proposer une interface modernisée, construite autour d'une organisation plus homogène des informations et d'une identité visuelle commune aux différents écrans du dashboard. Elle illustre également mon évolution professionnelle : j'ai pu reprendre une interface que j'avais moi-même conçue à mes débuts et lui appliquer les méthodes, les outils et les connaissances que j'ai acquis depuis.",
+            "result": "Cette refonte a permis de proposer une interface modernisée, construite autour d'une organisation plus homogène des informations et d'une identité visuelle commune aux différents écrans du dashboard. Les vues de workflow, d'entreprise et d'action ci-dessous illustrent cette harmonisation : les panneaux latéraux, les boutons, les champs et les statuts conservent des repères visuels communs, tandis que les informations sont regroupées selon leur rôle. Cette refonte illustre également mon évolution professionnelle : j'ai pu reprendre une interface que j'avais moi-même conçue à mes débuts et lui appliquer les méthodes, les outils et les connaissances que j'ai acquis depuis.",
+            "resultImages": [
+              {
+                "src": "/images/competences/front-end/cikaba-workflow.png",
+                "alt": "Vue d'un workflow Cikaba avec une progression synthétique et des informations détaillées organisées dans un panneau latéral.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Workflow : la progression, les statuts et les réponses aux formulaires suivent une hiérarchie visuelle qui distingue la synthèse des détails. Cliquer sur le visuel pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/front-end/cikaba-company.png",
+                "alt": "Fiche entreprise Cikaba présentant les informations générales, les contacts et l'historique avec des sections et des composants visuellement cohérents.",
+                "width": 3840,
+                "height": 2160,
+                "caption": "Entreprise : les champs, les espacements et les séparations entre sections reprennent les mêmes règles graphiques pour conserver des repères d'une vue à l'autre. Cliquer sur le visuel pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/front-end/cikaba-action.png",
+                "alt": "Fiche action Cikaba reprenant la même structure de panneau latéral, avec une barre d'actions et des sections pour les dates et les responsables.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Action : les boutons sont placés en haut et les informations sont regroupées par thème, dans une structure cohérente avec les autres écrans. Cliquer sur le visuel pour l'agrandir."
+              }
+            ],
             "valueAdded": "Ma valeur ajoutée a été de ne pas traiter cette refonte comme un simple changement graphique. J'ai cherché à améliorer la cohérence de l'application dans son ensemble, en privilégiant une organisation réutilisable et des repères visuels communs. Cette réalisation montre également ma capacité à prendre des décisions de conception en autonomie, mais aussi à remettre en question mon propre travail lorsque mon expérience me permet d'identifier des améliorations possibles.",
             "relatedItems": [
               {
@@ -344,7 +444,16 @@
               "J'ai particulièrement apprécié cette réalisation, car elle m'a demandé de réfléchir au-delà de l'apparence des composants. La véritable difficulté consistait à organiser les données de manière compréhensible et à déterminer le bon niveau d'information à présenter à chaque moment.",
               "Ce travail m'a également permis de mieux comprendre qu'en UI/UX, simplifier une interface ne signifie pas nécessairement supprimer des informations. Il peut simplement s'agir de mieux organiser leur affichage et de permettre à l'utilisateur de les consulter lorsqu'il en a besoin."
             ],
-            "result": "J'ai conçu une représentation visuelle des workflows reposant sur une vue synthétique des étapes, complétée par un panneau latéral permettant de consulter les formulaires, les statuts et les historiques associés. Cette organisation permet de séparer la compréhension générale du processus de la consultation de ses informations détaillées.",
+            "result": "J'ai conçu une représentation visuelle des workflows reposant sur une vue synthétique des étapes, complétée par un panneau latéral permettant de consulter les formulaires, les statuts et les historiques associés. Le visuel ci-dessous montre cette hiérarchie : les informations générales et la progression apparaissent en haut, puis les réponses aux formulaires sont regroupées dans des sections repliables. Cette organisation permet de distinguer la vue d'ensemble du processus de ses détails, que l'utilisateur peut consulter au fur et à mesure.",
+            "resultImages": [
+              {
+                "src": "/images/competences/front-end/cikaba-workflow.png",
+                "alt": "Panneau latéral d'un workflow Cikaba avec les informations générales et la progression en haut, puis les réponses aux formulaires regroupées par pages repliables.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Hiérarchisation des informations : la progression donne une lecture synthétique du workflow, tandis que les sections repliables permettent de consulter les réponses sans tout afficher simultanément. Cliquer sur le visuel pour l'agrandir."
+              }
+            ],
             "valueAdded": "Ma valeur ajoutée a été de proposer une solution de conception adaptée à une problématique métier complexe. Plutôt que d'afficher toutes les données disponibles, j'ai réfléchi à leur importance et à leur ordre de présentation. Cette expérience démontre ma capacité à transformer des informations complexes en une interface structurée, en accordant une attention particulière à la compréhension de l'utilisateur et à la navigation entre les différents niveaux de détail.",
             "relatedItems": [
               {
@@ -369,7 +478,30 @@
               "Au lieu de devoir interpréter uniquement une capture d'écran, ces agents peuvent s'appuyer sur les propriétés des composants, comme les dimensions, les espacements, les couleurs ou l'organisation des éléments. L'objectif est de réduire les approximations lors de la reconstruction d'une interface et de transmettre les informations de conception de manière plus précise.",
               "Cette utilisation me pousse également à conserver des fichiers Figma correctement structurés, car la qualité de l'organisation des composants et de leurs propriétés facilite leur exploitation lors du développement."
             ],
-            "result": "La création du design system de Cikaba m'a permis de structurer les éléments visuels de l'application autour de règles communes et de composants réutilisables. J'ai également intégré l'utilisation de Figma MCP à ma méthode de travail pour permettre aux agents de développement d'accéder aux propriétés des maquettes et de s'appuyer sur des informations plus précises lors de l'intégration.",
+            "result": "La création du design system de Cikaba m'a permis de structurer les éléments visuels de l'application autour de règles communes et de composants réutilisables. Les trois captures ci-dessous montrent cette organisation à plusieurs niveaux : les écrans et leurs déclinaisons, les variables avec leurs modes Light et Dark, puis les composants et leurs variantes. On y retrouve notamment les boutons, les sélecteurs, les filtres et les barres de recherche utilisés pour construire les interfaces. J'ai également intégré l'utilisation de Figma MCP à ma méthode de travail pour permettre aux agents de développement d'accéder aux propriétés des maquettes et de s'appuyer sur des informations plus précises lors de l'intégration.",
+            "resultImages": [
+              {
+                "src": "/images/competences/design-ui-ux/figma-screens-overview.png",
+                "alt": "Vue d'ensemble du fichier Figma Cikaba regroupant les écrans des actions, workflows, zones, intervenants, opérations et plans de prévention avec leurs déclinaisons.",
+                "width": 1173,
+                "height": 895,
+                "caption": "Organisation des écrans : les vues et leurs déclinaisons sont regroupées par fonctionnalité pour conserver une vue d'ensemble des interfaces. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/design-ui-ux/figma-variables-light-dark.png",
+                "alt": "Tableau des variables Figma de Cikaba avec les collections Colors, Dimensions et Primitives et les modes Light et Dark.",
+                "width": 1346,
+                "height": 821,
+                "caption": "Variables : les couleurs sont centralisées par usage, notamment pour les fonds, les textes et la navigation, avec des valeurs distinctes dans les modes Light et Dark. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/design-ui-ux/figma-components-variants.png",
+                "alt": "Bibliothèque de composants Figma Cikaba montrant plusieurs variantes de boutons, des sélecteurs, des filtres et des barres de recherche.",
+                "width": 1182,
+                "height": 831,
+                "caption": "Composants réutilisables : les variantes de boutons, sélecteurs, filtres et barres de recherche permettent de composer les écrans à partir d'une base visuelle commune. Cliquer sur la capture pour l'agrandir."
+              }
+            ],
             "valueAdded": "Ma valeur ajoutée réside dans ma capacité à utiliser Figma comme un véritable outil de conception technique, et pas uniquement comme un logiciel de création graphique. Je cherche à appliquer au design des principes que je retrouve dans le développement logiciel : réutilisation, organisation, cohérence et facilité de maintenance. Cette double compétence me permet de concevoir des interfaces en anticipant leur intégration, tout en utilisant des outils récents pour rapprocher les étapes de design et de développement.",
             "relatedItems": [
               {
@@ -512,7 +644,7 @@
               "Lorsque je l'utilise, mon objectif est de conserver une base de code aussi propre que possible. J'essaie notamment de maintenir le nombre de code smells à zéro et de limiter au maximum la dette technique signalée par l'outil.",
               "Cela demande parfois de revenir sur certaines parties du code pour les simplifier, améliorer leur organisation ou limiter des répétitions inutiles.",
               "J'ai progressivement compris que faire fonctionner une application ne suffisait pas à garantir sa qualité. Un code peut produire le comportement attendu tout en étant difficile à maintenir ou à faire évoluer. Les outils d'analyse et les tests automatisés permettent donc d'apporter des vérifications complémentaires au travail du développeur.",
-              "J'ai également eu l'occasion de mettre en ligne plusieurs de mes projets, notamment Gliint, JustMusic et Canap, et de travailler avec différentes solutions d'hébergement telles que Vercel, OVHcloud et AWS. Ces expériences ont complété mes connaissances en me permettant d'aborder différentes manières de rendre un projet accessible en dehors de mon environnement local."
+              "J'ai également mis en ligne des projets web comme Gliint et SFHelper, et participé à la publication de JustMusic sur le Google Play Store. J'ai aussi travaillé avec différentes solutions d'hébergement telles que Vercel, OVHcloud et AWS. Ces expériences m'ont permis d'aborder différentes manières de rendre un projet accessible en dehors de mon environnement local. Canap reste un projet de développement iOS qui n'a pas été déployé ni publié sur l'App Store."
             ],
             "result": "Ces réalisations m'ont permis de mettre en pratique la configuration de pipelines CI/CD, l'utilisation de tests automatisés avec Jest et l'analyse de qualité du code avec SonarQube. J'ai également acquis de l'expérience dans la mise en ligne de projets personnels et découvert plusieurs solutions d'hébergement adaptées à différents contextes.",
             "valueAdded": "Ma valeur ajoutée réside dans ma volonté d'intégrer les vérifications et la qualité du code tout au long du développement. Je cherche à ne pas attendre la fin d'un projet pour identifier les problèmes de maintenabilité ou les comportements incorrects. L'utilisation combinée des tests automatisés, des pipelines CI/CD et de SonarQube me permet de travailler avec une démarche plus structurée, dans laquelle la qualité du code fait partie du processus de développement.",
@@ -526,8 +658,8 @@
                 "href": "/projects/justmusic"
               },
               {
-                "label": "Canap",
-                "href": "/projects/canap"
+                "label": "SFHelper",
+                "href": "/projects/sfhelper"
               }
             ]
           }
@@ -572,8 +704,8 @@
         "href": "/projects/justmusic"
       },
       {
-        "label": "Canap",
-        "href": "/projects/canap"
+        "label": "SFHelper",
+        "href": "/projects/sfhelper"
       },
       {
         "label": "Docker & Kubernetes"
@@ -664,6 +796,13 @@
               "J'ai également dû réfléchir à la bonne manière d'organiser ces abstractions. Créer des interfaces pour chaque élément n'est pas toujours nécessaire. Il faut surtout identifier les parties du projet pour lesquelles une séparation apporte un véritable intérêt, notamment lorsqu'une implémentation est susceptible d'évoluer.",
               "Cette expérience m'a donc amené à considérer l'architecture comme un ensemble de choix techniques qui doivent être adaptés au contexte du projet, plutôt que comme un modèle unique à reproduire systématiquement."
             ],
+            "illustration": {
+              "src": "/images/competences/architecture-logicielle/gliint-architecture.png",
+              "alt": "Architecture simplifiée de Gliint : l'interface Next.js appelle les contrôleurs et les services. Les repositories accèdent à Supabase, tandis que les adaptateurs de scraping et d'API officielle implémentent une même interface fournisseur.",
+              "width": 2560,
+              "height": 1684,
+              "caption": "Schéma simplifié de Gliint. Les services utilisent une interface commune : l'adaptateur de scraping a été remplacé par celui de l'API officielle sans changer ce contrat. Cliquer sur le schéma pour l'agrandir."
+            },
             "result": "J'ai structuré Gliint autour d'une séparation entre le front-end et le back-end, en organisant les responsabilités côté serveur entre les contrôleurs, les services et les repositories. J'ai également utilisé des interfaces pour définir des contrats communs et limiter les dépendances directes aux implémentations des fournisseurs de données. Cette organisation fournit une base modulaire dans laquelle les différentes parties de l'application possèdent des responsabilités identifiées.",
             "valueAdded": "Ma valeur ajoutée sur ce projet a été de réfléchir à l'architecture dès la conception, plutôt que d'attendre que le code devienne difficile à maintenir pour le réorganiser. J'ai notamment cherché à anticiper les évolutions possibles des sources de données en évitant de lier directement les composants à une implémentation unique. Cette expérience démontre ma capacité à utiliser des principes comme l'inversion des dépendances, la séparation des responsabilités et la modularité dans un projet que je développe en autonomie. Elle m'a également permis de prendre conscience que l'architecture doit rester proportionnée aux besoins du projet et que les abstractions ne sont pertinentes que lorsqu'elles apportent un réel avantage.",
             "relatedItems": [
