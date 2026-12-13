@@ -14,10 +14,19 @@ export type CodeSample = {
   explanation: string[];
 };
 
+export type Illustration = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  caption: string;
+};
+
 /** Un sous-titre suivi de ses paragraphes, avec des preuves facultatives. */
 export type TextBlock = {
   title?: string;
   paragraphs: string[];
   diagram?: Diagram;
   codeExcerpts?: CodeSample[];
+  images?: Illustration[];
 };

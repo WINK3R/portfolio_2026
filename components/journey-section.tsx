@@ -11,7 +11,46 @@ import {
 
 type JourneyItem =
   | { type: "experience"; content: Experience }
-  | { type: "formation"; content: Formation };
+  | { type: "formation"; content: Formation }
+  | { type: "certification"; content: Certification };
+
+type Certification = {
+  slug: string;
+  title: string;
+  period: string;
+  score: string;
+  level: string;
+  timelineOrder: number;
+  description: string;
+};
+
+const certifications: Certification[] = [
+  {
+    slug: "toeic",
+    title: "TOEIC",
+    period: "2024",
+    score: "830 / 990",
+    level: "Niveau B2",
+    timelineOrder: 3.5,
+    description:
+      "Un test d'anglais professionnel. Cette langue me sert chaque jour pour lire la documentation technique et suivre l'évolution des outils que j'utilise.",
+  },
+];
+
+const itemStyles = {
+  experience: {
+    label: "Expérience professionnelle",
+    marker: "rounded-full bg-black",
+  },
+  formation: {
+    label: "Formation",
+    marker: "rounded-[5px] border-[3px] border-[#FF004D] bg-white",
+  },
+  certification: {
+    label: "Certification",
+    marker: "rotate-45 rounded-[4px] bg-[#FF004D]",
+  },
+};
 
 const journeyItems: JourneyItem[] = [
   ...experiences.map((experience) => ({
@@ -21,6 +60,10 @@ const journeyItems: JourneyItem[] = [
   ...formations.map((formation) => ({
     type: "formation" as const,
     content: formation,
+  })),
+  ...certifications.map((certification) => ({
+    type: "certification" as const,
+    content: certification,
   })),
 ].sort((first, second) => {
   return second.content.timelineOrder - first.content.timelineOrder;
@@ -40,7 +83,37 @@ export function JourneyLegend() {
         />
         Formation
       </span>
+      <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-2 ring-1 ring-black/8">
+        <span
+          aria-hidden="true"
+          className="size-2.5 rotate-45 rounded-[2px] bg-[#FF004D]"
+        />
+        Certification
+      </span>
     </div>
+  );
+}
+
+function CertificationCard({
+  certification,
+}: Readonly<{ certification: Certification }>) {
+  return (
+    <article className="rounded-[28px] bg-white p-5 shadow-xl shadow-black/6 ring-1 ring-black/8 sm:p-7">
+      <span className="inline-block rounded-full bg-black px-3 py-1.5 text-xs font-semibold tracking-[0.14em] text-white">
+        {certification.period}
+      </span>
+      <div className="mt-5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+        <h3 className="text-2xl font-semibold tracking-[-0.05em] text-black">
+          {certification.title}
+        </h3>
+        <p className="font-semibold text-black/70">
+          {certification.score} · {certification.level}
+        </p>
+      </div>
+      <p className="mt-3 max-w-[68ch] leading-7 text-black/60">
+        {certification.description}
+      </p>
+    </article>
   );
 }
 
@@ -53,7 +126,7 @@ export function JourneyTimeline() {
       />
       <ol className="space-y-7 sm:space-y-9">
         {journeyItems.map((item) => {
-          const isExperience = item.type === "experience";
+          const style = itemStyles[item.type];
 
           return (
             <li
@@ -63,20 +136,20 @@ export function JourneyTimeline() {
             >
               <span
                 aria-hidden="true"
-                className={`absolute left-0 top-8 z-10 size-4 ring-4 ring-white sm:left-1 sm:size-5 ${
-                  isExperience
-                    ? "rounded-full bg-black"
-                    : "rounded-[5px] border-[3px] border-[#FF004D] bg-white"
-                }`}
+                className={`absolute left-0 top-8 z-10 size-4 ring-4 ring-white sm:left-1 sm:size-5 ${style.marker}`}
               />
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-black/38">
-                {isExperience ? "Expérience professionnelle" : "Formation"}
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-black/60">
+                {style.label}
               </p>
-              {isExperience ? (
+              {item.type === "experience" ? (
                 <ExperienceCard experience={item.content} />
-              ) : (
+              ) : null}
+              {item.type === "formation" ? (
                 <FormationTile formation={item.content} timeline />
-              )}
+              ) : null}
+              {item.type === "certification" ? (
+                <CertificationCard certification={item.content} />
+              ) : null}
             </li>
           );
         })}

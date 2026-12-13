@@ -54,7 +54,7 @@ const items: NavigationItem[] = [
         title: "Expériences",
         links: experiences.map((experience) => ({
           label: experience.place,
-          href: `/parcours#${experience.slug}`,
+          href: `/parcours/${experience.slug}`,
         })),
       },
       {
@@ -63,7 +63,7 @@ const items: NavigationItem[] = [
           .sort((first, second) => second.timelineOrder - first.timelineOrder)
           .map((formation) => ({
             label: formation.title,
-            href: `/parcours#${formation.slug}`,
+            href: `/parcours/${formation.slug}`,
           })),
       },
     ],

@@ -1,0 +1,84 @@
+{
+  "slug": "but-informatique",
+  "facts": [
+    {
+      "label": "Diplôme",
+      "value": "Bachelor universitaire de technologie"
+    },
+    {
+      "label": "Niveau",
+      "value": "Bac +3"
+    },
+    {
+      "label": "Parcours",
+      "value": "Développement d'applications"
+    },
+    {
+      "label": "Lieu",
+      "value": "IUT Clermont Auvergne, Aubière"
+    }
+  ],
+  "sections": [
+    {
+      "id": "etablissement",
+      "title": "L'établissement",
+      "blocks": [
+        {
+          "paragraphs": [
+            "L'IUT fait partie de l'Université Clermont Auvergne. Son BUT Informatique se prépare en trois ans, sur le campus d'Aubière. Il alterne des enseignements théoriques, des travaux pratiques et des projets.",
+            "J'ai effectué un stage en deuxième année à l'INRAE, puis ma troisième année en alternance chez Cikaba."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedagogie",
+      "title": "Ma vision de la pédagogie",
+      "blocks": [
+        {
+          "title": "Apprendre par projet",
+          "paragraphs": [
+            "La place accordée aux projets de groupe est ce que je retiens le plus. Selon les matières, nous étions deux ou trois, parfois jusqu'à six. Il fallait livrer une application, mais aussi se répartir le travail et défendre ses choix."
+          ]
+        },
+        {
+          "title": "Des bases avant les outils",
+          "paragraphs": [
+            "La formation aborde plusieurs langages et plusieurs domaines, du développement aux bases de données. Cette diversité laisse moins de temps pour approfondir chaque sujet. Elle m'a surtout appris à passer d'une technologie à une autre, ce qui m'a aidé à découvrir Vue.js en entreprise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acquis",
+      "title": "Ce que j'y ai construit",
+      "blocks": [
+        {
+          "title": "Bowl'in, une application à cinq",
+          "paragraphs": [
+            "De janvier à avril 2023, nous avons développé une application mobile de suivi de scores de bowling avec Flutter et une API Quarkus. Ce projet m'a permis de découvrir le rôle de Scrum Master."
+          ]
+        },
+        {
+          "title": "JustMusic, de l'idée au Play Store",
+          "paragraphs": [
+            "JustMusic est un réseau social de partage musical réalisé en équipe. Le projet est allé jusqu'à une publication sur le Google Play Store."
+          ]
+        }
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "title": "L'organisation de Bowl'in",
+      "description": "Méthodes agiles, anecdote 1",
+      "href": "/competences/methodes-agiles#anecdote-1"
+    },
+    {
+      "title": "Le travail d'équipe à l'IUT",
+      "description": "Travail en équipe, anecdote 1",
+      "href": "/competences/travail-en-equipe#anecdote-1"
+    }
+  ],
+  "projects": ["justmusic"]
+}

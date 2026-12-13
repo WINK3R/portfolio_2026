@@ -9,7 +9,11 @@ import {
   TextBlocks,
   type RelatedCard,
 } from "@/components/detail-page";
-import { CodeExcerpt, StepsDiagram } from "@/components/evidence";
+import {
+  CodeExcerpt,
+  IllustrationFigure,
+  StepsDiagram,
+} from "@/components/evidence";
 import { experiences } from "@/components/experiences-section";
 import { NavigationBar } from "@/components/navigation-bar";
 import { PageSummary } from "@/components/page-summary";
@@ -23,7 +27,6 @@ import {
   allSkills,
   getSkillBySlug,
   type RelatedItem,
-  type SkillIllustration,
   type SkillStory,
 } from "@/lib/skills";
 
@@ -68,7 +71,7 @@ function toRelatedCard(item: RelatedItem): RelatedCard {
   }
 
   const experience = experiences.find(
-    ({ slug }) => item.href === `/parcours#${slug}`,
+    ({ slug }) => item.href === `/parcours/${slug}`,
   );
 
   if (experience) {
@@ -81,36 +84,6 @@ function toRelatedCard(item: RelatedItem): RelatedCard {
   }
 
   return { title: item.label, href: item.href };
-}
-
-function Illustration({
-  illustration,
-  unoptimized = false,
-}: Readonly<{ illustration: SkillIllustration; unoptimized?: boolean }>) {
-  return (
-    <figure>
-      <a
-        href={illustration.src}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`Ouvrir en grand : ${illustration.alt}`}
-        className="block overflow-hidden rounded-xl border border-black/10 bg-white transition hover:border-black/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
-      >
-        <Image
-          src={illustration.src}
-          alt={illustration.alt}
-          width={illustration.width}
-          height={illustration.height}
-          unoptimized={unoptimized}
-          sizes="(max-width: 1024px) 90vw, 760px"
-          className="h-auto w-full"
-        />
-      </a>
-      <figcaption className="mt-3 max-w-[68ch] text-sm leading-6 text-black/60">
-        {illustration.caption}
-      </figcaption>
-    </figure>
-  );
 }
 
 function Story({
@@ -132,7 +105,7 @@ function Story({
       <div className="mt-7 space-y-9">
         <TextBlocks blocks={story.blocks} headingLevel="h4" />
         {story.illustration ? (
-          <Illustration illustration={story.illustration} unoptimized />
+          <IllustrationFigure illustration={story.illustration} unoptimized />
         ) : null}
         {story.diagram ? <StepsDiagram diagram={story.diagram} /> : null}
         {story.codeExcerpts?.map((excerpt) => (
@@ -153,7 +126,7 @@ function Story({
             {images.length > 0 ? (
               <div className="mt-7 space-y-7">
                 {images.map((image) => (
-                  <Illustration key={image.src} illustration={image} />
+                  <IllustrationFigure key={image.src} illustration={image} />
                 ))}
               </div>
             ) : null}

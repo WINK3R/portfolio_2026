@@ -1,6 +1,7 @@
+import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 import { Paragraphs } from "@/components/paragraphs";
-import type { CodeSample, Diagram } from "@/lib/content";
+import type { CodeSample, Diagram, Illustration } from "@/lib/content";
 
 export function StepsDiagram({ diagram }: Readonly<{ diagram: Diagram }>) {
   const List = diagram.parallel ? "ul" : "ol";
@@ -67,5 +68,35 @@ export function CodeExcerpt({ excerpt }: Readonly<{ excerpt: CodeSample }>) {
         <Paragraphs items={excerpt.explanation} />
       </div>
     </section>
+  );
+}
+
+export function IllustrationFigure({
+  illustration,
+  unoptimized = false,
+}: Readonly<{ illustration: Illustration; unoptimized?: boolean }>) {
+  return (
+    <figure>
+      <a
+        href={illustration.src}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Ouvrir en grand : ${illustration.alt}`}
+        className="block overflow-hidden rounded-xl border border-black/10 bg-white transition hover:border-black/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+      >
+        <Image
+          src={illustration.src}
+          alt={illustration.alt}
+          width={illustration.width}
+          height={illustration.height}
+          unoptimized={unoptimized}
+          sizes="(max-width: 1024px) 90vw, 760px"
+          className="h-auto w-full"
+        />
+      </a>
+      <figcaption className="mt-3 max-w-[68ch] text-sm leading-6 text-black/60">
+        {illustration.caption}
+      </figcaption>
+    </figure>
   );
 }

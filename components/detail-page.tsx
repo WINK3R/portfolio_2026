@@ -2,7 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { CodeExcerpt, StepsDiagram } from "@/components/evidence";
+import {
+  CodeExcerpt,
+  IllustrationFigure,
+  StepsDiagram,
+} from "@/components/evidence";
 import { Paragraphs } from "@/components/paragraphs";
 import type { TextBlock } from "@/lib/content";
 
@@ -36,6 +40,9 @@ function BlockContent({ block }: Readonly<{ block: TextBlock }>) {
       {block.diagram ? <StepsDiagram diagram={block.diagram} /> : null}
       {block.codeExcerpts?.map((excerpt) => (
         <CodeExcerpt key={excerpt.title} excerpt={excerpt} />
+      ))}
+      {block.images?.map((image) => (
+        <IllustrationFigure key={image.src} illustration={image} />
       ))}
     </div>
   );

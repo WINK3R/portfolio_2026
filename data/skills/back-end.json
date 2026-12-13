@@ -297,8 +297,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Expériences Cikaba",
-              "href": "/parcours#cikaba"
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
             }
           ]
         }
@@ -416,8 +416,8 @@
       "href": "/competences/back-end#anecdote-1"
     },
     {
-      "label": "Expériences Cikaba",
-      "href": "/parcours#cikaba"
+      "label": "Expérience Cikaba",
+      "href": "/parcours/cikaba"
     },
     {
       "label": "JustMusic",

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { JourneyDetailLink } from "@/components/journey-detail-link";
 
 export type Formation = {
   slug: string;
@@ -45,7 +46,7 @@ export const formations: Formation[] = [
     title: "Mastère Informatique",
     level: "Expert en ingénierie du logiciel - RNCP niveau 7",
     school: "ISCOD",
-    place: "ISCOD",
+    place: "À distance",
     period: "2024 – 2026",
     timelineOrder: 5,
     logo: "/formation/iscod.jpg",
@@ -102,9 +103,15 @@ export function FormationTile({
         <p className="text-sm leading-6 text-black/54">
           {formation.description}
         </p>
-        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-black/36">
-          {formation.place}
-        </p>
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-black/60">
+            {formation.place}
+          </p>
+          <JourneyDetailLink
+            href={`/parcours/${formation.slug}`}
+            label={formation.title}
+          />
+        </div>
       </div>
     </article>
   );

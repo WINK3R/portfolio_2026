@@ -8,31 +8,28 @@ import frontEnd from "@/data/skills/front-end.json";
 import methodesAgiles from "@/data/skills/methodes-agiles.json";
 import resolutionDeProblemes from "@/data/skills/resolution-de-problemes.json";
 import travailEnEquipe from "@/data/skills/travail-en-equipe.json";
-import type { CodeSample, Diagram, TextBlock } from "@/lib/content";
+import type {
+  CodeSample,
+  Diagram,
+  Illustration,
+  TextBlock,
+} from "@/lib/content";
 
 export type RelatedItem = {
   label: string;
   href?: string;
 };
 
-export type SkillIllustration = {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-  caption: string;
-};
-
 export type SkillStory = {
   title: string;
   blocks: TextBlock[];
-  illustration?: SkillIllustration;
+  illustration?: Illustration;
   diagram?: Diagram;
   codeExcerpts?: CodeSample[];
-  resultImages?: SkillIllustration[];
+  resultImages?: Illustration[];
   resultCarousel?: {
     title: string;
-    images: SkillIllustration[];
+    images: Illustration[];
   };
   result?: string[];
   valueAdded?: string[];

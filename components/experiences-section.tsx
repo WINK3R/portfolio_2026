@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { JourneyDetailLink } from "@/components/journey-detail-link";
 
 export type Experience = {
   slug: string;
@@ -8,6 +9,7 @@ export type Experience = {
   timelineOrder: number;
   role: string;
   place: string;
+  website: string;
   logo: {
     src: string;
     alt: string;
@@ -32,6 +34,7 @@ export const experiences: Experience[] = [
     timelineOrder: 4,
     role: "3e année de BUT, puis mastère ISCOD",
     place: "Cikaba",
+    website: "https://www.cikaba.com/",
     logo: {
       src: "/images/experiences/cikaba-logo.png",
       alt: "Logo Cikaba",
@@ -78,6 +81,7 @@ export const experiences: Experience[] = [
     timelineOrder: 3,
     role: "2e année de BUT",
     place: "INRAE",
+    website: "https://www.inrae.fr/",
     logo: {
       src: "/images/experiences/inrae-logo.png",
       alt: "Logo INRAE",
@@ -88,7 +92,13 @@ export const experiences: Experience[] = [
       "J'ai participé au développement d'un jeu sérieux autour de la santé des jeunes et de leur alimentation, avec une attention portée à la pédagogie, au parcours utilisateur et à la clarté des interactions. J'ai ensuite été recruté en CDD afin de réaliser la version mobile avec Flutter.",
     duration: "3 mois",
     image: "/images/experiences/inrae-banner.jpg",
-    taskBadges: ["Conception MVC", "PHP", "PostgreSQL", "Maquettage", "Flutter"],
+    taskBadges: [
+      "Conception MVC",
+      "PHP",
+      "PostgreSQL",
+      "Maquettage",
+      "Flutter",
+    ],
     skillLinks: [
       { label: "Front-end", href: "/competences/front-end" },
       { label: "Design UI/UX", href: "/competences/design-ui-ux" },
@@ -172,13 +182,21 @@ export function ExperienceCard({
               className="object-cover"
               sizes="(min-width: 1024px) 480px, 100vw"
             />
-            <Image
-              src={experience.logo.src}
-              alt={experience.logo.alt}
-              width={128}
-              height={64}
-              className="absolute left-4 top-4 h-16 w-24 object-contain"
-            />
+            <a
+              href={experience.website}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Site officiel ${experience.place}`}
+              className="absolute left-4 top-4 rounded-2xl bg-white px-3 shadow-lg shadow-black/10 transition hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+            >
+              <Image
+                src={experience.logo.src}
+                alt={experience.logo.alt}
+                width={128}
+                height={64}
+                className="h-14 w-24 object-contain"
+              />
+            </a>
           </div>
         </div>
 
@@ -200,14 +218,23 @@ export function ExperienceCard({
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             <ExperienceBadges title="Tâches" badges={experience.taskBadges} />
-            <ExperienceLinks title="Compétences" links={experience.skillLinks} />
+            <ExperienceLinks
+              title="Compétences"
+              links={experience.skillLinks}
+            />
           </div>
-          <div className="px-2 pt-12 w-full flex justify-end">
-            <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-black/42">
-              <span>{experience.period}</span>
-              <span aria-hidden="true">/</span>
-              <span>{experience.duration}</span>
-            </div>
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-5">
+            <p className="font-semibold text-black">
+              {experience.period}
+              <span className="font-normal text-black/60">
+                {" "}
+                ({experience.duration})
+              </span>
+            </p>
+            <JourneyDetailLink
+              href={`/parcours/${experience.slug}`}
+              label={experience.place}
+            />
           </div>
         </div>
       </div>

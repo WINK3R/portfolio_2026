@@ -1,0 +1,182 @@
+{
+  "slug": "cikaba",
+  "facts": [
+    {
+      "label": "Poste",
+      "value": "Développeur web"
+    },
+    {
+      "label": "Statut",
+      "value": "Alternant"
+    },
+    {
+      "label": "Responsabilité",
+      "value": "Développement front-end et conception des interfaces"
+    },
+    {
+      "label": "Formation suivie",
+      "value": "3e année de BUT, puis mastère ISCOD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "entreprise",
+      "title": "L'entreprise et le besoin",
+      "blocks": [
+        {
+          "title": "Digitaliser la prévention des risques",
+          "paragraphs": [
+            "Cikaba édite des applications qui aident les entreprises à gérer leurs processus QHSE : qualité, hygiène, sécurité et environnement. Elles servent par exemple à suivre une action, à faire avancer un workflow ou à préparer un plan de prévention.",
+            "Ces processus comportent beaucoup d'informations liées entre elles. Le besoin ne se limite donc pas à remplacer un document par un formulaire. Il faut que chaque personne retrouve rapidement ce qui la concerne et comprenne ce qu'il reste à faire."
+          ]
+        },
+        {
+          "title": "Ma vision de l'entreprise",
+          "paragraphs": [
+            "Cikaba est une startup : les besoins évoluent vite et les demandes des clients peuvent modifier les priorités. J'y vois un avantage, car mon travail a un effet visible sur le produit. C'est aussi une exigence : une interface mal comprise gêne directement les personnes chargées de la sécurité."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "title": "Mon rôle dans l'équipe",
+      "blocks": [
+        {
+          "title": "Ce dont je suis responsable",
+          "paragraphs": [
+            "Je développe principalement le front-end des applications avec Vue.js. Je conçois aussi une partie importante des interfaces dans Figma, puis je les présente avant de les développer. J'interviens plus ponctuellement sur l'API et je participe aux mises en production."
+          ]
+        },
+        {
+          "title": "Ce qui relève du collectif",
+          "paragraphs": [
+            "Le Product Owner recueille et priorise les besoins. Les développeurs relisent le code des autres chaque jour et discutent ensemble des choix techniques. Les pipelines de déploiement existaient avant mon arrivée : je les utilise et j'y interviens si nécessaire, mais je ne les ai pas conçus.",
+            "L'équipe travaille en sprints de trois semaines, avec un point quotidien, une revue et une rétrospective."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missions",
+      "title": "Trois missions représentatives",
+      "blocks": [
+        {
+          "title": "Refondre le dashboard",
+          "paragraphs": [
+            "**Le besoin.** J'avais conçu une première version du dashboard à mon arrivée. Environ trois ans plus tard, les écrans de l'application n'organisaient pas tous l'information de la même manière.",
+            "**Ma contribution.** J'ai proposé cette refonte de ma propre initiative. J'ai repris les écrans dans Figma, défini des variables et des composants communs, puis présenté le résultat pour le faire valider.",
+            "**La difficulté.** Il fallait moderniser l'ensemble sans perturber les habitudes des utilisateurs. J'ai donc conservé les comportements existants et concentré le changement sur la hiérarchie des informations.",
+            "**Le résultat.** Les workflows, les entreprises et les actions partagent désormais le même panneau latéral, avec les actions en haut et des sections clairement identifiées."
+          ],
+          "images": [
+            {
+              "src": "/images/competences/front-end/cikaba-workflow.png",
+              "alt": "Vue d'un workflow Cikaba avec sa progression et un panneau latéral détaillant les réponses aux formulaires.",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Un workflow après la refonte : la progression se lit d'abord, les réponses détaillées s'ouvrent ensuite. Cliquez sur l'image pour l'agrandir."
+            }
+          ]
+        },
+        {
+          "title": "Mutualiser un composant de formulaire",
+          "paragraphs": [
+            "**Le besoin.** Deux applications possédaient chacune leur version du même composant de formulaire. Une correction devait donc être faite deux fois, avec un risque d'écart entre les deux.",
+            "**Ma contribution.** J'ai regroupé ce composant dans un package privé. J'y ai séparé l'affichage des formulaires et le service chargé des appels à l'API.",
+            "**La difficulté.** Une erreur dans le package peut toucher toutes les applications qui l'utilisent. J'ai tenu compte des usages existants et limité les droits des jetons qui permettent de le télécharger.",
+            "**Le résultat.** La logique commune se trouve à un seul endroit. Une évolution se prépare une fois, puis chaque application met à jour sa version."
+          ],
+          "diagram": {
+            "title": "Du code dupliqué au package partagé",
+            "steps": [
+              {
+                "title": "Avant",
+                "text": "Deux applications, deux versions du même formulaire."
+              },
+              {
+                "title": "Package privé",
+                "text": "Un composant gère l'affichage, un service gère les échanges avec l'API."
+              },
+              {
+                "title": "Distribution",
+                "text": "Le package est publié dans le registre privé de GitLab."
+              },
+              {
+                "title": "Après",
+                "text": "Chaque application installe le package et choisit quand passer à une nouvelle version."
+              }
+            ]
+          }
+        },
+        {
+          "title": "Clarifier le plan de prévention",
+          "paragraphs": [
+            "**Le besoin.** Un plan de prévention relie des activités, des risques et des mesures. La première interface affichait plusieurs listes sur un même écran. L'utilisation interne et les retours des clients ont montré qu'il était difficile de savoir à quoi se rattachait chaque information.",
+            "**Ma contribution.** J'ai réalisé seul la nouvelle proposition, en échangeant avec le Product Owner sur le parcours attendu.",
+            "**La décision.** J'ai repris un modèle déjà présent dans le produit : une vue principale courte, puis un panneau latéral avec des onglets pour les informations générales, les risques et les mesures.",
+            "**Le résultat.** La vue principale est moins chargée et les relations apparaissent progressivement. Les utilisateurs internes et externes comprennent mieux la fonctionnalité."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verifications",
+      "title": "Vérifier avant de livrer",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Chaque évolution passe par une revue de code, puis par un environnement de test distinct de la production. Les mises en production suivent une feuille de route préparée à l'avance. Pour un problème, je commence par le reproduire et consulter les logs avant de modifier le code."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resultats",
+      "title": "Les résultats et mon recul",
+      "blocks": [
+        {
+          "title": "Pour l'entreprise",
+          "paragraphs": [
+            "Les interfaces suivent des règles communes, conservées dans un design system. Le composant de formulaire n'est plus maintenu en double. J'ai aussi conçu une route d'API plus légère pour une liste d'entreprises : son affichage est passé de plus de 20 secondes à un résultat presque instantané."
+          ]
+        },
+        {
+          "title": "Pour moi",
+          "paragraphs": [
+            "Je suis arrivé sans connaître Vue.js ni le domaine QHSE. Vue.js est devenu ma technologie principale et je peux aujourd'hui discuter d'un besoin métier avant de proposer un écran."
+          ]
+        },
+        {
+          "title": "Ce que je ferais autrement",
+          "paragraphs": [
+            "J'ai longtemps validé mes interfaces par des échanges internes et les retours reçus après la livraison. Je souhaite organiser de courts tests avec des utilisateurs avant le développement. Je veux aussi prendre en charge davantage de fonctionnalités complètes, de l'API à l'interface."
+          ]
+        }
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "title": "La refonte du dashboard en détail",
+      "description": "Design UI/UX, anecdote 1",
+      "href": "/competences/design-ui-ux#anecdote-1"
+    },
+    {
+      "title": "Le package partagé en détail",
+      "description": "Architecture logicielle, anecdote 1",
+      "href": "/competences/architecture-logicielle#anecdote-1"
+    },
+    {
+      "title": "Le plan de prévention en détail",
+      "description": "Résolution de problèmes, anecdote 1",
+      "href": "/competences/resolution-de-problemes#anecdote-1"
+    },
+    {
+      "title": "La liste d'entreprises en détail",
+      "description": "Back-end, anecdote 2",
+      "href": "/competences/back-end#anecdote-2"
+    }
+  ],
+  "projects": []
+}

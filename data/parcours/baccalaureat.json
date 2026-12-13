@@ -1,0 +1,59 @@
+{
+  "slug": "baccalaureat",
+  "facts": [
+    {
+      "label": "Diplôme",
+      "value": "Baccalauréat général"
+    },
+    {
+      "label": "Spécialités",
+      "value": "Mathématiques et informatique"
+    },
+    {
+      "label": "Obtention",
+      "value": "2021"
+    },
+    {
+      "label": "Lieu",
+      "value": "Lyon 6e"
+    }
+  ],
+  "sections": [
+    {
+      "id": "etablissement",
+      "title": "L'établissement",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Le lycée Édouard Herriot est un lycée public général et technologique situé dans le 6e arrondissement de Lyon. Il accueille aussi des classes préparatoires littéraires."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedagogie",
+      "title": "Ma vision de la pédagogie",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Le lycée général donne un cadre plus théorique que les formations que j'ai suivies ensuite. Les mathématiques m'ont habitué à décomposer un problème et à justifier chaque étape d'un raisonnement.",
+            "La spécialité informatique a apporté l'autre moitié : mettre ce raisonnement en pratique dans un programme et constater immédiatement s'il fonctionne."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acquis",
+      "title": "Ce que cette étape a changé",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Le choix de ces deux spécialités a confirmé mon intérêt pour l'informatique. Je me suis ensuite orienté vers un BUT, avec l'envie d'une formation plus concrète et davantage tournée vers les projets."
+          ]
+        }
+      ]
+    }
+  ],
+  "proofs": [],
+  "projects": []
+}

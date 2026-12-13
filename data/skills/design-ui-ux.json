@@ -137,8 +137,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Expériences Cikaba",
-              "href": "/parcours#cikaba"
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
             }
           ]
         },
@@ -194,8 +194,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Expériences Cikaba",
-              "href": "/parcours#cikaba"
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
             }
           ]
         },
@@ -388,8 +388,8 @@
       "label": "Travaux Figma"
     },
     {
-      "label": "Expériences Cikaba",
-      "href": "/parcours#cikaba"
+      "label": "Expérience Cikaba",
+      "href": "/parcours/cikaba"
     },
     {
       "label": "Gliint",
@@ -409,7 +409,7 @@
     },
     {
       "label": "INRAE",
-      "href": "/parcours#inrae"
+      "href": "/parcours/inrae"
     }
   ]
 }

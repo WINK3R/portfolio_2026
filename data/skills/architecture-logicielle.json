@@ -167,8 +167,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Expériences Cikaba",
-              "href": "/parcours#cikaba"
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
             }
           ]
         },
@@ -371,8 +371,8 @@
   },
   "relatedProjects": [
     {
-      "label": "Expériences Cikaba",
-      "href": "/parcours#cikaba"
+      "label": "Expérience Cikaba",
+      "href": "/parcours/cikaba"
     },
     {
       "label": "Gliint",
