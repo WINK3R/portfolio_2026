@@ -40,63 +40,67 @@ function SkillCard({ skill }: Readonly<SkillCardProps>) {
   );
 }
 
-export function SkillsSection({
-  headingLevel: Heading = "h2",
-}: Readonly<{ headingLevel?: "h1" | "h2" }>) {
-  const GroupHeading = Heading === "h1" ? "h2" : "h3";
+export function SkillsMatrixLink() {
+  return (
+    <Link
+      href="/competences/matrice"
+      className="group inline-flex items-center gap-3 rounded-full bg-black px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-black/12 transition hover:-translate-y-0.5 hover:bg-black/82 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+    >
+      Voir ma matrice de compétences
+      <svg
+        aria-hidden="true"
+        className="size-4 transition-transform group-hover:translate-x-0.5"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M5 12h14" />
+        <path d="m13 6 6 6-6 6" />
+      </svg>
+    </Link>
+  );
+}
+
+export function SkillGroups({
+  headingLevel: Heading,
+}: Readonly<{ headingLevel: "h2" | "h3" }>) {
+  const groups = [
+    { title: "Compétences techniques", skills: technicalSkills },
+    { title: "Compétences humaines", skills: nonTechnicalSkills },
+  ];
 
   return (
-    <section
-      id="skills"
-      className="mt-4 py-14 text-white sm:mt-10 sm:py-24 lg:py-28"
-    >
+    <div className="space-y-14">
+      {groups.map((group) => (
+        <div key={group.title}>
+          <Heading className="text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
+            {group.title}
+          </Heading>
+          <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {group.skills.map((skill) => (
+              <SkillCard key={skill.slug} skill={skill} />
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function SkillsSection() {
+  return (
+    <section id="skills" className="mt-4 py-14 sm:mt-10 sm:py-24 lg:py-28">
       <div className="mx-auto w-full max-w-7xl px-6 sm:px-10 lg:px-16">
-        <Heading className="text-center text-3xl font-semibold tracking-[-0.05em] text-black sm:text-5xl lg:text-6xl">
+        <h2 className="text-center text-3xl font-semibold tracking-[-0.05em] text-black sm:text-5xl lg:text-6xl">
           Mes compétences
-        </Heading>
-        <div className="mt-6 flex justify-center">
-          <Link
-            href="/competences/matrice"
-            className="group inline-flex items-center gap-3 rounded-full bg-black px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-black/12 transition hover:-translate-y-0.5 hover:bg-black/82 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
-          >
-            Voir ma matrice de compétences
-            <svg
-              aria-hidden="true"
-              className="size-4 transition-transform group-hover:translate-x-0.5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M5 12h14" />
-              <path d="m13 6 6 6-6 6" />
-            </svg>
-          </Link>
+        </h2>
+        <div className="mb-14 mt-6 flex justify-center">
+          <SkillsMatrixLink />
         </div>
-
-        <div className="mt-14">
-          <GroupHeading className="mt-2 text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
-            Compétences techniques
-          </GroupHeading>
-          <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {technicalSkills.map((skill) => (
-              <SkillCard key={skill.slug} skill={skill} />
-            ))}
-          </div>
-        </div>
-
-        <div className="mt-14">
-          <GroupHeading className="mt-2 text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
-            Compétences humaines
-          </GroupHeading>
-          <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {nonTechnicalSkills.map((skill) => (
-              <SkillCard key={skill.slug} skill={skill} />
-            ))}
-          </div>
-        </div>
+        <SkillGroups headingLevel="h3" />
       </div>
     </section>
   );

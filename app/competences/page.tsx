@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { NavigationBar } from "@/components/navigation-bar";
-import { SkillsSection } from "@/components/skills-section";
+import { PageLayout } from "@/components/page-layout";
+import { SkillGroups, SkillsMatrixLink } from "@/components/skills-section";
 
 export const metadata: Metadata = {
   title: "Mes compétences | Lucas Delanier",
@@ -10,9 +10,13 @@ export const metadata: Metadata = {
 
 export default function SkillsPage() {
   return (
-    <main className="min-h-screen bg-white text-black">
-      <NavigationBar />
-      <SkillsSection headingLevel="h1" />
-    </main>
+    <PageLayout
+      eyebrow="Compétences"
+      title="Mes compétences"
+      description="Dix compétences, cinq techniques et cinq humaines, avec un accès direct à chaque fiche détaillée."
+      actions={<SkillsMatrixLink />}
+    >
+      <SkillGroups headingLevel="h2" />
+    </PageLayout>
   );
 }

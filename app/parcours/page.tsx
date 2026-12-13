@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { JourneySection } from "@/components/journey-section";
-import { NavigationBar } from "@/components/navigation-bar";
+import { JourneyLegend, JourneyTimeline } from "@/components/journey-section";
+import { PageLayout } from "@/components/page-layout";
 
 export const metadata: Metadata = {
   title: "Mon parcours | Lucas Delanier",
@@ -10,11 +10,13 @@ export const metadata: Metadata = {
 
 export default function JourneyPage() {
   return (
-    <main className="min-h-screen bg-white text-black">
-      <NavigationBar />
-      <div className="pt-16">
-        <JourneySection headingLevel="h1" />
-      </div>
-    </main>
+    <PageLayout
+      eyebrow="Formation & expérience"
+      title="Mon parcours"
+      description="Mes étapes les plus récentes en premier, de la formation aux expériences qui ont façonné mon profil."
+      actions={<JourneyLegend />}
+    >
+      <JourneyTimeline />
+    </PageLayout>
   );
 }
