@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function SkillsPage() {
   return (
     <PageLayout
-      eyebrow="Compétences"
+      eyebrow="Savoir-faire & savoir-être"
       title="Mes compétences"
       description="Dix compétences, cinq techniques et cinq humaines, avec un accès direct à chaque fiche détaillée."
       actions={<SkillsMatrixLink />}

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <PageLayout
-      eyebrow="Réalisations"
+      eyebrow="Projets & contributions"
       title="Mes réalisations"
       description="Cinq réalisations regroupées sur une page commune, avec un accès direct à chaque fiche projet et une lecture pensée comme un portfolio structuré."
     >
