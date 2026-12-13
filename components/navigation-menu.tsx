@@ -10,6 +10,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 type NavigationLink = {
   label: string;
   href: string;
+  icon?: string;
 };
 
 export type NavigationItem = NavigationLink & {
@@ -50,6 +51,24 @@ function Identity({ onNavigate }: Readonly<{ onNavigate: () => void }>) {
         Lucas Delanier
       </span>
     </Link>
+  );
+}
+
+function SubmenuLabel({ link }: Readonly<{ link: NavigationLink }>) {
+  return (
+    <>
+      {link.icon ? (
+        <Image
+          src={link.icon}
+          alt=""
+          width={28}
+          height={28}
+          loading="eager"
+          className="size-7 shrink-0 rounded-lg object-cover"
+        />
+      ) : null}
+      {link.label}
+    </>
   );
 }
 
@@ -231,9 +250,9 @@ export function NavigationMenu({
                                               ? "page"
                                               : undefined
                                           }
-                                          className={`block whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium transition hover:bg-black/5 aria-[current=page]:bg-black/[0.07] ${focusRing}`}
+                                          className={`flex items-center gap-3 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium not-aria-[current=page]:hover:bg-black/5 aria-[current=page]:bg-black/[0.07] ${focusRing}`}
                                         >
-                                          {link.label}
+                                          <SubmenuLabel link={link} />
                                         </Link>
                                       </li>
                                     ))}
@@ -371,9 +390,9 @@ export function NavigationMenu({
                                           <Link
                                             href={link.href}
                                             onClick={closeAll}
-                                            className={`block rounded-xl py-2.5 text-sm font-medium text-black/75 ${focusRing}`}
+                                            className={`flex items-center gap-3 rounded-xl py-2.5 text-sm font-medium text-black/75 ${focusRing}`}
                                           >
-                                            {link.label}
+                                            <SubmenuLabel link={link} />
                                           </Link>
                                         </li>
                                       ))}

@@ -6,6 +6,7 @@
   "shortDescription": "Outil web de planification pour Satisfactory, pensé pour modéliser des usines et optimiser des chaînes de production.",
   "coverImage": "/images/projects/sfhelper/sfhelper-banner.png",
   "logo": "/images/projects/sfhelper/sfhelper-logo.png",
+  "icon": "/images/projects/sfhelper/sfhelper-icon.png",
   "screenshots": [
     "/images/projects/sfhelper/image-1.png",
     "/images/projects/sfhelper/image-2.png",

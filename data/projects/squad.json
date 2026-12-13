@@ -6,6 +6,7 @@
   "shortDescription": "Application mobile en développement avec API Spring Boot et bot Discord Python pour créer des salons vocaux à la demande.",
   "coverImage": "/images/projects/squad/squad-banner.png",
   "logo": "/images/projects/squad/squad-logo.png",
+  "icon": "/images/projects/squad/squad-icon.png",
   "screenshotDisplay": "phone",
   "screenshots": [
     "/images/projects/squad/image-1.png",

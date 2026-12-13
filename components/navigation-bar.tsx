@@ -41,6 +41,7 @@ const items: NavigationItem[] = [
         links: allProjects.map((project) => ({
           label: project.title,
           href: `/projects/${project.slug}`,
+          icon: project.icon,
         })),
       },
     ],

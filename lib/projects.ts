@@ -18,6 +18,8 @@ export type Project = {
   shortDescription: string;
   coverImage: string;
   logo: string;
+  /** Logo recadré sans marge, pour les petits formats. */
+  icon: string;
   screenshotDisplay?: "desktop" | "phone";
   screenshots?: string[];
   primaryResource?: {

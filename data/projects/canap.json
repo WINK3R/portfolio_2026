@@ -6,6 +6,7 @@
   "shortDescription": "Application mobile de découverte cinéma et séries, avec swipe, playlists, suivi de visionnage et interactions sociales.",
   "coverImage": "/images/projects/canap/canap-banner.png",
   "logo": "/images/projects/canap/canap-logo.png",
+  "icon": "/images/projects/canap/canap-icon.png",
   "screenshotDisplay": "phone",
   "screenshots": [
     "/images/projects/canap/image-1.png",

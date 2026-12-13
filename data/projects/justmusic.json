@@ -6,6 +6,7 @@
   "shortDescription": "Application mobile sociale de découverte musicale, construite autour du partage quotidien d'une musique et d'un selfie.",
   "coverImage": "/images/projects/justMusic/justMusic-banner.png",
   "logo": "/images/projects/justMusic/justMusic-logo.png",
+  "icon": "/images/projects/justMusic/justMusic-icon.png",
   "screenshotDisplay": "phone",
   "screenshots": [
     "/images/projects/justMusic/image-1.png",
