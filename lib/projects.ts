@@ -10,6 +10,13 @@ export type ProjectSkillLink = {
   href: string;
 };
 
+/** Ce qui existe vraiment, ce qui a été vérifié et ce qui reste à faire. */
+export type ProjectStatus = {
+  done: string[];
+  checked: string[];
+  next: string[];
+};
+
 export type Project = {
   slug: string;
   title: string;
@@ -28,6 +35,8 @@ export type Project = {
   };
   screenPlaceholders: number;
   status: "detailled" | "placeholder";
+  facts: { label: string; value: string }[];
+  currentStatus?: ProjectStatus;
   sections: {
     presentation: TextBlock[];
     objectives: TextBlock[];

@@ -25,6 +25,41 @@
   },
   "screenPlaceholders": 8,
   "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Conception, design et développement"
+    },
+    {
+      "label": "Équipe",
+      "value": "Projet personnel, réalisé seul"
+    },
+    {
+      "label": "Période",
+      "value": "Depuis février 2026"
+    },
+    {
+      "label": "État",
+      "value": "En ligne, offre pas encore commercialisée"
+    }
+  ],
+  "currentStatus": {
+    "done": [
+      "Création, personnalisation et publication d'une page.",
+      "Ajout de contenus depuis plusieurs plateformes, dont YouTube, Spotify et Deezer.",
+      "Collecte des visites et des clics, puis affichage dans le tableau de bord.",
+      "Liaison entre Stripe et les droits d'accès de chaque formule."
+    ],
+    "checked": [
+      "Tests automatisés avec Vitest, notamment sur les données des plateformes, les tuiles et l'éditeur.",
+      "Contrôles manuels de l'affichage sur plusieurs largeurs d'écran."
+    ],
+    "next": [
+      "Ouvrir une bêta restreinte et observer de vrais utilisateurs.",
+      "Améliorer le suivi des erreurs et des coûts des services externes.",
+      "Éprouver tout le cycle de vie d'un abonnement avant la commercialisation."
+    ]
+  },
   "sections": {
     "presentation": [
       {
@@ -90,6 +125,33 @@
         "paragraphs": [
           "Une fois le parcours stabilisé, j'ai structuré l'application avec Next.js et modélisé dans Supabase les profils, les liens, leurs paramètres d'affichage et les événements analytiques.",
           "Les politiques Row Level Security ont été définies au niveau des tables afin qu'un compte authentifié ne puisse consulter ou modifier que ses propres données. Les pages publiques disposent uniquement des accès nécessaires à leur affichage, ce qui évite de faire reposer la séparation des comptes sur la seule interface."
+        ],
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : qui peut lire les statistiques d'une page",
+            "source": "Gliint, migration SQL de Supabase. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+            "lines": [
+              "create policy \"Owners with analytics access can read page daily stats\"",
+              "on analytics.page_daily_stats",
+              "for select",
+              "to authenticated",
+              "using (",
+              "  -- 1. La formule du compte donne-t-elle accès aux statistiques ?",
+              "  public.billing_can_access_analytics_for_user(auth.uid())",
+              "  -- 2. La page appartient-elle bien à la personne connectée ?",
+              "  and exists (",
+              "    select 1",
+              "    from public.pages",
+              "    where pages.id = page_daily_stats.page_id",
+              "      and pages.owner_id = auth.uid()",
+              "  )",
+              ");"
+            ],
+            "explanation": [
+              "La base applique elle-même les deux contrôles. Si un écran oubliait de filtrer les données, la requête ne renverrait pas pour autant les statistiques d'un autre compte.",
+              "En contrepartie, une partie des règles se trouve dans des migrations SQL. Il faut donc les relire avec la même attention que le code de l'application."
+            ]
+          }
         ]
       },
       {
@@ -110,15 +172,64 @@
         "title": "Mettre en place les statistiques",
         "paragraphs": [
           "La partie analytics a été construite autour d'événements enregistrés lors des consultations et des clics. Les données brutes sont ensuite regroupées par période, contenu, appareil ou provenance afin d'alimenter les indicateurs et graphiques du tableau de bord.",
-          "TanStack Query est utilisé côté interface pour gérer le chargement, la mise en cache et le rafraîchissement des différentes vues sans multiplier la logique asynchrone dans les composants. J'ai également prévu des états vides et des périodes de comparaison, afin que l'écran reste compréhensible avant même qu'un profil ait généré beaucoup de trafic."
-        ]
+          "TanStack Query est utilisé côté interface pour gérer le chargement, la mise en cache et le rafraîchissement des différentes vues sans multiplier la logique asynchrone dans les composants. J'ai également prévu des états vides et des périodes de comparaison, afin que l'écran reste compréhensible avant même qu'un profil ait généré beaucoup de trafic.",
+          "Un clic peut être envoyé deux fois, par exemple lorsque le réseau est instable et que le navigateur réessaie. Pour ne pas le compter en double, chaque événement reçoit un identifiant unique dès sa création."
+        ],
+        "diagram": {
+          "title": "D'un clic au graphique",
+          "steps": [
+            {
+              "title": "Page publique",
+              "text": "Si le visiteur a accepté la mesure d'audience, une visite ou un clic crée un événement avec un identifiant unique."
+            },
+            {
+              "title": "Route de collecte",
+              "text": "Le serveur limite le nombre de requêtes, ignore les robots connus et vérifie le format des données."
+            },
+            {
+              "title": "Enregistrement",
+              "text": "La base refuse un identifiant déjà présent. Un événement reçu deux fois n'est donc compté qu'une fois."
+            },
+            {
+              "title": "Regroupement",
+              "text": "Une fonction SQL calcule les totaux par jour. Elle recalcule les trois derniers jours pour intégrer les événements arrivés en retard."
+            },
+            {
+              "title": "Tableau de bord",
+              "text": "La personne connectée consulte les totaux de ses propres pages."
+            }
+          ],
+          "caption": "Schéma simplifié. Le regroupement évite de relire tous les événements à chaque ouverture du tableau de bord."
+        }
       },
       {
         "title": "Préparer les abonnements avec Stripe",
         "paragraphs": [
           "J'ai enfin préparé la gestion des abonnements avec Stripe. Le paiement est initié depuis l'application, puis les événements Stripe reçus par webhook mettent à jour le statut de l'abonnement dans Supabase.",
           "Les fonctionnalités payantes sont contrôlées à partir de cet état côté serveur et pas uniquement masquées dans l'interface. Cette séparation permet de traiter les renouvellements, annulations ou paiements échoués sans demander à l'utilisateur de resynchroniser manuellement son compte."
-        ]
+        ],
+        "diagram": {
+          "title": "Du paiement à l'ouverture des droits",
+          "steps": [
+            {
+              "title": "Paiement",
+              "text": "La personne paie sur une page de Stripe. Ses données bancaires ne passent pas par Gliint."
+            },
+            {
+              "title": "Message signé",
+              "text": "Stripe prévient Gliint. Le serveur vérifie la signature et refuse un message qui n'en a pas."
+            },
+            {
+              "title": "Synchronisation",
+              "text": "La formule, le statut et la fin de période sont enregistrés dans Supabase."
+            },
+            {
+              "title": "Contrôle d'accès",
+              "text": "Le serveur lit cet état avant d'autoriser une fonctionnalité payante."
+            }
+          ],
+          "caption": "Ce trajet sert aussi aux changements et aux annulations : Stripe reste la référence de l'abonnement."
+        }
       },
       {
         "title": "Tester avant chaque mise en ligne",
@@ -200,12 +311,7 @@
       }
     ]
   },
-  "stack": [
-    "Next.js",
-    "Supabase",
-    "Vercel",
-    "Stripe"
-  ],
+  "stack": ["Next.js", "Supabase", "Vercel", "Stripe"],
   "skills": [
     {
       "label": "Front-end",

@@ -24,6 +24,24 @@
   ],
   "screenPlaceholders": 8,
   "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Conception et développement, surtout API et bot Discord"
+    },
+    {
+      "label": "Équipe",
+      "value": "Projet d'équipe"
+    },
+    {
+      "label": "Période",
+      "value": "Depuis septembre 2025"
+    },
+    {
+      "label": "État",
+      "value": "En développement"
+    }
+  ],
   "sections": {
     "presentation": [
       {
@@ -87,10 +105,88 @@
         ]
       },
       {
+        "title": "Maîtriser les appels simultanés au catalogue de jeux",
+        "paragraphs": [
+          "Les informations sur les jeux proviennent d'un service externe, IGDB, qui limite le nombre de requêtes par seconde. Si plusieurs joueurs lancent une recherche au même instant, l'API peut dépasser cette limite et recevoir des refus.",
+          "J'ai placé un limiteur devant tous les appels à IGDB. Chaque requête doit obtenir un jeton avant de partir. Quatre jetons sont disponibles au maximum, et un nouveau est ajouté tous les quarts de seconde."
+        ],
+        "diagram": {
+          "title": "Cinq recherches au même moment",
+          "steps": [
+            {
+              "title": "Requêtes 1 à 4",
+              "text": "Elles prennent les quatre jetons disponibles et partent aussitôt."
+            },
+            {
+              "title": "Requête 5",
+              "text": "Elle attend un jeton au lieu de provoquer un refus d'IGDB."
+            },
+            {
+              "title": "250 ms plus tard",
+              "text": "Un jeton est ajouté. La requête 5 part à son tour."
+            }
+          ],
+          "caption": "Les requêtes en attente sont servies dans leur ordre d'arrivée."
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : attendre son tour",
+            "source": "Squad, IgdbRateLimiter.java. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+            "lines": [
+              "// « true » : les requêtes sont servies dans leur ordre d'arrivée.",
+              "this.semaphore = new Semaphore(burst, true);",
+              "",
+              "private void refill() {",
+              "    // On ne dépasse jamais le nombre maximal de jetons.",
+              "    int missing = burst - semaphore.availablePermits();",
+              "    if (missing > 0) {",
+              "        semaphore.release(1);",
+              "    }",
+              "}",
+              "",
+              "public void acquire() {",
+              "    try {",
+              "        semaphore.acquire();",
+              "    } catch (InterruptedException e) {",
+              "        Thread.currentThread().interrupt();",
+              "        throw new IllegalStateException(\"Interrupted while waiting\", e);",
+              "    }",
+              "}"
+            ],
+            "explanation": [
+              "Le reste du code n'a pas à connaître cette contrainte : il appelle acquire() avant chaque requête. En contrepartie, une forte affluence se traduit par une attente plus longue pour les derniers arrivés."
+            ]
+          }
+        ]
+      },
+      {
         "title": "Définir des contrats d'échange explicites",
         "paragraphs": [
           "J'ai structuré les échanges autour de contrats explicites afin que l'application mobile ne dépende pas directement du modèle interne du serveur. Les réponses indiquent à la fois les données utiles et les erreurs métier que l'interface peut traduire clairement. Cette séparation facilite l'évolution du backend et évite qu'un changement de stockage impose de réécrire les écrans React Native."
-        ]
+        ],
+        "diagram": {
+          "title": "Ce que chaque service vérifie",
+          "parallel": true,
+          "steps": [
+            {
+              "title": "Application mobile",
+              "text": "Elle contrôle le format des données envoyées et reçues avant de les afficher."
+            },
+            {
+              "title": "API",
+              "text": "Elle vérifie le jeton de connexion et retrouve le compte correspondant."
+            },
+            {
+              "title": "Bot Discord",
+              "text": "Il refuse une demande mal formée et vérifie que le serveur Discord est accessible."
+            },
+            {
+              "title": "Discord",
+              "text": "Il applique les permissions : seuls les joueurs invités peuvent rejoindre le salon."
+            }
+          ],
+          "caption": "Chaque service contrôle ce qu'il reçoit, même lorsque la demande vient d'un autre composant de Squad."
+        }
       },
       {
         "title": "Limiter le rôle du bot Discord",
@@ -117,7 +213,29 @@
         "paragraphs": [
           "Le nettoyage des salons a demandé de raisonner sur la fin de vie d'une partie. Un salon ne doit pas rester ouvert indéfiniment après la fin de la session, mais sa suppression ne doit pas interrompre un groupe encore actif.",
           "J'ai donc prévu une fermeture liée à l'état de la partie, complétée par une vérification des salons devenus orphelins. Cette logique reste en cours de consolidation, notamment pour les suppressions effectuées directement depuis Discord."
-        ]
+        ],
+        "diagram": {
+          "title": "La fin de vie d'un salon",
+          "steps": [
+            {
+              "title": "Salon vide",
+              "text": "Le bot le détecte lorsque le dernier joueur part."
+            },
+            {
+              "title": "Deux minutes d'attente",
+              "text": "Si quelqu'un revient, la suppression est annulée."
+            },
+            {
+              "title": "Compte à rebours",
+              "text": "Le bot annonce la suppression une minute avant."
+            },
+            {
+              "title": "Dernière vérification",
+              "text": "Le salon est supprimé seulement s'il est toujours vide."
+            }
+          ],
+          "caption": "Cette attente évite de supprimer le salon d'un joueur qui a seulement perdu sa connexion."
+        }
       },
       {
         "title": "Tester chaque brique, puis l'ensemble",
@@ -131,6 +249,13 @@
         "title": "Mon rôle : concevoir et relier les trois composants",
         "paragraphs": [
           "Mon rôle sur Squad couvre la conception générale du produit et l'intégration de ses trois composants. Je travaille sur les parcours React Native, les règles portées par Spring Boot et les interactions du bot Python avec Discord. Cette position transversale est utile pour suivre une action de bout en bout et identifier précisément le composant responsable lorsqu'un problème apparaît."
+        ]
+      },
+      {
+        "title": "Ma contribution et celle de l'équipe",
+        "paragraphs": [
+          "Squad est développé en équipe. J'ai réalisé le bot Discord et la plus grande partie de l'API, notamment l'accès au catalogue de jeux et la gestion des appels simultanés. Dans l'application mobile, j'ai surtout travaillé sur la fiche d'un jeu, la messagerie, les notifications et l'écran de création d'un groupe.",
+          "Mes coéquipiers ont mis en place les bases du projet mobile et l'authentification, les écrans d'inscription et de profil, ainsi que la liaison d'un compte Discord."
         ]
       },
       {
@@ -194,6 +319,12 @@
         ]
       },
       {
+        "title": "Un limiteur propre à chaque serveur",
+        "paragraphs": [
+          "Le limiteur d'appels fonctionne dans la mémoire d'un seul serveur. Si l'API était lancée en deux exemplaires, chacun aurait ses quatre jetons et la limite d'IGDB pourrait être dépassée. Ce choix suffit pour la version actuelle. Pour plusieurs serveurs, il faudrait partager le compteur, par exemple dans Redis, et conserver les réponses les plus demandées pour réduire les appels."
+        ]
+      },
+      {
         "title": "Définir plus tôt les états possibles",
         "paragraphs": [
           "Avec du recul, j'aurais défini plus tôt un modèle explicite des états de la partie et du salon. Des valeurs comme en attente, prêt, erreur ou fermé permettent de raisonner plus proprement qu'une accumulation de booléens. Elles facilitent aussi l'affichage mobile et la reprise d'une opération après un échec."
@@ -207,12 +338,7 @@
       }
     ]
   },
-  "stack": [
-    "React Native",
-    "Spring Boot",
-    "Python",
-    "Discord Bot"
-  ],
+  "stack": ["React Native", "Spring Boot", "Python", "Discord Bot"],
   "skills": [
     {
       "label": "Front-end",

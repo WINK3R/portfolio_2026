@@ -13,6 +13,7 @@ import {
 import { NavigationBar } from "@/components/navigation-bar";
 import { PageSummary } from "@/components/page-summary";
 import { ProjectScreenshotsMarquee } from "@/components/project-screenshots-marquee";
+import { ProjectStatusCard } from "@/components/project-status-card";
 import { SkillIcon } from "@/components/skill-icon";
 import { allProjects, getProjectBySlug } from "@/lib/projects";
 import { getSkillBySlug } from "@/lib/skills";
@@ -165,6 +166,21 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           />
 
           <div className="px-5 py-7 sm:px-8 sm:py-10 lg:px-12 lg:py-12">
+            <section className="mb-4 rounded-[22px] bg-neutral-50 p-4 sm:rounded-[28px] sm:p-6">
+              <h2 className="text-base font-semibold text-black">
+                Le projet en bref
+              </h2>
+              <dl className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                {project.facts.map((fact) => (
+                  <div key={fact.label}>
+                    <dt className="text-sm text-black/60">{fact.label}</dt>
+                    <dd className="mt-1 font-semibold leading-6 text-black">
+                      {fact.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
             <section className="rounded-[22px] bg-neutral-50 p-4 sm:rounded-[28px] sm:p-6">
               <h2 className="text-base font-semibold text-black">
                 Technologies utilisées
@@ -192,13 +208,16 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               </ul>
             </section>
 
-            <div className="mt-10 grid gap-10 lg:mt-14 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-14">
+            <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-10 lg:mt-14 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-14">
               <div>
                 <PageSummary items={summaryItems} />
               </div>
               <div className="space-y-14">
                 {detailSections.map(({ key, id, title }) => (
                   <DetailSection key={id} id={id} title={title}>
+                    {key === "aftermath" && project.currentStatus ? (
+                      <ProjectStatusCard status={project.currentStatus} />
+                    ) : null}
                     {key === "steps" ? (
                       <StepBlocks blocks={project.sections[key]} />
                     ) : (

@@ -21,6 +21,38 @@
   ],
   "screenPlaceholders": 6,
   "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Développeur full-stack et designer"
+    },
+    {
+      "label": "Équipe",
+      "value": "Trois personnes"
+    },
+    {
+      "label": "Période",
+      "value": "De juillet 2023 à février 2024"
+    },
+    {
+      "label": "État",
+      "value": "Publiée sur Google Play, plus disponible aujourd'hui"
+    }
+  ],
+  "currentStatus": {
+    "done": [
+      "La version publiée couvrait la connexion, la recherche d'un morceau, la publication, le fil, les commentaires, les J'aime et la sauvegarde.",
+      "L'application n'est plus disponible sur le Google Play Store."
+    ],
+    "checked": [
+      "Essais manuels des parcours principaux, réalisés en équipe sur plusieurs appareils.",
+      "Installation de la version signée en dehors de nos environnements de développement."
+    ],
+    "next": [
+      "Automatiser les tests des parcours critiques.",
+      "Traiter le signalement, la modération et la suppression des comptes avant toute remise en ligne."
+    ]
+  },
   "sections": {
     "presentation": [
       {
@@ -112,7 +144,33 @@
         "paragraphs": [
           "Le fil social a demandé plusieurs ajustements. Chaque carte devait afficher une photographie, les informations du morceau et les compteurs d'interaction sans devenir trop chargée. Nous avons progressivement réduit les éléments secondaires et déplacé certaines actions dans des vues dédiées, notamment les commentaires.",
           "Il fallait également mettre à jour l'interface immédiatement après un J'aime ou une sauvegarde, tout en conservant Firebase comme source de vérité en cas d'échec de l'opération."
-        ]
+        ],
+        "diagram": {
+          "title": "Le parcours d'une publication",
+          "steps": [
+            {
+              "title": "Disponibilité",
+              "text": "L'application vérifie que la personne n'a pas encore publié aujourd'hui."
+            },
+            {
+              "title": "Morceau",
+              "text": "La recherche interroge le catalogue Spotify."
+            },
+            {
+              "title": "Contexte",
+              "text": "La personne peut ajouter un selfie, une description et un lieu."
+            },
+            {
+              "title": "Enregistrement",
+              "text": "La publication rejoint le fil et alimente l'historique musical du profil."
+            },
+            {
+              "title": "Fil",
+              "text": "Les publications arrivent par groupes de dix, les plus récentes en premier."
+            }
+          ],
+          "caption": "Le chargement par groupes évite de télécharger tout l'historique à l'ouverture du fil."
+        }
       },
       {
         "title": "Stabiliser et publier sur le Google Play Store",
@@ -133,6 +191,14 @@
         "title": "Mon rôle entre design et développement",
         "paragraphs": [
           "Mon rôle associait développement fullstack et design. J'ai participé à la définition de l'identité visuelle et des parcours, puis à leur traduction dans Flutter et Firebase. Cette position transversale m'a souvent amené à expliquer les conséquences techniques d'un choix de maquette ou, inversement, à proposer une solution visuelle lorsqu'une fonctionnalité devenait trop complexe pour le temps disponible."
+        ]
+      },
+      {
+        "title": "Ma contribution et celle de l'équipe",
+        "paragraphs": [
+          "Dans le code, j'ai surtout développé les écrans et les composants du parcours social : le fil d'actualité, la création d'une publication, les profils, l'historique, l'ajout d'amis et la barre de navigation. J'ai également relié ces écrans aux données préparées par l'équipe.",
+          "Les écrans de connexion et d'inscription, les services d'authentification, les notifications et la plus grande partie des services de publication ont été développés par mes coéquipiers. Je suis intervenu plus ponctuellement sur ces parties.",
+          "Cette répartition avait un avantage : chacun avançait sur un périmètre clair. Elle demandait en contrepartie de se mettre d'accord tôt sur la forme des données."
         ]
       },
       {
@@ -192,6 +258,13 @@
         ]
       },
       {
+        "title": "Deux J'aime au même moment",
+        "paragraphs": [
+          "Notre gestion des J'aime avait une faiblesse. L'application lisait la liste des personnes, la modifiait sur le téléphone, puis réécrivait la liste entière. Si deux personnes aimaient la même publication au même instant, la seconde écriture pouvait effacer la première.",
+          "Firebase propose une opération qui ajoute un élément sans réécrire toute la liste. Je l'ai utilisée plus tard dans Canap pour la liste d'amis. C'est un bon exemple de ce que ce projet m'a appris : un parcours qui fonctionne seul sur un téléphone doit aussi être pensé pour plusieurs utilisateurs simultanés."
+        ]
+      },
+      {
         "title": "Un périmètre ambitieux pour l'équipe",
         "paragraphs": [
           "Avec du recul, notre périmètre initial restait ambitieux pour trois personnes. Nous avons parfois développé plusieurs fonctions en parallèle alors qu'il aurait été plus efficace de stabiliser entièrement le parcours de publication avant d'enrichir les interactions.",
@@ -207,13 +280,7 @@
       }
     ]
   },
-  "stack": [
-    "Flutter",
-    "Firebase",
-    "Figma",
-    "Google Auth",
-    "Spotify API"
-  ],
+  "stack": ["Flutter", "Firebase", "Figma", "Google Auth", "Spotify API"],
   "skills": [
     {
       "label": "Front-end",

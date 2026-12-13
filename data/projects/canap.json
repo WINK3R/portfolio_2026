@@ -20,6 +20,40 @@
   ],
   "screenPlaceholders": 8,
   "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Conception, design et développement"
+    },
+    {
+      "label": "Équipe",
+      "value": "Projet personnel, réalisé seul"
+    },
+    {
+      "label": "Période",
+      "value": "D'octobre 2024 à août 2025"
+    },
+    {
+      "label": "État",
+      "value": "Fonctionnelle, non publiée"
+    }
+  ],
+  "currentStatus": {
+    "done": [
+      "Découverte de films et de séries par swipe, avec filtres par catégorie et par genre.",
+      "Listes personnelles, historique et suivi des épisodes par saison.",
+      "Comptes, demandes d'amis, commentaires et réactions."
+    ],
+    "checked": [
+      "Parcours principaux rejoués à la main sur plusieurs formats d'iPhone.",
+      "Aucune mesure d'usage : l'application n'a pas été diffusée au public."
+    ],
+    "next": [
+      "Écrire des tests automatisés, car les contrôles sont encore manuels.",
+      "Gérer l'utilisation hors connexion.",
+      "Relire les règles d'accès Firebase avant toute publication."
+    ]
+  },
   "sections": {
     "presentation": [
       {
@@ -68,13 +102,100 @@
         "paragraphs": [
           "J'ai commencé par définir les parcours essentiels : découvrir un contenu, consulter sa fiche, le conserver, organiser une playlist et suivre une série. Cette première étape m'a permis de distinguer ce qui devait être accessible dès la carte de découverte de ce qui pouvait rester dans une vue détaillée.",
           "Le titre, l'affiche, les genres et un résumé court facilitent la décision immédiate, tandis que les informations secondaires sont consultables sans alourdir l'écran principal."
-        ]
+        ],
+        "diagram": {
+          "title": "L'ordre de développement",
+          "steps": [
+            {
+              "title": "Octobre et novembre 2024",
+              "text": "Création du projet, accès au catalogue TMDB, navigation et fiches détaillées."
+            },
+            {
+              "title": "Décembre 2024",
+              "text": "Carte de découverte et geste de swipe."
+            },
+            {
+              "title": "Janvier à mars 2025",
+              "text": "Listes personnelles, saisons, épisodes et pourcentage de progression."
+            },
+            {
+              "title": "Mars à mai 2025",
+              "text": "Demandes d'amis et gestion des relations."
+            },
+            {
+              "title": "Juin 2025",
+              "text": "Modèle commun aux films, séries, saisons et épisodes."
+            },
+            {
+              "title": "Août 2025",
+              "text": "Dernières corrections."
+            }
+          ],
+          "caption": "J'ai gardé les fonctions sociales pour la fin : elles n'ont d'intérêt que si l'on peut déjà découvrir et conserver un contenu."
+        }
       },
       {
         "title": "Développer le swipe en Swift",
         "paragraphs": [
           "Le développement a été réalisé en Swift afin de construire une expérience native pour iOS. J'ai d'abord mis en place la navigation et les composants communs, puis le mécanisme de cartes superposées utilisé pour le swipe.",
-          "La difficulté était de synchroniser le geste, l'animation et la donnée affichée. Une carte ne devait être retirée qu'après une décision complète, et l'interface devait rester cohérente si l'utilisateur interrompait son geste ou si le prochain contenu n'était pas encore chargé."
+          "La difficulté était de synchroniser le geste, l'animation et la donnée affichée. Une carte ne devait être retirée qu'après une décision complète, et l'interface devait rester cohérente si l'utilisateur interrompait son geste ou si le prochain contenu n'était pas encore chargé.",
+          "Je mesure la distance parcourue par le doigt. En dessous de 110 points, je considère que la personne hésite et la carte revient à sa place. Au-delà, la direction détermine l'action. Pendant le mouvement, un texte apparaît sur l'affiche pour annoncer le résultat du geste avant que le doigt soit relâché."
+        ],
+        "diagram": {
+          "title": "Une direction, une action",
+          "parallel": true,
+          "steps": [
+            {
+              "title": "Vers la droite",
+              "text": "Le contenu rejoint les J'aime, puis la carte suivante apparaît."
+            },
+            {
+              "title": "Vers la gauche",
+              "text": "Le contenu est écarté."
+            },
+            {
+              "title": "Vers le bas",
+              "text": "La carte reprend sa place et une fenêtre propose de choisir une liste."
+            },
+            {
+              "title": "Vers le haut",
+              "text": "Le contenu est passé, sans avis."
+            },
+            {
+              "title": "Geste trop court",
+              "text": "La carte revient au centre et rien n'est enregistré."
+            }
+          ]
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : décider à la fin du geste",
+            "source": "Canap, SwipeablePosterMovie.swift. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+            "lines": [
+              ".onEnded { _ in",
+              "    if offset.width > 110 {",
+              "        // La carte sort de l'écran avant d'être retirée de la liste.",
+              "        withAnimation(.spring(duration: 0.8)) {",
+              "            offset.width = 500",
+              "            rotation = 15",
+              "        }",
+              "        DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {",
+              "            onSwipeRight()",
+              "        }",
+              "    } else {",
+              "        // Geste trop court : retour à la position de départ.",
+              "        withAnimation(.spring(duration: 0.8)) {",
+              "            offset = .zero",
+              "            rotation = 0",
+              "        }",
+              "    }",
+              "}"
+            ],
+            "explanation": [
+              "L'extrait montre une seule direction. Le court délai laisse l'animation commencer avant de retirer la carte. Sans lui, la carte disparaîtrait d'un coup.",
+              "Deux cartes sont superposées, ce qui rend la suivante visible pendant le geste. Lorsqu'il en reste trois en mémoire, l'application demande la page suivante à TMDB."
+            ]
+          }
         ]
       },
       {
@@ -82,7 +203,29 @@
         "paragraphs": [
           "J'ai ensuite intégré TMDB comme source principale du catalogue. Les réponses de l'API n'ont cependant pas exactement la même structure pour un film et une série : certains champs changent de nom, d'autres n'existent que pour un type de contenu. Une première intégration traitait ces réponses directement dans les écrans et multipliait les conditions.",
           "J'ai remplacé cette logique par des modèles adaptés à l'application, alimentés par une couche de transformation. L'interface pouvait ainsi manipuler un contenu commun pour l'affichage tout en conservant les informations spécifiques nécessaires aux séries."
-        ]
+        ],
+        "diagram": {
+          "title": "De TMDB à l'écran",
+          "steps": [
+            {
+              "title": "Appel",
+              "text": "Un seul composant construit les adresses, demande les textes en français et refuse une réponse en erreur."
+            },
+            {
+              "title": "Service",
+              "text": "Il signale le chargement aux écrans et renvoie une liste vide si l'appel échoue."
+            },
+            {
+              "title": "Modèle commun",
+              "text": "Films, séries, saisons et épisodes exposent le même titre, la même affiche et la même année."
+            },
+            {
+              "title": "Écran",
+              "text": "La carte affiche le contenu sans connaître son format d'origine."
+            }
+          ],
+          "caption": "Ajouter un type de contenu se fait dans le modèle commun, sans modifier chaque écran."
+        }
       },
       {
         "title": "Traiter les données incomplètes",
@@ -96,13 +239,82 @@
         "paragraphs": [
           "Firebase a ensuite été ajouté pour l'authentification et la conservation des données utilisateur. Les comptes, playlists, commentaires, réactions, relations entre amis et suivis de séries ont été séparés des données éditoriales de TMDB.",
           "L'application enregistre l'identifiant externe du contenu et les choix propres à l'utilisateur, puis récupère les informations actualisées lorsque cela est utile. Cette séparation évite de recopier inutilement l'intégralité du catalogue dans la base de l'application."
+        ],
+        "codeExcerpts": [
+          {
+            "title": "Organisation des données dans Firestore",
+            "source": "Canap, structure simplifiée des documents.",
+            "lines": [
+              "users/{utilisateur}",
+              "  Likes/{contenu}          mediaId, mediaType, timestamp",
+              "  Watchlist/{contenu}      mediaId, mediaType, timestamp",
+              "  Historic/{contenu}       mediaId, mediaType, timestamp",
+              "  Collections/{liste}      titre, emoji, confidentialité",
+              "    Medias/{contenu}       mediaId, mediaType, timestamp",
+              "  friend_requests/{ami}    demandes reçues"
+            ],
+            "explanation": [
+              "Je n'enregistre que l'identifiant TMDB, le type et la date. Le titre et l'affiche sont demandés à TMDB lors de l'affichage. Cela évite de conserver une copie qui vieillit, mais rend l'affichage des listes dépendant du réseau.",
+              "Chaque liste est rangée sous le compte de l'utilisateur connecté. Son identifiant provient de la session Firebase."
+            ]
+          }
         ]
       },
       {
         "title": "Concevoir le suivi des épisodes",
         "paragraphs": [
           "Le suivi des séries a représenté la seconde difficulté majeure. Un simple état vu ou à voir ne suffisait pas, car l'utilisateur devait retrouver sa progression à l'échelle des saisons et des épisodes. J'ai donc conçu une structure qui associe un utilisateur, une série et les épisodes marqués comme visionnés.",
-          "L'interface calcule ensuite l'avancement et permet de reprendre la série. Cette fonctionnalité reste distincte des playlists de films, tout en réutilisant les mêmes principes de sauvegarde et de synchronisation."
+          "L'interface calcule ensuite l'avancement et permet de reprendre la série. Cette fonctionnalité reste distincte des playlists de films, tout en réutilisant les mêmes principes de sauvegarde et de synchronisation.",
+          "La règle de calcul est simple : le nombre d'épisodes vus, divisé par le nombre d'épisodes que TMDB annonce pour la saison. Si un épisode s'ajoute plus tard, le total change à l'ouverture suivante et le pourcentage baisse, ce qui signale qu'il reste un épisode à voir. Ce pourcentage est calculé par saison. Il n'existe pas encore pour la série entière."
+        ],
+        "diagram": {
+          "title": "Marquer un épisode comme vu",
+          "steps": [
+            {
+              "title": "Action",
+              "text": "La personne coche un épisode dans la page de la saison."
+            },
+            {
+              "title": "Enregistrement",
+              "text": "L'identifiant de l'épisode est ajouté à son historique dans Firebase."
+            },
+            {
+              "title": "Calcul",
+              "text": "L'application compare l'historique avec les épisodes de la saison."
+            },
+            {
+              "title": "Affichage",
+              "text": "Le pourcentage s'anime jusqu'à sa nouvelle valeur."
+            },
+            {
+              "title": "Retour dans l'application",
+              "text": "L'historique est rechargé depuis Firebase, ce qui permet de retrouver la progression."
+            }
+          ]
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : calculer la progression d'une saison",
+            "source": "Canap, SeasonDetailsViewModel.swift. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+            "lines": [
+              "func getPourcentageViewed() {",
+              "    guard let season = seasonDetails else { return }",
+              "    let allEpisodes = season.episodes",
+              "    // Une saison sans épisode annoncé provoquerait une division par zéro.",
+              "    guard !allEpisodes.isEmpty else { return }",
+              "",
+              "    let seenEpisodes = allEpisodes.filter { episode in",
+              "        collectionStore.historic.contains { $0.mediaId == episode.id }",
+              "    }",
+              "",
+              "    viewPourcentage =",
+              "        Double(seenEpisodes.count) / Double(allEpisodes.count) * 100",
+              "}"
+            ],
+            "explanation": [
+              "La progression n'est pas enregistrée : elle est recalculée à partir des épisodes vus. Il n'y a donc pas deux informations à maintenir d'accord."
+            ]
+          }
         ]
       },
       {
@@ -110,13 +322,35 @@
         "paragraphs": [
           "Les fonctionnalités sociales ont été ajoutées après la stabilisation de ces parcours. Une réaction par emoji offre une lecture rapide d'un avis, tandis que le commentaire permet de le préciser.",
           "Pour les amis, l'application stocke la relation entre deux comptes et limite les informations affichées à ce qui est utile à la découverte. J'ai veillé à ce qu'une action soit immédiatement visible dans l'interface, puis confirmée par Firebase, avec un retour à l'état précédent si l'enregistrement échoue."
-        ]
+        ],
+        "diagram": {
+          "title": "Devenir amis dans Canap",
+          "steps": [
+            {
+              "title": "Demande",
+              "text": "Elle est enregistrée chez la personne invitée, avec l'état « en attente »."
+            },
+            {
+              "title": "Réponse",
+              "text": "La personne accepte ou refuse. Dans les deux cas, la demande est supprimée."
+            },
+            {
+              "title": "Relation",
+              "text": "Après une acceptation, chaque compte est ajouté à la liste d'amis de l'autre."
+            },
+            {
+              "title": "Retour visuel",
+              "text": "Un message confirme l'ajout ou signale que l'opération a échoué."
+            }
+          ]
+        }
       },
       {
         "title": "Tester sur plusieurs formats d'iPhone",
         "paragraphs": [
           "Enfin, j'ai testé les principaux parcours sur plusieurs formats d'iPhone et dans différentes conditions de chargement. Ces vérifications ont notamment permis de corriger des cartes trop hautes sur les petits écrans, des textes tronqués et des états vides peu compréhensibles.",
-          "L'application n'a pas été déployée ni publiée sur l'App Store. La version actuelle constitue une base fonctionnelle qui doit encore être consolidée avant une diffusion publique."
+          "L'application n'a pas été déployée ni publiée sur l'App Store. La version actuelle constitue une base fonctionnelle qui doit encore être consolidée avant une diffusion publique.",
+          "Ces contrôles étaient manuels. Le projet ne contient pas encore de tests automatisés, ce qui rend une régression plus difficile à repérer."
         ]
       }
     ],
@@ -196,6 +430,13 @@
         ]
       },
       {
+        "title": "Deux choix de données à revoir",
+        "paragraphs": [
+          "Dans l'historique, j'identifie un contenu uniquement par son numéro TMDB. Or TMDB numérote séparément les films, les séries et les épisodes. Un film et un épisode peuvent donc porter le même numéro et être confondus. J'ajouterais aujourd'hui le type de contenu à l'identifiant.",
+          "L'acceptation d'un ami réalise trois écritures successives. Si la connexion se coupe au milieu, la relation peut n'exister que d'un côté. Je les regrouperais dans une seule opération, que Firebase valide ou annule en entier."
+        ]
+      },
+      {
         "title": "Le choix d'une application iOS native",
         "paragraphs": [
           "Enfin, le choix d'une application iOS native offre une bonne maîtrise de l'expérience, mais limite naturellement la disponibilité à une plateforme. Ce choix était pertinent pour approfondir Swift et les usages iOS. Dans une perspective produit, il faudrait toutefois comparer le coût d'une version Android séparée avec celui d'une base multiplateforme avant de poursuivre le développement."
@@ -203,11 +444,7 @@
       }
     ]
   },
-  "stack": [
-    "Swift",
-    "Firebase",
-    "TMDB API"
-  ],
+  "stack": ["Swift", "Firebase", "TMDB API"],
   "skills": [
     {
       "label": "Front-end",

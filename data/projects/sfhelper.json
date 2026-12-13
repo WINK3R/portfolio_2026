@@ -19,6 +19,41 @@
   },
   "screenPlaceholders": 4,
   "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Conception et développement"
+    },
+    {
+      "label": "Équipe",
+      "value": "Projet personnel, réalisé seul"
+    },
+    {
+      "label": "Période",
+      "value": "Mai 2026, puis améliorations ponctuelles"
+    },
+    {
+      "label": "État",
+      "value": "En ligne et utilisé chaque semaine"
+    }
+  ],
+  "currentStatus": {
+    "done": [
+      "Calcul d'une usine à partir d'un objectif de production ou des ressources disponibles.",
+      "Choix des recettes selon plusieurs stratégies, parmi un catalogue de 319 recettes.",
+      "Affichage de la chaîne de production sous forme de graphe.",
+      "Enregistrement de plusieurs usines dans le navigateur."
+    ],
+    "checked": [
+      "Utilisation de l'outil pendant mes propres parties.",
+      "Relecture des résultats pendant la préparation d'une vraie usine."
+    ],
+    "next": [
+      "Écrire des tests automatisés pour le moteur de calcul.",
+      "Contrôler automatiquement le catalogue avant chaque mise en ligne.",
+      "Comparer deux usines côte à côte."
+    ]
+  },
   "sections": {
     "presentation": [
       {
@@ -74,6 +109,68 @@
         "paragraphs": [
           "J'ai ensuite construit un premier moteur capable de parcourir les dépendances. Lorsqu'un joueur demande un débit donné pour un objet final, l'algorithme calcule la production nécessaire, puis répète l'opération pour chacun de ses ingrédients jusqu'à atteindre les ressources brutes.",
           "Par exemple, augmenter la production d'un composant entraîne automatiquement une nouvelle estimation des pièces intermédiaires, des minerais et des machines situées en amont."
+        ],
+        "diagram": {
+          "title": "Exemple : produire 12 plaques de fer renforcées par minute",
+          "steps": [
+            {
+              "title": "12 plaques renforcées",
+              "text": "2,4 assembleuses. Elles consomment 72 plaques de fer et 144 vis par minute."
+            },
+            {
+              "title": "72 plaques de fer",
+              "text": "3,6 constructeurs. Ils consomment 108 lingots par minute."
+            },
+            {
+              "title": "144 vis",
+              "text": "3,6 constructeurs. Ils consomment 36 tiges par minute."
+            },
+            {
+              "title": "36 tiges de fer",
+              "text": "2,4 constructeurs. Ils consomment 36 lingots par minute."
+            },
+            {
+              "title": "144 lingots de fer",
+              "text": "Les plaques et les tiges partagent cette ressource : 108 + 36. Il faut 4,8 fonderies et 144 minerais par minute."
+            }
+          ],
+          "caption": "Résultat obtenu avec le moteur de SFHelper et les recettes standard."
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : parcourir la chaîne de production",
+            "source": "SFHelper, planner.ts. Extrait raccourci et sans les types, commentaires ajoutés pour le portfolio.",
+            "lines": [
+              "function expand(product, rateNeeded, stack) {",
+              "  // Cet objet est déjà en cours de calcul : on coupe la boucle.",
+              "  if (stack.has(product)) {",
+              "    addToRecord(rawInputs, product, rateNeeded);",
+              "    return;",
+              "  }",
+              "",
+              "  // Aucune recette à appliquer : c'est une ressource à fournir.",
+              "  const recipe = selectRecipeForProduct(product, ctx, memo, new Set());",
+              "  if (!recipe) {",
+              "    addToRecord(rawInputs, product, rateNeeded);",
+              "    return;",
+              "  }",
+              "",
+              "  // Les besoins d'un même objet s'additionnent entre les branches.",
+              "  addToRecord(requiredProductRates, product, rateNeeded);",
+              "",
+              "  const machineFactor = rateNeeded / getProductRate(recipe, product);",
+              "  const nextStack = new Set(stack).add(product);",
+              "",
+              "  for (const ingredient of recipe.ingredients) {",
+              "    const rate = ingredient.ratePerMin * machineFactor;",
+              "    expand(ingredient.item, rate, nextStack);",
+              "  }",
+              "}"
+            ],
+            "explanation": [
+              "La fonction s'appelle elle-même pour chaque ingrédient, jusqu'aux ressources brutes. La variable stack contient les objets de la branche en cours : elle permet d'arrêter une recette qui reviendrait à son point de départ."
+            ]
+          }
         ]
       },
       {
@@ -94,7 +191,8 @@
         "title": "Traiter les arrondis",
         "paragraphs": [
           "Les arrondis ont constitué une autre source d'erreurs. Un besoin théorique peut nécessiter 2,4 machines, alors que le joueur peut soit construire trois machines, soit ajuster leur cadence. Arrondir trop tôt fausse les ressources consommées en amont.",
-          "J'ai donc conservé les valeurs précises pendant les calculs, puis présenté séparément le nombre théorique et la configuration pratique. L'utilisateur garde ainsi la possibilité d'arbitrer entre machines supplémentaires et sous-cadencement."
+          "J'ai donc conservé les valeurs précises pendant les calculs, puis présenté séparément le nombre théorique et la configuration pratique. L'utilisateur garde ainsi la possibilité d'arbitrer entre machines supplémentaires et sous-cadencement.",
+          "Dans l'exemple précédent, 2,4 assembleuses deviennent 3 machines utilisées à 80 %. Le besoin en plaques et en vis reste calculé sur 2,4. Avec un arrondi immédiat à 3, l'outil aurait demandé 90 plaques de fer au lieu de 72."
         ]
       },
       {
@@ -165,15 +263,15 @@
         ]
       },
       {
-        "title": "Sauvegarder et comparer plusieurs plans",
+        "title": "Comparer plusieurs plans",
         "paragraphs": [
-          "Je souhaite ensuite permettre la sauvegarde et la comparaison de plusieurs plans. Un joueur pourrait conserver une version fondée sur les recettes standard, en créer une seconde avec ses recettes alternatives et mesurer les différences de ressources, de machines ou d'énergie avant de choisir."
+          "SFHelper permet déjà d'enregistrer plusieurs usines dans le navigateur. Je souhaite maintenant pouvoir les comparer. Un joueur pourrait conserver une version fondée sur les recettes standard, en créer une seconde avec ses recettes alternatives et mesurer les différences de ressources, de machines ou d'énergie avant de choisir."
         ]
       },
       {
         "title": "Faire évoluer la visualisation",
         "paragraphs": [
-          "Enfin, la visualisation pourrait évoluer vers un graphe interactif accompagné d'indicateurs sur les ressources critiques et les surplus. Cette représentation devra rester progressive, car afficher toutes les dépendances d'une usine complexe en même temps risquerait de recréer le problème de lisibilité que SFHelper cherche précisément à résoudre."
+          "Enfin, le graphe actuel pourrait être accompagné d'indicateurs sur les ressources critiques et les surplus. Cette représentation devra rester progressive, car afficher toutes les dépendances d'une usine complexe en même temps risquerait de recréer le problème de lisibilité que SFHelper cherche précisément à résoudre."
         ]
       }
     ],
@@ -191,6 +289,13 @@
         ]
       },
       {
+        "title": "Rendre le total de machines plus fidèle",
+        "paragraphs": [
+          "L'exemple des plaques renforcées montre une limite. Le total par type de bâtiment additionne 9,6 constructeurs et affiche 10. Or, dans l'usine, chaque objet a sa propre ligne : il faut arrondir séparément les plaques, les vis et les tiges, soit 4 + 4 + 3 = 11 constructeurs.",
+          "Le détail par objet est juste, mais le total est légèrement optimiste. Je corrigerais ce calcul en additionnant les machines déjà arrondies de chaque ligne, et je conserverais cet exemple comme premier test automatisé."
+        ]
+      },
+      {
         "title": "Observer les usages réels",
         "paragraphs": [
           "Enfin, les visites hebdomadaires ne suffisent pas à prouver que les utilisateurs terminent leur planification ou comprennent tous les résultats. La prochaine étape de recul serait donc d'observer les parcours de manière respectueuse, de recueillir quelques retours directs et de mesurer les endroits où une personne abandonne ou corrige plusieurs fois la même donnée."
@@ -198,10 +303,7 @@
       }
     ]
   },
-  "stack": [
-    "Next.js",
-    "Vercel"
-  ],
+  "stack": ["Next.js", "Vercel"],
   "skills": [
     {
       "label": "Front-end",
