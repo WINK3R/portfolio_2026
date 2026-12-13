@@ -3,7 +3,7 @@
   "category": "non-technique",
   "title": "Méthodes agiles",
   "description": "Organisation du développement en cycles itératifs, collaboration au sein d'une équipe et adaptation aux évolutions des besoins grâce aux méthodes Scrum et Kanban.",
-  "level": 3.5,
+  "level": 4,
   "accentColor": "#F97316",
   "icon": "PresentationChartLineIcon",
   "heroImage": "/images/illustration-1.png",
@@ -37,6 +37,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "L'agilité doit prouver ses résultats à l'heure de l'IA",
+      "date": "6 novembre 2025",
+      "source": {
+        "label": "IT Pro, à propos du 18e State of Agile Report de Digital.ai",
+        "href": "https://www.itpro.com/software/development/ai-is-transforming-agile-development-practices-as-teams-battle-mounting-delivery-cycle-pressure-and-roi-concerns"
+      },
+      "summary": [
+        "Le 18e rapport State of Agile décrit un tournant pour les méthodes agiles. L'usage de l'IA passe de 64 % à 84 % des répondants en un an.",
+        "Dans le même temps, 76 % constatent une surveillance accrue des bénéfices concrets de l'agilité, et seule la moitié s'estime capable de livrer des projets de façon fiable et dans les délais."
+      ],
+      "link": [
+        "Ces chiffres rejoignent ma principale difficulté : estimer correctement une tâche. Développer plus vite avec des outils d'IA ne règle pas une mauvaise compréhension du besoin ou une dépendance oubliée.",
+        "J'en retiens que suivre les rituels ne suffit pas. Une équipe agile doit pouvoir montrer ce qu'elle a livré et apprendre de l'écart avec ce qu'elle avait prévu. C'est ce que je veux mesurer dans mon plan de progression."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -66,6 +82,13 @@
                 "Pendant mon BUT informatique, les projets de groupe occupaient une place importante dans notre formation. Au-delà des compétences techniques, ils devaient nous apprendre à travailler collectivement et à organiser le développement d'une application sur plusieurs semaines.",
                 "Pour accompagner ces projets, nous utilisions régulièrement des méthodes agiles. Cela nous permettait de découvrir leur fonctionnement dans des situations concrètes, avec des tâches à répartir, des échéances à respecter et des difficultés techniques à gérer collectivement.",
                 "La plupart du temps, j'occupais le rôle de développeur. Je participais alors à la réalisation des fonctionnalités, aux échanges techniques et au suivi de l'avancement."
+              ]
+            },
+            {
+              "title": "Le projet en bref",
+              "paragraphs": [
+                "Le projet s'appelait Bowl'in et s'est déroulé de janvier à avril 2023, pendant ma deuxième année de BUT. Nous étions cinq étudiants à développer une application mobile avec Flutter, reliée à une API Quarkus.",
+                "L'application permettait de configurer une partie, de saisir les lancers et de consulter des scores, un classement et des statistiques. Les tests, l'analyse de qualité et le déploiement de l'API étaient automatisés. Chaque retard sur une de ces parties pouvait donc avoir un effet sur les autres."
               ]
             },
             {
@@ -115,7 +138,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Projet de suivi des scores de bowling"
+              "label": "Bowl'in, suivi des scores de bowling",
+              "href": "/competences/travail-en-equipe#anecdote-1"
             },
             {
               "label": "Projets IUT"
@@ -171,6 +195,32 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Le déroulement d'un sprint chez Cikaba",
+            "steps": [
+              {
+                "title": "Backlog refinement",
+                "text": "Les demandes filtrées par le Product Owner sont précisées et estimées avec l'équipe."
+              },
+              {
+                "title": "Sprint de trois semaines",
+                "text": "Chaque développeur prend en charge des tâches. Le daily meeting permet de signaler l'avancement et les blocages."
+              },
+              {
+                "title": "Revue de code",
+                "text": "Les développements sont relus par l'équipe au quotidien."
+              },
+              {
+                "title": "Sprint review",
+                "text": "Le travail terminé est présenté et confronté au besoin."
+              },
+              {
+                "title": "Rétrospective",
+                "text": "L'équipe choisit ce qu'elle veut améliorer dans son fonctionnement."
+              }
+            ],
+            "caption": "Une urgence client peut modifier les priorités pendant le sprint. L'arbitrage passe alors par le Product Owner."
+          },
           "result": [
             "Cette organisation me permet de travailler dans un cadre où les objectifs sont régulièrement définis, les tâches sont suivies et les développements avancent progressivement. Les échanges quotidiens, les revues de code et les discussions techniques favorisent la communication entre les membres de l'équipe et permettent de partager les connaissances.",
             "J'ai également appris à adapter mon organisation lorsque des demandes prioritaires apparaissent, notamment dans le cadre d'interventions nécessaires pour certains clients."
@@ -212,6 +262,24 @@
           "Je souhaite également améliorer ma manière de découper certaines fonctionnalités afin d'obtenir des tâches plus précises et plus faciles à estimer.",
           "Enfin, je considère que les méthodes agiles doivent rester un moyen d'améliorer le fonctionnement de l'équipe, et non devenir une contrainte supplémentaire. Il faut donc conserver une certaine souplesse et éviter de multiplier les réunions ou les procédures lorsqu'elles n'apportent pas de réelle valeur au projet."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Les méthodes agiles constituent mon cadre de travail quotidien chez Cikaba. Elles soutiennent toutes mes autres compétences, car elles me permettent de faire valider mes choix tôt, de partager une difficulté et de livrer par étapes."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai appris rapidement les rituels et le vocabulaire pendant mes projets de BUT. Comprendre leur intérêt a pris plus de temps. Il a fallu le rôle de Scrum Master, puis les priorités changeantes d'une startup, pour que je cesse de les voir comme un cadre imposé."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de découper une tâche tant que l'on ne sait pas expliquer comment vérifier qu'elle est terminée. Si l'estimation varie beaucoup d'une personne à l'autre, il faut discuter de la raison de l'écart avant de choisir un chiffre."
+        ]
       }
     ],
     "growth": [
@@ -237,7 +305,33 @@
           "À plus long terme, j'aimerais gagner encore en autonomie dans l'organisation de projets et dans l'accompagnement du travail collectif. Mon objectif n'est pas simplement de savoir appliquer Scrum ou Kanban, mais de comprendre comment adapter ces méthodes aux besoins réels d'une équipe, afin de favoriser la collaboration, la visibilité et la livraison progressive de fonctionnalités utiles."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Relire le guide Scrum officiel et préparer la certification Professional Scrum Master I. Étudier aussi Shape Up, qui propose une autre façon de cadrer et de limiter un projet.",
+          "resource": {
+            "label": "Shape Up, Basecamp",
+            "href": "https://basecamp.com/shapeup"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Noter pour chaque tâche l'estimation, le temps réellement passé et la cause de l'écart, puis utiliser cet historique lors des estimations suivantes."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, animer ponctuellement une rétrospective ou une séance de refinement, puis prendre en charge le découpage complet d'une fonctionnalité avec le Product Owner."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre l'écart moyen entre l'estimation et le réalisé, avec l'objectif de le réduire d'un trimestre à l'autre, ainsi que la part des tâches terminées dans le sprint prévu."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {
@@ -248,7 +342,8 @@
       "label": "Projets IUT"
     },
     {
-      "label": "Projet de suivi des scores de bowling"
+      "label": "Bowl'in, suivi des scores de bowling",
+      "href": "/competences/travail-en-equipe#anecdote-1"
     },
     {
       "label": "JustMusic",

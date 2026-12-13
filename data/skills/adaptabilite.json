@@ -37,6 +37,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "L'IA s'installe dans le quotidien des développeurs",
+      "date": "6 octobre 2026",
+      "source": {
+        "label": "Stack Overflow, The results of the 2026 Developer Survey are here!",
+        "href": "https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/"
+      },
+      "summary": [
+        "Plus de 30 000 personnes ont répondu à l'enquête 2026 de Stack Overflow. Parmi celles qui utilisent des assistants ou des agents de programmation, 73 % le font tous les jours.",
+        "Les développeurs s'en servent surtout pour produire du code dans des domaines qu'ils connaissent (67 %) et pour déboguer (61 %). Ils ne sont que 20 % à les utiliser pour déployer, exploiter ou dépanner des systèmes en production."
+      ],
+      "link": [
+        "Le métier change donc rapidement, et s'adapter ne consiste plus seulement à apprendre un nouveau framework. Il faut aussi décider quand un outil est utile et quand il faut garder la main.",
+        "J'ai moi-même utilisé l'IA pour comprendre certaines notions de Vue.js, en complément de la documentation officielle. Elle m'aide à explorer plus vite, mais je dois pouvoir expliquer et vérifier le résultat, surtout sur un sujet que je découvre."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -97,6 +113,28 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Les technologies que j'ai dû apprendre pour un projet",
+            "steps": [
+              {
+                "title": "2023 : Flutter",
+                "text": "Projets de BUT Bowl'in et JustMusic, puis version mobile du jeu sérieux de l'INRAE."
+              },
+              {
+                "title": "2024 : Vue.js",
+                "text": "Arrivée chez Cikaba, où il devient ma technologie principale."
+              },
+              {
+                "title": "2025 : Spring Boot et Angular",
+                "text": "PMT Project, réalisé seul pendant mon mastère."
+              },
+              {
+                "title": "2026 : Next.js",
+                "text": "Gliint et SFHelper, deux applications mises en ligne."
+              }
+            ],
+            "caption": "Les dates correspondent aux projets dans lesquels j'ai réellement utilisé ces technologies."
+          },
           "result": [
             "Cette montée en compétence m'a permis de passer d'une absence de connaissances sur Vue.js à une utilisation quotidienne et approfondie de ce framework dans mon activité professionnelle. J'ai pu contribuer à la réalisation de plusieurs applications fonctionnelles chez Cikaba, notamment des dashboards, des interfaces de configuration et des fonctionnalités liées aux workflows et aux formulaires.",
             "Elle m'a également permis de développer une méthode d'apprentissage que je peux réutiliser lorsque je découvre d'autres technologies dans mes projets personnels ou pendant ma formation."
@@ -157,6 +195,27 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Comment j'aborde un sujet métier que je ne connais pas",
+            "steps": [
+              {
+                "title": "Écouter",
+                "text": "J'échange avec le Product Owner pour comprendre le besoin et le vocabulaire."
+              },
+              {
+                "title": "Observer",
+                "text": "J'explore l'application existante, les tickets et les retours d'utilisation."
+              },
+              {
+                "title": "Généraliser",
+                "text": "Je cherche ce qui varie d'un client à l'autre avant de proposer une solution configurable."
+              },
+              {
+                "title": "Faire valider",
+                "text": "Je confronte la proposition au besoin métier avant de la développer entièrement."
+              }
+            ]
+          },
           "result": [
             "Cette expérience m'a permis de développer progressivement ma compréhension du domaine QHSE et de mieux intégrer les contraintes métier dans mon travail de développeur. Je suis aujourd'hui capable de participer à la conception de fonctionnalités en tenant compte non seulement des aspects techniques, mais également des besoins des utilisateurs et de la nécessité de proposer des solutions suffisamment génériques.",
             "Mon travail chez Cikaba m'a également permis de développer une plus grande polyvalence, en intervenant sur la conception UI/UX, le développement front-end et ponctuellement sur d'autres sujets techniques."
@@ -196,6 +255,24 @@
           "Avec le recul, je comprends donc que l'adaptabilité ne doit pas être confondue avec une disponibilité permanente. Être capable de changer de priorité est une qualité, mais il faut aussi savoir déterminer si ce changement est réellement nécessaire et comment l'organiser.",
           "Je pense que mon principal axe de progression concerne aujourd'hui cette capacité à prendre davantage de recul avant d'accepter une nouvelle tâche. Je souhaite apprendre à mieux distinguer les urgences réelles des demandes qui peuvent attendre, afin de conserver une organisation plus rigoureuse."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "L'adaptabilité est l'une des compétences humaines les plus présentes dans mon parcours. Elle explique mon passage du mobile au web, d'un domaine que je connaissais à celui du QHSE, et du développement à la conception d'interfaces. Elle est aussi essentielle à mon objectif de développeur full-stack."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "Je prends rapidement en main une nouvelle technologie lorsque je peux la relier à une notion connue, comme je l'ai fait entre Redux et la gestion d'état dans Vue.js. Comprendre un domaine métier me demande plus de temps, car cela passe par des échanges et des situations réelles, et pas seulement par une documentation."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de commencer par chercher ce que l'on connaît déjà dans une situation nouvelle, puis de noter précisément ce qui manque. Et lorsqu'une urgence arrive, il faut demander ce qu'elle remplace : accepter une tâche sans en reporter une autre revient souvent à ralentir les deux."
+        ]
       }
     ],
     "growth": [
@@ -222,7 +299,29 @@
           "Pour moi, l'objectif est donc de devenir un développeur capable de s'adapter à des environnements et à des besoins variés, sans que cette flexibilité se fasse au détriment de l'organisation, de la qualité ou de la finalisation des projets."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Approfondir le back-end et la sécurité avec les formations prévues dans ma fiche sur le développement back-end, et réserver un temps régulier à la veille technique."
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Avant d'accepter une nouvelle tâche, noter son urgence, son effet sur le travail en cours et l'état dans lequel je laisse ce dernier."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, prendre en charge des sujets full-stack hors de ma zone de confort, puis transmettre ce que j'ai appris sous la forme d'une courte note à l'équipe."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Limiter à deux le nombre de sujets ouverts en même temps et suivre la part des tâches interrompues qui sont reprises et terminées dans le même sprint."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {
@@ -241,7 +340,8 @@
       "label": "Projets étudiants"
     },
     {
-      "label": "Exercice Kanban"
+      "label": "PMT Project (Kanban)",
+      "href": "/competences/back-end#anecdote-1"
     },
     {
       "label": "Squad",

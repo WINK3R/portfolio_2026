@@ -3,7 +3,7 @@
   "category": "non-technique",
   "title": "Résolution de problèmes",
   "description": "Analyse, diagnostic et recherche de solutions concrètes avec méthode et recul.",
-  "level": 4,
+  "level": 3.5,
   "accentColor": "#EF4444",
   "icon": "LightBulbIcon",
   "heroImage": "/images/illustration-2.png",
@@ -48,6 +48,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "Cloudflare explique publiquement l'origine de sa panne du 20 février",
+      "date": "21 février 2026",
+      "source": {
+        "label": "Cloudflare, Cloudflare outage on February 20, 2026",
+        "href": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026/"
+      },
+      "summary": [
+        "Le 20 février 2026, une partie des clients de Cloudflare est devenue inaccessible sur Internet. L'incident a duré 6 heures et 7 minutes. Il ne s'agissait pas d'une attaque, mais d'une modification interne qui a retiré par erreur environ 1 100 plages d'adresses.",
+        "Dès le lendemain, l'entreprise a publié une analyse détaillée : la chronologie, la cause, les effets et les actions prévues pour éviter que le problème se reproduise. Le déploiement progressif de la modification a permis de l'arrêter avant que tous les clients concernés soient touchés."
+      ],
+      "link": [
+        "Cet exemple montre que résoudre un incident comporte deux étapes : rétablir le service, puis comprendre pourquoi la situation a été possible. Revenir en arrière a arrêté la panne, mais c'est l'analyse qui permet d'améliorer le système.",
+        "Je retrouve cette logique dans les post-mortems réalisés chez Cikaba. Ils évitent de refaire la même recherche et rappellent de documenter les causes, et pas seulement la correction."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -116,6 +132,24 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Révéler l'information au bon moment",
+            "steps": [
+              {
+                "title": "Vue principale",
+                "text": "Une synthèse des activités, sans tous les détails imbriqués."
+              },
+              {
+                "title": "Drawer de l'activité",
+                "text": "Un panneau s'ouvre et reste rattaché à l'activité sélectionnée."
+              },
+              {
+                "title": "Onglets",
+                "text": "Les informations sont réparties par catégorie, dont les risques et leurs mesures."
+              }
+            ],
+            "caption": "Schéma de principe, sans données ni écran internes à Cikaba."
+          },
           "result": [
             "La nouvelle organisation a amélioré la compréhension de la fonctionnalité par les utilisateurs internes et externes. La vue principale est moins chargée, les relations entre les activités, les risques et les mesures sont présentées progressivement, et le parcours s'appuie désormais sur le même modèle de drawers que le reste de l'application."
           ],
@@ -169,6 +203,27 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Remplacer le fournisseur sans reconstruire la fonctionnalité",
+            "steps": [
+              {
+                "title": "Besoin de l'application",
+                "text": "Afficher les informations publiques d'un compte."
+              },
+              {
+                "title": "Contrat commun",
+                "text": "Une interface décrit les opérations attendues, sans nommer de fournisseur."
+              },
+              {
+                "title": "Solution temporaire",
+                "text": "Une API de scraping légale respecte ce contrat et permet de continuer le développement."
+              },
+              {
+                "title": "Solution définitive",
+                "text": "Après l'autorisation, l'API officielle prend sa place derrière le même contrat."
+              }
+            ]
+          },
           "result": [
             "J'ai pu poursuivre le développement de Gliint avec une source de données temporaire, puis passer à l'API officielle après l'approbation de l'application. L'utilisation d'interfaces et de l'injection de dépendances a permis de remplacer le fournisseur sans reconstruire toute la fonctionnalité."
           ],
@@ -179,6 +234,10 @@
             {
               "label": "Gliint",
               "href": "/projects/gliint"
+            },
+            {
+              "label": "Architecture logicielle : le contrat des fournisseurs",
+              "href": "/competences/architecture-logicielle#anecdote-2"
             }
           ]
         }
@@ -226,6 +285,12 @@
         "paragraphs": [
           "Le conseil que je retiens de mes expériences est de ne pas commencer par le code. Il faut d'abord reproduire, observer et comprendre. Je retiens aussi qu'un problème bien résolu n'est pas simplement un comportement qui a disparu : sa cause est comprise, la solution est validée et son coût futur reste cohérent avec la valeur qu'elle apporte."
         ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai d'abord progressé par l'expérience, en multipliant les essais. Ma progression s'est accélérée chez Cikaba lorsque j'ai adopté une méthode : reproduire, consulter les logs, formuler des hypothèses, puis vérifier. Je suis aujourd'hui rapide sur les problèmes d'interface, mais plus lent lorsque la cause traverse plusieurs couches techniques."
+        ]
       }
     ],
     "growth": [
@@ -252,7 +317,33 @@
           "À terme, je veux être reconnu comme un développeur capable non seulement de trouver une solution, mais aussi d'expliquer pourquoi elle est adaptée, quelles alternatives ont été écartées et comment elle pourra être maintenue. Pour moi, c'est cette capacité de décision, autant que la résolution technique elle-même, qui marque le passage vers une maîtrise avancée."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Étudier les pratiques de post-mortem et de supervision décrites par Google dans ses ouvrages sur la fiabilité des services.",
+          "resource": {
+            "label": "La culture du post-mortem, Google SRE",
+            "href": "https://sre.google/workbook/postmortem-culture/"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Pour chaque problème important, écrire au moins deux hypothèses et l'observation qui permettrait d'écarter chacune d'elles avant de modifier le code."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, prendre en charge des incidents qui concernent à la fois l'interface et l'API, puis rédiger et présenter le post-mortem à l'équipe."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre le temps de diagnostic, le nombre d'incidents rouverts et la part des corrections accompagnées d'un test de non-régression."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {

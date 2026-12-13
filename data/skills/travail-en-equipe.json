@@ -37,6 +37,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "Travailler plus vite seul ne suffit pas à mieux travailler ensemble",
+      "date": "27 avril 2026",
+      "source": {
+        "label": "Atlassian, The State of Teams 2026",
+        "href": "https://www.atlassian.com/blog/state-of-teams-2026"
+      },
+      "summary": [
+        "Atlassian a interrogé plus de 12 000 travailleurs et 173 dirigeants début 2026. Son étude observe que l'IA accélère le travail individuel, mais que la coordination ne suit pas : les relectures, les validations et les décisions communes s'accumulent.",
+        "87 % des travailleurs interrogés déclarent manquer de temps ou de capacité pour se coordonner, car chacun est concentré sur l'exécution. L'étude est publiée par un éditeur d'outils collaboratifs, ce qui invite à garder un peu de recul."
+      ],
+      "link": [
+        "Ce constat correspond à une limite que je connais : je peux avancer longtemps seul avant de partager mon travail. Plus la production est rapide, plus une mauvaise direction coûte cher si personne ne la remarque.",
+        "Les revues de code quotidiennes et les échanges techniques que nous pratiquons chez Cikaba sont donc une partie du travail, et non une interruption. Je veux y contribuer plus tôt dans mes développements."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -66,6 +82,13 @@
               ]
             },
             {
+              "title": "Un exemple : construire Bowl'in à cinq",
+              "paragraphs": [
+                "En 2023, nous avons développé à cinq une application de suivi de parties de bowling, avec une partie mobile en Flutter et une API. J'ai notamment travaillé sur les premiers écrans, la saisie des lancers, le tableau des scores et le classement.",
+                "Ces écrans dépendaient du modèle de données utilisé par tout le groupe. Un joueur pouvait être un utilisateur inscrit ou un invité, et un tour devait appartenir à la bonne partie. Nous avions donc besoin d'une représentation commune pour développer chacun notre partie sans donner un sens différent aux mêmes données."
+              ]
+            },
+            {
               "title": "Faire des différences une richesse",
               "paragraphs": [
                 "Ce qui m'a particulièrement marqué dans ces projets, c'est que les différences entre les membres du groupe pouvaient être à la fois une difficulté et une richesse.",
@@ -88,6 +111,13 @@
               ]
             }
           ],
+          "illustration": {
+            "src": "/images/competences/travail-en-equipe/bowlin-modele-donnees.png",
+            "alt": "Modèle de données de Bowl'in : les utilisateurs participent à des parties, chaque partie contient des tours et chaque tour contient des lancers. Une note précise qu'un participant est un utilisateur ou un invité.",
+            "width": 853,
+            "height": 801,
+            "caption": "Document de travail de l'équipe : le modèle de données de Bowl'in. Les notes précisent les règles à partager, par exemple la différence entre un joueur inscrit et un invité."
+          },
           "result": [
             "Ces projets m'ont permis de changer ma manière d'aborder le travail collectif. J'ai commencé à accorder autant d'importance à la communication et à l'organisation qu'à la réalisation technique des tâches.",
             "J'ai notamment compris qu'un groupe pouvait être composé de personnes compétentes et rencontrer malgré tout des difficultés si les échanges n'étaient pas suffisamment clairs. À l'inverse, une équipe dans laquelle les membres communiquent régulièrement, se font confiance et s'entraident peut parvenir à surmonter des difficultés techniques importantes."
@@ -98,7 +128,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Projets IUT"
+              "label": "Bowl'in, projet de BUT",
+              "href": "/competences/methodes-agiles#anecdote-1"
             },
             {
               "label": "JustMusic",
@@ -148,6 +179,27 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Comment je fais avancer un sujet partagé",
+            "steps": [
+              {
+                "title": "Chercher",
+                "text": "Je commence par analyser le problème et réunir des pistes."
+              },
+              {
+                "title": "Partager",
+                "text": "J'explique le contexte et ma proposition à un collègue, même si elle n'est pas définitive."
+              },
+              {
+                "title": "Comparer",
+                "text": "Nous confrontons les solutions à l'architecture existante et à la maintenance."
+              },
+              {
+                "title": "Transmettre",
+                "text": "J'explique les changements retenus aux personnes concernées et le code est relu."
+              }
+            ]
+          },
           "result": [
             "Mon expérience chez Cikaba m'a permis d'adopter une approche plus mature de la collaboration. Je fais davantage attention aux conséquences de mon travail sur les autres parties d'un projet et je comprends mieux l'importance de transmettre des informations claires, notamment lorsque plusieurs personnes interviennent sur une même fonctionnalité.",
             "J'ai aussi gagné en confiance dans les échanges techniques. Je me sens plus à l'aise pour poser des questions, partager mon avis ou discuter de plusieurs solutions possibles."
@@ -198,6 +250,16 @@
           ],
           "valueAdded": [
             "Je pense apporter une attitude ouverte au dialogue et une volonté de progresser collectivement. Je considère qu'une bonne idée peut venir de n'importe quel membre de l'équipe, indépendamment de son expérience ou de son rôle. Pour moi, l'objectif d'une discussion technique doit toujours rester l'amélioration du projet, et non la validation d'un point de vue individuel."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            },
+            {
+              "label": "JustMusic",
+              "href": "/projects/justmusic"
+            }
           ]
         }
       ],
@@ -238,6 +300,24 @@
         "paragraphs": [
           "Avec le recul, je pense que ma principale évolution a été de comprendre que le travail en équipe ne consiste pas simplement à bien réaliser sa propre partie. Il faut aussi savoir rendre son travail compréhensible, prendre en compte celui des autres, partager ses difficultés et accepter que les meilleures solutions se construisent souvent à plusieurs."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Le travail en équipe équilibre mon goût pour l'autonomie. Il est indispensable dans mon poste, à la frontière entre le Product Owner, les développeurs et l'interface utilisée par les clients. Je sers souvent de lien entre une maquette, un besoin et sa réalisation technique."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai vite appris à répartir des tâches et à utiliser les outils communs. Accepter une critique et partager un travail inachevé m'ont demandé plus de temps. Les projets à l'IUT ont commencé ce changement, et les revues de code chez Cikaba l'ont rendu plus naturel."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de demander un avis lorsque la solution peut encore changer. Présenter deux options et leurs inconvénients produit une meilleure discussion que défendre un travail déjà terminé."
+        ]
       }
     ],
     "growth": [
@@ -270,7 +350,33 @@
           "Je retiens surtout de mon parcours qu'une équipe fonctionne réellement lorsque ses membres ne cherchent pas uniquement à réussir leur propre travail, mais prennent aussi le temps de contribuer à la réussite des autres."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Étudier les bonnes pratiques de revue de code publiées par Google, notamment la manière de formuler une remarque utile.",
+          "resource": {
+            "label": "Guide de revue de code, Google",
+            "href": "https://google.github.io/eng-practices/review/"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Partager une première piste dès le début d'un sujet important et préparer une explication courte, sans terme technique, pour les collègues du métier."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, accompagner l'arrivée d'un développeur sur le front-end, puis coordonner une fonctionnalité qui réunit plusieurs intervenants."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre le délai entre le début d'un sujet et le premier retour demandé, et recueillir deux fois par an l'avis de mes collègues sur ma communication."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {

@@ -33,6 +33,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "Les agents d'IA gagnent du terrain, mais restent sous contrôle humain",
+      "date": "27 mai 2026",
+      "source": {
+        "label": "Stack Overflow, Agents on a leash",
+        "href": "https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+      },
+      "summary": [
+        "Une enquête de Stack Overflow menée fin avril auprès de 1 100 professionnels montre que l'usage d'agents d'IA au travail est passé de 31 % à 59 % en un an.",
+        "Pourtant, 63 % des répondants ne les laissent que rarement ou jamais travailler sans surveillance, et 60 % les empêchent d'effectuer des modifications non approuvées."
+      ],
+      "link": [
+        "Cette étude parle d'outils, mais elle éclaire aussi l'autonomie professionnelle. Être autonome ne signifie pas agir sans contrôle : il faut un périmètre clair, des points de validation et la capacité d'expliquer ses décisions.",
+        "C'est la démarche que j'ai suivie pour la refonte du dashboard de Cikaba. J'ai pris l'initiative et conçu la proposition, puis je l'ai présentée pour la faire valider. Avec un assistant d'IA, la règle est identique : je reste responsable de ce que je livre."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -110,6 +126,31 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "De l'initiative à la validation",
+            "steps": [
+              {
+                "title": "Constat",
+                "text": "Les écrans ont évolué séparément et manquent de cohérence."
+              },
+              {
+                "title": "Initiative",
+                "text": "Je commence une proposition de refonte sans attendre une demande."
+              },
+              {
+                "title": "Conception",
+                "text": "Je structure un projet Figma avec des variables et des composants communs."
+              },
+              {
+                "title": "Présentation",
+                "text": "J'explique mes choix et je recueille les avis."
+              },
+              {
+                "title": "Validation",
+                "text": "La direction visuelle est validée avant de servir de base aux interfaces suivantes."
+              }
+            ]
+          },
           "result": [
             "Cette initiative a abouti à une nouvelle conception du dashboard de Cikaba, avec une identité visuelle plus homogène et une organisation reposant davantage sur des composants et des règles communes.",
             "J'ai notamment structuré un projet Figma autour d'un design system permettant de centraliser les propriétés visuelles et de faciliter la conception des futures interfaces. Cette nouvelle organisation constitue une base plus cohérente et plus facile à faire évoluer, aussi bien pour les nouvelles fonctionnalités que pour la maintenance des composants existants."
@@ -174,6 +215,13 @@
               ]
             }
           ],
+          "illustration": {
+            "src": "/images/projects/sfhelper/image-2.png",
+            "alt": "Planificateur de SFHelper : un schéma relie les ressources brutes aux produits fabriqués, avec un panneau récapitulatif des ressources et des machines.",
+            "width": 1512,
+            "height": 982,
+            "caption": "Le planificateur de SFHelper. À partir d'un objet et d'une quantité, l'application construit la chaîne de production et calcule les ressources et les machines nécessaires."
+          },
           "result": [
             "SFHelper est aujourd'hui une application fonctionnelle, hébergée sur Vercel et accessible aux utilisateurs. Le projet a dépassé le stade de la simple idée ou du prototype local, puisqu'il est utilisé et reçoit des visiteurs de manière hebdomadaire. Je continue à le faire évoluer ponctuellement, en fonction des améliorations que je souhaite y apporter."
           ],
@@ -213,6 +261,24 @@
           "Je souhaite donc progresser dans ma capacité à déterminer quand un travail est suffisamment terminé pour passer à l'étape suivante. Cette difficulté est particulièrement importante lorsque je travaille en autonomie, car je suis souvent le seul à décider du niveau de qualité que je souhaite atteindre et du moment où je considère une fonctionnalité comme finalisée.",
           "Je dois donc apprendre à mieux encadrer mes propres exigences pour éviter qu'elles ne deviennent un frein à l'avancement."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "L'autonomie est une qualité centrale dans mon profil. Elle me permet de mener seul des projets comme SFHelper ou Gliint et d'être force de proposition en entreprise. Elle prend toute sa valeur lorsqu'elle s'accompagne d'échanges réguliers avec l'équipe."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "Mon autonomie technique s'est construite assez vite, grâce à mes projets personnels. L'autonomie de décision est venue plus lentement : il m'a fallu plusieurs années chez Cikaba pour remettre en question une interface existante et proposer une refonte que personne ne m'avait demandée."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de définir ce que signifie « terminé » avant de commencer, surtout lorsque l'on travaille seul. Cette limite écrite aide à livrer une première version utile, puis à décider si une amélioration mérite vraiment du temps supplémentaire."
+        ]
       }
     ],
     "growth": [
@@ -244,7 +310,33 @@
           "Je veux surtout développer une autonomie qui ne repose pas uniquement sur ma capacité à travailler sans aide, mais sur ma capacité à prendre les bonnes décisions, à organiser efficacement mon travail et à produire des résultats concrets tout en collaborant lorsque cela est nécessaire."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Étudier le cadrage de projet avec Shape Up, en particulier l'idée de fixer d'abord le temps disponible, puis d'adapter le périmètre.",
+          "resource": {
+            "label": "Shape Up, Basecamp",
+            "href": "https://basecamp.com/shapeup"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Pour chaque évolution de SFHelper ou de Gliint, écrire l'objectif, trois critères de fin et une durée maximale avant de commencer."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, mener une fonctionnalité du cadrage à la mise en production, en présentant des points d'avancement réguliers au Product Owner."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Comparer la durée prévue et la durée réelle, et compter les améliorations ajoutées en cours de route qui n'étaient pas nécessaires à la première version."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {
