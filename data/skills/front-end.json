@@ -1,0 +1,360 @@
+{
+  "slug": "front-end",
+  "category": "technique",
+  "title": "Développement front-end",
+  "description": "Conception d'interfaces modernes, intégration responsive et attention portée aux détails visuels.",
+  "level": 5,
+  "accentColor": "#5B8DEF",
+  "icon": "CodeBracketIcon",
+  "heroImage": "/images/illustration-1.png",
+  "galleryImage": "/images/photo-about-me.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Le lien entre l'application et ses utilisateurs",
+        "paragraphs": [
+          "Le développement front-end correspond à l'ensemble des activités permettant de concevoir et de développer la partie visible et interactive d'un produit numérique. Il représente le lien direct entre les fonctionnalités techniques d'une application et les utilisateurs qui vont les exploiter au quotidien.",
+          "Son rôle est de transformer un besoin, une idée ou une maquette graphique en une interface fonctionnelle, compréhensible, agréable à utiliser et adaptée aux différents supports de consultation.",
+          "Pour moi, cette compétence ne se limite pas à reproduire visuellement une maquette ou à mettre en forme des éléments avec du code. Elle implique une véritable réflexion sur la manière dont les informations doivent être organisées, présentées et rendues accessibles à l'utilisateur.",
+          "Une interface réussie doit permettre de comprendre rapidement les fonctionnalités proposées, de naviguer intuitivement entre les différentes sections et d'effectuer les actions attendues sans rencontrer de difficultés particulières.",
+          "Le développement front-end repose donc sur plusieurs dimensions complémentaires."
+        ]
+      },
+      {
+        "title": "Une dimension technique",
+        "paragraphs": [
+          "La première est la dimension technique, qui consiste à construire les différents éléments d'une interface à l'aide des technologies adaptées. Cela comprend notamment l'utilisation du HTML pour structurer les contenus, du CSS pour gérer leur présentation et de JavaScript pour apporter des comportements dynamiques et interactifs.",
+          "L'utilisation de frameworks et de bibliothèques comme Vue.js, React ou Next.js permet également d'organiser le développement autour de composants réutilisables, facilitant ainsi la maintenance et l'évolution des interfaces."
+        ]
+      },
+      {
+        "title": "Une dimension ergonomique et visuelle",
+        "paragraphs": [
+          "La deuxième est la dimension ergonomique et visuelle. Elle consiste à réfléchir à la disposition des informations, à la hiérarchie des contenus, aux espacements, à la typographie, aux couleurs et aux différents éléments permettant de guider l'utilisateur.",
+          "Ces choix ne sont pas uniquement esthétiques : ils participent directement à la compréhension et à l'efficacité de l'interface. Par exemple, un bouton d'action principal doit être suffisamment visible pour être identifié immédiatement, tandis que les informations secondaires doivent rester accessibles sans détourner l'attention de l'utilisateur."
+        ]
+      },
+      {
+        "title": "Une dimension responsive",
+        "paragraphs": [
+          "La troisième dimension concerne le responsive des écrans. Aujourd'hui, un produit numérique peut être consulté depuis un ordinateur, une tablette ou un téléphone. Il est donc nécessaire de penser le responsive design dès la conception, afin que l'interface conserve sa lisibilité, sa cohérence et ses fonctionnalités, quelle que soit la taille de l'écran."
+        ]
+      },
+      {
+        "title": "Une exigence de qualité et de maintenabilité",
+        "paragraphs": [
+          "Enfin, le front-end possède une dimension importante liée à la qualité et à la maintenabilité du code. Une interface peut être visuellement réussie tout en reposant sur un code difficile à comprendre ou à faire évoluer.",
+          "Je considère donc qu'un bon développement front-end doit également rechercher une organisation claire des composants, limiter les répétitions inutiles et anticiper les évolutions futures du projet. Cela passe notamment par la création de composants génériques adaptables en fonction des usages."
+        ]
+      },
+      {
+        "title": "Un enjeu fort en entreprise",
+        "paragraphs": [
+          "Dans un environnement professionnel, cette compétence joue un rôle essentiel, car l'interface constitue généralement le premier point de contact lors d'une démonstration à un prospect, ce qui peut avoir un impact extrêmement positif comme négatif pour la vente du produit. C'est souvent à travers sa fluidité, sa lisibilité et son comportement que l'utilisateur se construit une opinion sur la qualité globale de l'application.",
+          "Une fonctionnalité peut être techniquement performante, mais perdre une grande partie de son intérêt si son utilisation est complexe ou si sa présentation ne permet pas d'en comprendre rapidement le fonctionnement.",
+          "C'est pour cette raison que je considère le développement front-end comme une compétence à la fois technique, visuelle et fonctionnelle. Elle demande de comprendre les besoins utilisateurs, de traduire ces besoins en interfaces concrètes et de trouver un équilibre entre qualité graphique, simplicité d'utilisation et contraintes de développement."
+        ]
+      }
+    ],
+    "proof": {
+      "intro": [
+        {
+          "title": "Une compétence au centre de mon quotidien",
+          "paragraphs": [
+            "Le développement front-end est l'une des compétences que j'ai le plus régulièrement mises en pratique au cours de mon parcours. Elle occupe une place centrale dans mes projets, car elle me permet d'intervenir directement sur la construction des interfaces, leur organisation visuelle et leur fonctionnement.",
+            "Dans mon quotidien professionnel, elle représente la plus grande partie de mon travail car je suis orienté principalement vers la conception et le développement des interfaces.",
+            "Au fil de mes réalisations, j'ai progressivement dépassé la simple intégration d'éléments graphiques pour développer une approche plus complète. Je ne cherche plus uniquement à afficher correctement une page, mais également à comprendre son objectif, à organiser les contenus en fonction de leur importance et à construire une expérience cohérente pour les utilisateurs.",
+            "Cette progression s'est notamment traduite par une attention plus importante portée à la structure des pages, au responsive design, à l'organisation des composants et à l'harmonisation des éléments graphiques."
+          ]
+        },
+        {
+          "title": "Deux exemples complémentaires",
+          "paragraphs": [
+            "Pour illustrer cette compétence, j'ai choisi de présenter deux exemples complémentaires. Le premier concerne la conception de composants génériques et réutilisables chez Cikaba. Le second concerne les différents projets présentés dans ce portfolio, qui témoignent de ma capacité à adapter mon approche front-end à des contextes, des besoins et des types d'interfaces différents.",
+            "Ces deux exemples permettent de mettre en évidence ma capacité à transformer des idées ou des besoins en réalisations concrètes, tout en montrant l'évolution progressive de ma manière de concevoir une interface."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Concevoir des composants génériques et réutilisables chez Cikaba",
+          "blocks": [
+            {
+              "title": "Le contexte et l'enjeu",
+              "paragraphs": [
+                "Le premier exemple de mise en pratique de cette compétence concerne mon travail chez Cikaba, une entreprise spécialisée dans la digitalisation des processus QHSE (Qualité, Hygiène, Sécurité et Environnement).",
+                "Dans le cadre de mon alternance, j'interviens principalement sur le développement front-end de la plateforme, notamment sur les interfaces permettant aux entreprises de visualiser et de gérer leurs différents processus de sécurité.",
+                "L'un des enjeux rencontrés au cours de mon travail concernait la cohérence visuelle des interfaces et la réutilisation des éléments graphiques. Une application professionnelle comporte de nombreux composants qui reviennent régulièrement dans différentes fonctionnalités : fenêtres modales, champs de saisie, listes déroulantes, boutons ou encore éléments de présentation des informations.",
+                "Lorsque ces éléments sont développés indépendamment les uns des autres, il devient plus difficile de garantir une cohérence graphique sur l'ensemble du produit. Cela peut également entraîner une duplication du code, rendant les futures modifications plus longues et plus complexes."
+              ]
+            },
+            {
+              "title": "Mon objectif et mes contraintes",
+              "paragraphs": [
+                "Mon objectif était donc de participer à l'amélioration de la qualité du front-end en concevant et en retravaillant des composants génériques et réutilisables. Cette démarche avait deux objectifs principaux : harmoniser l'apparence de la plateforme afin de proposer une interface plus professionnelle et aboutie, tout en limitant la duplication du code grâce à une meilleure organisation des composants.",
+                "Une contrainte importante était également de préserver le comportement existant de l'application. Les modifications visuelles ne devaient pas introduire de régressions fonctionnelles ni perturber les habitudes des utilisateurs."
+              ]
+            },
+            {
+              "title": "Partir des maquettes Figma et du design system",
+              "paragraphs": [
+                "La première étape de mon travail a consisté à m'appuyer sur les maquettes réalisées dans Figma afin de définir précisément l'apparence et le comportement visuel des différents composants. Ces maquettes utilisaient notamment les variables et les principes de design system, permettant de définir des règles communes entre les interfaces.",
+                "Cette organisation constitue un avantage important, car elle permet de centraliser certains choix graphiques et de conserver une cohérence entre les différents écrans. Mon travail consistait à traduire ces règles de conception en composants réellement exploitables dans l'application Vue.js.",
+                "Je devais donc porter une attention particulière aux dimensions, aux espacements, aux typographies, aux bordures et aux différents états visuels afin de reproduire le plus fidèlement possible les intentions définies dans les maquettes.",
+                "Cette étape m'a permis de renforcer ma compréhension du lien entre le design et le développement front-end. J'ai notamment compris qu'un design system ne devait pas uniquement être considéré comme une référence graphique. Il constitue également une base permettant de structurer le développement et d'organiser les composants autour de règles communes."
+              ]
+            },
+            {
+              "title": "Adapter des bibliothèques existantes",
+              "paragraphs": [
+                "Pour développer certains composants, notamment les fenêtres modales, les champs de saisie et les listes déroulantes, je me suis appuyé sur des solutions existantes, en particulier sur des bibliothèques de composants comme shadcn et sur leurs principes de conception.",
+                "L'objectif n'était pas de reprendre directement leur apparence par défaut, mais d'utiliser leur structure comme point de départ afin de construire des éléments correspondant à l'identité visuelle de Cikaba. J'ai donc retravaillé ces composants pour les rapprocher des maquettes Figma et les intégrer de manière cohérente au reste de la plateforme.",
+                "Cette démarche m'a permis de ne pas repartir systématiquement de zéro pour développer des éléments d'interface relativement courants. Elle m'a également amené à réfléchir à la différence entre réutiliser une solution existante et l'adapter réellement aux besoins d'un produit.",
+                "Un composant provenant d'une bibliothèque peut proposer un fonctionnement pertinent, mais son apparence, ses dimensions ou certains comportements visuels ne correspondent pas nécessairement aux contraintes d'une application métier. Il est donc nécessaire de trouver un équilibre entre la conservation de la structure existante et les adaptations nécessaires pour répondre aux exigences du projet.",
+                "Cette approche m'a permis de développer une méthode de travail davantage orientée vers la réutilisation et la personnalisation, plutôt que vers la création systématique de nouveaux composants indépendants."
+              ]
+            },
+            {
+              "title": "Construire des composants réutilisables dans Vue.js",
+              "paragraphs": [
+                "Une fois les éléments graphiques définis, j'ai travaillé sur leur intégration dans l'application Vue.js. L'un des objectifs était de disposer de composants pouvant être exploités dans différents contextes, sans devoir recréer à chaque fois leur structure ou leurs styles.",
+                "Cette logique est particulièrement importante pour des éléments comme les champs de saisie, les listes déroulantes ou les fenêtres modales, qui apparaissent régulièrement dans les interfaces professionnelles. Le principe consiste à distinguer ce qui relève de l'identité commune du composant de ce qui dépend de son utilisation.",
+                "Les vues de workflow, d'entreprise et d'action illustrent cette démarche. Elles reprennent une même structure de panneau latéral : les actions principales sont placées en haut, puis les informations sont réparties dans des sections. Le contenu reste propre à chaque fonctionnalité, mais les boutons, les champs, les statuts et les espacements suivent des règles communes.",
+                "Dans le workflow, les réponses aux formulaires sont regroupées par pages repliables. Dans la fiche entreprise, les informations générales, les contacts liés et l'historique des statuts disposent chacun de leur section. La fiche action reprend cette organisation pour présenter les dates, les responsables et les commentaires.",
+                "Cette réflexion m'a amené à considérer les composants non plus comme de simples éléments graphiques, mais comme des briques fonctionnelles qui participent à l'architecture globale de l'application.",
+                "L'intérêt de cette approche est de faciliter les évolutions futures. Lorsqu'une modification graphique est nécessaire, elle peut être réalisée au niveau du composant commun plutôt que d'être répétée dans chaque écran concerné. Elle contribue également à limiter les différences visuelles entre plusieurs fonctionnalités et à maintenir une expérience utilisateur plus homogène."
+              ]
+            },
+            {
+              "title": "Préserver les fonctionnalités existantes",
+              "paragraphs": [
+                "L'une des principales difficultés de ce travail concernait la limitation des régressions. Dans une application déjà développée et utilisée, modifier un composant ne consiste pas simplement à changer son apparence.",
+                "Certains éléments sont présents dans plusieurs fonctionnalités et participent à des interactions importantes. Une modification mal maîtrisée peut donc provoquer des comportements inattendus dans d'autres parties de l'application. Je devais ainsi porter une attention particulière aux conséquences de mes modifications.",
+                "Mon objectif était d'améliorer les composants tout en conservant leur comportement fonctionnel. Cette contrainte m'a appris à ne pas considérer les changements visuels comme des modifications nécessairement simples ou sans risque.",
+                "Un composant peut sembler indépendant lorsqu'on observe uniquement son apparence, alors qu'il intervient dans plusieurs parcours utilisateurs. J'ai donc progressivement développé une approche plus prudente des évolutions front-end, en prenant davantage en compte les interactions existantes et les conséquences possibles d'une modification sur le reste de l'application.",
+                "Cette expérience m'a également fait comprendre l'intérêt de séparer autant que possible les responsabilités visuelles et fonctionnelles des composants afin de faciliter leur maintenance."
+              ]
+            },
+            {
+              "title": "Garder une hiérarchie visuelle claire",
+              "paragraphs": [
+                "Au-delà des aspects techniques, une autre difficulté importante concernait la quantité d'informations à présenter dans certaines interfaces de la plateforme. C'est notamment le cas du dashboard principal de visualisation des passages de sécurité, sur lequel j'ai travaillé.",
+                "Ce type d'interface doit permettre aux utilisateurs de consulter des informations métier tout en identifiant rapidement les éléments importants. Le principal enjeu était donc de faire évoluer la présentation graphique sans dégrader la lisibilité de l'ensemble.",
+                "Une interface peut contenir toutes les informations nécessaires et rester difficile à comprendre si les différents éléments possèdent une importance visuelle similaire ou si leur organisation ne permet pas de distinguer les informations principales des données secondaires.",
+                "J'ai donc accordé une attention particulière à la hiérarchie visuelle, en m'appuyant sur les maquettes Figma et sur les règles communes définies pour les composants. Cela impliquait de travailler sur les espacements, les dimensions, les alignements et la cohérence des styles, mais également de réfléchir à la place occupée par les différentes informations.",
+                "Cette étape m'a permis de comprendre que la qualité d'un développement front-end ne dépend pas uniquement de la précision de l'intégration graphique. Elle repose également sur la capacité à présenter des informations complexes de manière structurée, afin que l'utilisateur puisse les exploiter efficacement."
+              ]
+            },
+            {
+              "title": "Les difficultés et mes solutions",
+              "paragraphs": [
+                "Deux difficultés principales ressortent de cette expérience. La première concernait le risque de régression lors de la modification des composants existants. Le fait de retravailler des éléments utilisés dans différentes parties de l'application nécessitait de conserver leurs fonctionnalités tout en faisant évoluer leur apparence.",
+                "Pour répondre à cette contrainte, j'ai cherché à privilégier des adaptations ciblées et à prendre en compte le fonctionnement existant des composants plutôt que de reconstruire systématiquement l'ensemble.",
+                "La seconde difficulté concernait la hiérarchie visuelle des interfaces présentant une quantité importante d'informations. Dans le dashboard de visualisation des passages de sécurité, l'enjeu était de conserver les informations utiles tout en améliorant la clarté de leur présentation.",
+                "Le recours aux maquettes Figma, aux variables du design system et à des composants visuellement homogènes m'a permis de disposer de règles communes pour guider les choix d'intégration. Ces difficultés m'ont appris qu'un développement front-end de qualité doit trouver un équilibre entre amélioration graphique, maintien des fonctionnalités et maîtrise de la complexité."
+              ]
+            }
+          ],
+          "result": [
+            "Le résultat se traduit par une organisation commune entre plusieurs interfaces métier de Cikaba. Les trois visuels ci-dessous montrent comment les vues de workflow, d'entreprise et d'action reprennent un panneau latéral, une barre d'actions et des sections clairement identifiées.",
+            "Les composants conservent une présentation cohérente tout en accueillant des contenus différents : progression et réponses aux formulaires pour un workflow, coordonnées et historique pour une entreprise, dates et responsables pour une action. Ces vues rendent concrète la démarche de réutilisation décrite dans cette anecdote : les informations propres à chaque fonctionnalité s'inscrivent dans un cadre visuel commun, avec des repères qui se retrouvent d'un écran à l'autre."
+          ],
+          "resultImages": [
+            {
+              "src": "/images/competences/front-end/cikaba-workflow.png",
+              "alt": "Vue Cikaba d'un workflow avec un panneau latéral présentant sa progression et les réponses aux formulaires regroupées par pages.",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Workflow : la progression reste visible en haut du panneau et les réponses aux formulaires sont regroupées dans des sections repliables. Cliquer sur le visuel pour l'agrandir."
+            },
+            {
+              "src": "/images/competences/front-end/cikaba-company.png",
+              "alt": "Vue Cikaba d'une fiche entreprise avec ses champs de saisie, ses contacts liés et l'historique de ses statuts dans un panneau latéral.",
+              "width": 3840,
+              "height": 2160,
+              "caption": "Entreprise : les informations générales, les contacts et l'historique sont répartis en sections dans un panneau qui reprend les mêmes règles de présentation. Cliquer sur le visuel pour l'agrandir."
+            },
+            {
+              "src": "/images/competences/front-end/cikaba-action.png",
+              "alt": "Vue Cikaba d'une action avec les boutons principaux en haut et des sections pour les informations générales, les dates, les responsables et les commentaires.",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Action : les boutons principaux sont regroupés en haut, puis les dates, les responsables et les commentaires suivent la même organisation visuelle. Cliquer sur le visuel pour l'agrandir."
+            }
+          ],
+          "valueAdded": [
+            "Ma principale valeur ajoutée a été de contribuer à une approche plus cohérente du développement des interfaces, en faisant le lien entre les maquettes Figma et leur implémentation technique dans Vue.js. Je ne me suis pas limité à intégrer des éléments graphiques de manière isolée.",
+            "J'ai cherché à construire des composants pouvant être réutilisés, tout en respectant l'identité visuelle du produit et les contraintes des fonctionnalités existantes. Cette démarche montre ma capacité à exploiter un design system, à adapter des bibliothèques de composants et à prendre en compte les problématiques de maintenabilité propres à un projet professionnel.",
+            "Elle illustre également ma capacité à travailler sur des interfaces métier complexes, où l'amélioration de l'apparence ne doit pas se faire au détriment de la lisibilité ou du fonctionnement de l'application. Enfin, cette expérience a renforcé ma conviction qu'un bon développeur front-end doit être capable de dépasser la simple réalisation d'écrans pour participer à la construction d'une interface cohérente, évolutive et durable."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Développer des interfaces front-end adaptées à différents projets",
+          "blocks": [
+            {
+              "title": "Des projets aux contextes différents",
+              "paragraphs": [
+                "Le deuxième exemple de mise en pratique de cette compétence concerne les différents projets présentés dans mon portfolio, notamment Gliint, JustMusic, Canap, Squad et SFHelper.",
+                "Contrairement à mon portfolio personnel, qui poursuit essentiellement un objectif de présentation professionnelle, ces projets s'inscrivent dans des contextes différents et nécessitent des approches front-end adaptées à leurs fonctionnalités.",
+                "Selon le projet, l'interface peut prendre la forme d'une application web, d'une application mobile, d'un outil métier ou d'un support numérique destiné à présenter ou organiser certaines informations.",
+                "Cette diversité représente un aspect important de mon expérience, car elle m'a permis de comprendre qu'il n'existe pas une seule manière de développer une interface. Chaque produit possède ses propres contraintes, ses utilisateurs, ses objectifs et ses besoins en matière de navigation.",
+                "Une interface destinée à présenter des informations ne doit pas nécessairement être construite de la même manière qu'une interface permettant d'effectuer régulièrement des actions ou de manipuler des données."
+              ]
+            },
+            {
+              "title": "Mon objectif",
+              "paragraphs": [
+                "Mon objectif était donc de développer des interfaces correspondant aux besoins de chaque projet, tout en conservant des principes communs de lisibilité, de cohérence et de qualité d'intégration."
+              ]
+            },
+            {
+              "title": "Comprendre le rôle de l'interface",
+              "paragraphs": [
+                "Avant de développer les différents écrans, il est nécessaire de comprendre ce que l'utilisateur doit pouvoir accomplir. Cette réflexion permet d'éviter de commencer le développement uniquement à partir de considérations graphiques.",
+                "Pour chacun de mes projets, j'ai été amené à réfléchir à la nature des informations à afficher, aux actions principales attendues et à l'organisation générale de l'interface. L'objectif était d'identifier les éléments qui devaient occuper une place importante dans les écrans et ceux qui pouvaient rester secondaires.",
+                "Cette étape est particulièrement importante, car les besoins varient considérablement d'un produit à un autre. Par exemple, une application reposant sur la consultation de contenus doit permettre d'identifier et de parcourir facilement les informations proposées. À l'inverse, un outil proposant plusieurs fonctionnalités doit davantage travailler la compréhension des actions disponibles et les parcours de navigation.",
+                "J'ai ainsi appris à adapter mes choix d'interface aux objectifs du produit, plutôt qu'à chercher à reproduire systématiquement une même organisation visuelle."
+              ]
+            },
+            {
+              "title": "Traduire les besoins en écrans",
+              "paragraphs": [
+                "Une fois les fonctionnalités principales identifiées, j'ai travaillé sur leur traduction en éléments visuels. Cette étape consiste à déterminer comment les contenus et les fonctionnalités peuvent être représentés à l'écran.",
+                "Elle implique notamment de choisir les types d'éléments adaptés : boutons, cartes, listes, blocs d'informations, formulaires ou zones de navigation. L'objectif est de construire une interface dans laquelle les différentes fonctionnalités sont suffisamment compréhensibles pour être utilisées naturellement.",
+                "J'ai également porté une attention particulière à la disposition des éléments. Une fonctionnalité importante doit pouvoir être rapidement identifiée, tandis que les informations secondaires doivent rester accessibles sans complexifier inutilement l'écran.",
+                "Ce travail m'a permis de mieux comprendre l'importance de la hiérarchie visuelle dans les applications. Il m'a également appris qu'une interface ne doit pas uniquement être pensée écran par écran. Il est nécessaire de réfléchir à la cohérence entre les différents écrans afin que l'utilisateur retrouve des repères communs tout au long de son parcours."
+              ]
+            },
+            {
+              "title": "Organiser les composants",
+              "paragraphs": [
+                "Le développement des interfaces m'a également amené à travailler sur l'organisation des composants. Dans une application, certains éléments reviennent régulièrement : boutons, cartes, en-têtes, champs de saisie ou blocs de présentation.",
+                "Plutôt que de considérer chaque occurrence comme un élément totalement indépendant, il est important d'adopter une logique de réutilisation lorsque cela est pertinent. Cette approche permet d'améliorer la cohérence visuelle et de faciliter les évolutions.",
+                "Par exemple, lorsqu'un même type de carte apparaît dans plusieurs zones d'une application, il est préférable de conserver un fonctionnement et une présentation homogènes. La réutilisation d'un composant permet également de limiter les différences accidentelles entre plusieurs parties de l'interface.",
+                "À travers mes projets, j'ai progressivement développé cette manière de raisonner. Je cherche davantage à identifier les éléments communs et à organiser les interfaces de manière plus structurée. Cette démarche contribue aussi à rendre le code plus lisible et plus facile à maintenir.",
+                "Elle représente un enjeu important dans un contexte professionnel, où une application peut continuer à évoluer pendant plusieurs années et être modifiée par différents développeurs."
+              ]
+            },
+            {
+              "title": "Adapter l'interface à chaque support",
+              "paragraphs": [
+                "La diversité des projets m'a également permis de travailler sur différentes contraintes d'affichage. Une interface web consultée depuis un grand écran possède davantage d'espace disponible qu'une interface mobile. Cela influence directement la manière dont les informations doivent être organisées.",
+                "Sur un écran réduit, il devient nécessaire de hiérarchiser plus fortement les contenus, de limiter les éléments affichés simultanément et de privilégier des interactions simples. À l'inverse, un écran plus large peut permettre d'afficher plusieurs zones d'informations côte à côte, lorsque cette disposition apporte un véritable intérêt pour l'utilisateur.",
+                "J'ai donc appris à ne pas considérer le responsive design comme une simple réduction des éléments visuels. Il s'agit avant tout d'adapter l'organisation de l'interface au contexte d'utilisation.",
+                "Cette réflexion m'a permis de renforcer ma capacité à concevoir des interfaces exploitables sur différents supports et à anticiper les difficultés que peuvent provoquer certaines dispositions."
+              ]
+            },
+            {
+              "title": "Maintenir une cohérence visuelle",
+              "paragraphs": [
+                "Un autre enjeu important du développement front-end concerne l'homogénéité de l'interface. Dans un produit composé de plusieurs écrans, les différents éléments doivent conserver une logique commune. Cela concerne notamment les couleurs, les typographies et les espacements."
+              ]
+            }
+          ],
+          "relatedItems": [
+            {
+              "label": "Gliint",
+              "href": "/projects/gliint"
+            },
+            {
+              "label": "JustMusic",
+              "href": "/projects/justmusic"
+            },
+            {
+              "label": "Canap",
+              "href": "/projects/canap"
+            },
+            {
+              "label": "Squad",
+              "href": "/projects/squad"
+            },
+            {
+              "label": "SFHelper",
+              "href": "/projects/sfhelper"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Je considère aujourd'hui avoir un niveau avancé en développement front-end, construit au cours de trois années d'expérience professionnelle et renforcé par mes projets personnels. Mes principaux points forts concernent le maquettage et la réflexion autour de l'expérience utilisateur.",
+          "Je suis capable de réaliser seul les maquettes et les choix de design d'une interface, puis de les traduire en une réalisation concrète. La refonte du dashboard de Cikaba représente particulièrement bien cette capacité, car elle m'a demandé de travailler à la fois sur la lisibilité, la cohérence visuelle et les besoins des utilisateurs."
+        ]
+      },
+      {
+        "title": "Mes axes de progression",
+        "paragraphs": [
+          "Je conserve néanmoins plusieurs axes de progression. L'accessibilité reste un domaine que je dois approfondir, et la mise en place d'un responsive réellement adapté peut encore devenir complexe sur certaines interfaces.",
+          "Auparavant, j'avais tendance à privilégier la plateforme la plus utilisée et à traiter plus tard les autres formats d'écran. Avec l'expérience, j'ai compris que cette approche pouvait entraîner des difficultés d'adaptation et qu'il était préférable d'intégrer le responsive plus tôt dans la conception."
+        ]
+      },
+      {
+        "title": "Ma capacité à me remettre en question",
+        "paragraphs": [
+          "Je sais également remettre en question mes décisions lorsque des retours ou les contraintes du projet montrent qu'un choix n'est pas suffisamment pertinent. Cette capacité à revenir sur une maquette ou sur une solution technique me paraît essentielle : être autonome dans ses choix ne signifie pas les considérer comme définitifs, mais savoir les faire évoluer pour obtenir une interface plus claire et plus efficace."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "Consolider mon expertise",
+        "paragraphs": [
+          "Je souhaite continuer à consolider mon expertise front-end, notamment sur l'accessibilité, le responsive et le développement d'interfaces mobiles. Je veux également découvrir de nouvelles technologies afin d'élargir mes manières de concevoir et de développer une interface. Cette progression passera principalement par la réalisation de projets personnels et par une veille régulière sur les outils et les pratiques du domaine."
+        ]
+      },
+      {
+        "title": "Explorer d'autres contextes",
+        "paragraphs": [
+          "J'aimerais aussi explorer des contextes différents de ceux que je connais aujourd'hui. Le front-end appliqué aux jeux vidéo ou à des sites e-commerce représente, par exemple, des pistes intéressantes, car ces domaines proposent des interfaces, des interactions et des contraintes d'utilisation particulières."
+        ]
+      },
+      {
+        "title": "Mon objectif : devenir développeur full-stack",
+        "paragraphs": [
+          "À plus long terme, mon objectif est de devenir développeur full-stack tout en conservant une véritable expertise en front-end. Cette évolution correspond notamment au rôle prévu dans le cadre de mon embauche en CDI chez Cikaba.",
+          "Je souhaite être capable de rester une référence sur les sujets liés aux interfaces, sans être limité à cette seule partie du produit, afin de pouvoir contribuer plus largement à la conception et au développement complet des fonctionnalités."
+        ]
+      }
+    ]
+  },
+  "relatedProjects": [
+    {
+      "label": "Expériences Cikaba",
+      "href": "/parcours#cikaba"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "JustMusic",
+      "href": "/projects/justmusic"
+    },
+    {
+      "label": "Canap",
+      "href": "/projects/canap"
+    },
+    {
+      "label": "Squad",
+      "href": "/projects/squad"
+    },
+    {
+      "label": "SFHelper",
+      "href": "/projects/sfhelper"
+    },
+    {
+      "label": "INRAE",
+      "href": "/parcours#inrae"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "slug": "sfhelper",
+  "title": "SFHelper",
+  "subtitle": "Outil web d'aide à la planification d'usines pour Satisfactory",
+  "description": "Un outil personnel conçu pour aider les joueurs de Satisfactory à modéliser leurs usines, ajuster leurs chaînes de production et optimiser les recettes utilisées.",
+  "shortDescription": "Outil web de planification pour Satisfactory, pensé pour modéliser des usines et optimiser des chaînes de production.",
+  "coverImage": "/images/projects/sfhelper/sfhelper-banner.png",
+  "logo": "/images/projects/sfhelper/sfhelper-logo.png",
+  "screenshots": [
+    "/images/projects/sfhelper/image-1.png",
+    "/images/projects/sfhelper/image-2.png",
+    "/images/projects/sfhelper/image-3.png",
+    "/images/projects/sfhelper/image-4.png"
+  ],
+  "primaryResource": {
+    "label": "Accéder au site",
+    "href": "https://sfhelper.vercel.app/"
+  },
+  "screenPlaceholders": 4,
+  "status": "detailled",
+  "sections": {
+    "presentation": [
+      {
+        "title": "Un besoin rencontré dans Satisfactory",
+        "paragraphs": [
+          "SFHelper est un projet personnel né d'un besoin rencontré dans Satisfactory, un jeu de construction et d'automatisation industrielle. À mesure que la partie avance, produire un objet demande d'assembler des composants eux-mêmes issus de plusieurs chaînes de fabrication. Préparer une usine devient alors un exercice de calcul et d'organisation qui peut rapidement prendre plus de temps que sa construction."
+        ]
+      },
+      {
+        "title": "Simuler une usine avant de la construire",
+        "paragraphs": [
+          "Je souhaitais pouvoir simuler une usine avant de la reproduire dans le jeu, comparer plusieurs configurations et mesurer précisément les ressources nécessaires. Les outils existants ne correspondaient pas complètement à la simplicité d'utilisation et à la liberté de modification que je recherchais.",
+          "J'ai donc conçu SFHelper pour transformer un objectif de production en un schéma compréhensible, dans lequel chaque recette, machine et dépendance peut être ajustée."
+        ]
+      },
+      {
+        "title": "Un projet réalisé seul et accessible en ligne",
+        "paragraphs": [
+          "J'ai réalisé seul l'ensemble du projet, depuis la définition du besoin jusqu'au déploiement sur Vercel. Ce contexte m'a amené à travailler autant sur la logique de calcul que sur la présentation des résultats. L'outil est aujourd'hui accessible en ligne, reçoit des visites chaque semaine et continue d'évoluer ponctuellement lorsque j'identifie une amélioration utile."
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "title": "Objectif : automatiser les calculs répétitifs",
+        "paragraphs": [
+          "Mon premier objectif était d'automatiser les calculs répétitifs. À partir d'une quantité souhaitée par minute, SFHelper devait déterminer les machines nécessaires, les composants intermédiaires et les ressources brutes à fournir. Une modification effectuée au sommet de la chaîne devait se répercuter sur toutes les dépendances sans obliger l'utilisateur à reprendre chaque ratio manuellement."
+        ]
+      },
+      {
+        "title": "Objectif : laisser le choix des recettes",
+        "paragraphs": [
+          "Le deuxième objectif concernait la liberté de configuration. Satisfactory propose des recettes alternatives qui peuvent remplacer une ressource, réduire le nombre de machines ou modifier complètement une branche de production. L'outil devait donc permettre de choisir ces recettes et de comparer leur effet au lieu d'imposer un calcul unique présenté comme optimal."
+        ]
+      },
+      {
+        "title": "Enjeu : rendre une logique récursive lisible",
+        "paragraphs": [
+          "Le principal enjeu était de rendre une logique récursive lisible. Un résultat mathématiquement correct reste peu utile si le joueur ne comprend pas pourquoi une ressource apparaît ou quelle recette la consomme. J'ai donc cherché un équilibre entre la précision des calculs, la possibilité de modifier chaque étape et une interface qui ne ressemble pas à un tableau de données illisible."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Modéliser les objets et les recettes",
+        "paragraphs": [
+          "J'ai commencé par recenser les concepts nécessaires au calcul : objets, recettes, ingrédients, quantités produites, durée de fabrication et type de machine. Plutôt que d'enregistrer directement des résultats, j'ai modélisé les relations entre ces éléments.",
+          "Une recette décrit ce qu'elle consomme et ce qu'elle produit sur une durée donnée. Le nombre de machines peut ensuite être calculé à partir du débit demandé par l'utilisateur."
+        ]
+      },
+      {
+        "title": "Construire un premier moteur de calcul",
+        "paragraphs": [
+          "J'ai ensuite construit un premier moteur capable de parcourir les dépendances. Lorsqu'un joueur demande un débit donné pour un objet final, l'algorithme calcule la production nécessaire, puis répète l'opération pour chacun de ses ingrédients jusqu'à atteindre les ressources brutes.",
+          "Par exemple, augmenter la production d'un composant entraîne automatiquement une nouvelle estimation des pièces intermédiaires, des minerais et des machines situées en amont."
+        ]
+      },
+      {
+        "title": "Gérer les ressources partagées et les boucles",
+        "paragraphs": [
+          "Cette approche récursive a fait apparaître une difficulté importante : une chaîne ne forme pas toujours un arbre simple. Plusieurs productions peuvent consommer la même ressource et certaines recettes avancées peuvent réintroduire un objet déjà rencontré dans le parcours.",
+          "Sans contrôle, le calcul pouvait dupliquer des besoins ou boucler indéfiniment. J'ai ajouté un suivi des éléments parcourus et une phase d'agrégation afin de réunir les besoins identiques tout en détectant les dépendances anormales."
+        ]
+      },
+      {
+        "title": "Ajouter les recettes alternatives",
+        "paragraphs": [
+          "La gestion des recettes alternatives a ensuite demandé de séparer la donnée du choix utilisateur. Un objet possède une recette sélectionnée, mais le moteur reste capable de recalculer toute la branche lorsqu'elle change.",
+          "J'ai veillé à ne pas modifier directement le reste du schéma avant d'avoir déterminé les nouvelles dépendances. Cette organisation permet de comparer une recette standard et une variante sans reconstruire manuellement l'usine."
+        ]
+      },
+      {
+        "title": "Traiter les arrondis",
+        "paragraphs": [
+          "Les arrondis ont constitué une autre source d'erreurs. Un besoin théorique peut nécessiter 2,4 machines, alors que le joueur peut soit construire trois machines, soit ajuster leur cadence. Arrondir trop tôt fausse les ressources consommées en amont.",
+          "J'ai donc conservé les valeurs précises pendant les calculs, puis présenté séparément le nombre théorique et la configuration pratique. L'utilisateur garde ainsi la possibilité d'arbitrer entre machines supplémentaires et sous-cadencement."
+        ]
+      },
+      {
+        "title": "Réorganiser l'affichage",
+        "paragraphs": [
+          "Une première interface affichait correctement les résultats, mais sous la forme d'une liste trop dense. Elle obligeait à relire chaque ligne pour comprendre la relation entre les productions.",
+          "J'ai réorganisé l'affichage autour des branches de l'usine, avec des niveaux visuels, des quantités par minute et des actions placées près de l'élément qu'elles modifient. Le but était que l'utilisateur puisse remonter de la ressource brute au produit final sans perdre le contexte."
+        ]
+      },
+      {
+        "title": "Recalculer après chaque modification",
+        "paragraphs": [
+          "J'ai également travaillé la modification progressive du schéma. Lorsqu'une quantité ou une recette change, seule la partie concernée doit être recalculée et l'interface doit montrer immédiatement les conséquences. J'ai prévu des valeurs initiales cohérentes et des contrôles sur les entrées afin d'éviter qu'une quantité vide, négative ou impossible propage des résultats incohérents dans toute l'usine."
+        ]
+      },
+      {
+        "title": "Mettre l'outil en ligne",
+        "paragraphs": [
+          "Enfin, j'ai développé SFHelper comme une application Next.js et l'ai déployée sur Vercel. Cette mise en ligne m'a permis d'utiliser l'outil directement pendant mes parties et de le partager sans installation. Elle m'a aussi obligé à traiter des sujets moins visibles, comme le comportement après un rafraîchissement, les erreurs de chargement et la compatibilité avec différentes tailles d'écran."
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "title": "Un projet entièrement personnel",
+        "paragraphs": [
+          "SFHelper est un projet entièrement personnel. J'ai défini le périmètre, choisi la stack, structuré les données, développé le moteur de calcul, conçu l'interface et assuré le déploiement. Cette autonomie m'a donné une grande liberté, mais elle m'a aussi obligé à décider seul du moment où une solution était suffisamment fiable pour être utilisée."
+        ]
+      },
+      {
+        "title": "Moi-même, premier utilisateur",
+        "paragraphs": [
+          "J'étais également le premier utilisateur de l'outil. Le tester pendant une véritable planification m'a permis de détecter des problèmes qu'un jeu de données isolé ne révélait pas, notamment des résultats difficiles à relire ou des modifications qui demandaient trop d'actions. Je pouvais alors confronter immédiatement la logique technique au besoin initial."
+        ]
+      },
+      {
+        "title": "Les visiteurs du site",
+        "paragraphs": [
+          "Les visiteurs du site apportent aujourd'hui un second contexte d'utilisation. Même sans dispositif complet de recherche utilisateur, leur présence régulière confirme l'intérêt de rendre l'outil accessible. Elle m'incite aussi à maintenir une interface compréhensible pour une personne qui ne connaît ni le code ni les décisions prises pendant le développement."
+        ]
+      }
+    ],
+    "results": [
+      {
+        "title": "Un outil web fonctionnel",
+        "paragraphs": [
+          "Le résultat est un outil web fonctionnel capable de représenter une chaîne de production, d'en calculer les besoins et de la recalculer lorsque l'utilisateur modifie un objectif ou une recette. Il permet de préparer une usine en dehors du jeu et de comparer plusieurs choix sans reprendre tous les ratios à la main."
+        ]
+      },
+      {
+        "title": "Pour les joueurs : un service accessible en ligne",
+        "paragraphs": [
+          "Le déploiement sur Vercel a fait passer SFHelper d'un calculateur local à un service accessible depuis un navigateur. Le site reçoit des visites chaque semaine et je continue à lui apporter ponctuellement des améliorations. Je ne dispose pas encore d'une analyse détaillée de ces usages, mais cette fréquentation montre que le besoin dépasse mon seul cas personnel."
+        ]
+      },
+      {
+        "title": "Pour moi : relier calcul et expérience utilisateur",
+        "paragraphs": [
+          "Sur le plan technique, le projet m'a permis de relier algorithmique, modélisation et expérience utilisateur. Ma principale valeur ajoutée a été de ne pas m'arrêter à un résultat mathématique : j'ai construit un outil modifiable, capable d'expliquer visuellement les conséquences d'un choix de production."
+        ]
+      }
+    ],
+    "aftermath": [
+      {
+        "title": "Faciliter la maintenance du catalogue",
+        "paragraphs": [
+          "La première évolution serait de rendre le catalogue plus facile à maintenir lorsque le jeu ajoute ou modifie des recettes. Je souhaite isoler davantage les données de Satisfactory du moteur de calcul et mettre en place des validations automatiques pour détecter une quantité manquante, une référence inconnue ou une dépendance incohérente avant la mise en ligne."
+        ]
+      },
+      {
+        "title": "Sauvegarder et comparer plusieurs plans",
+        "paragraphs": [
+          "Je souhaite ensuite permettre la sauvegarde et la comparaison de plusieurs plans. Un joueur pourrait conserver une version fondée sur les recettes standard, en créer une seconde avec ses recettes alternatives et mesurer les différences de ressources, de machines ou d'énergie avant de choisir."
+        ]
+      },
+      {
+        "title": "Faire évoluer la visualisation",
+        "paragraphs": [
+          "Enfin, la visualisation pourrait évoluer vers un graphe interactif accompagné d'indicateurs sur les ressources critiques et les surplus. Cette représentation devra rester progressive, car afficher toutes les dépendances d'une usine complexe en même temps risquerait de recréer le problème de lisibilité que SFHelper cherche précisément à résoudre."
+        ]
+      }
+    ],
+    "criticalView": [
+      {
+        "title": "Employer le mot optimisation avec prudence",
+        "paragraphs": [
+          "Avec du recul, le mot optimisation doit être employé avec prudence. La meilleure recette dépend des ressources disponibles, de la place, de l'énergie et des préférences du joueur. SFHelper peut calculer et comparer des configurations, mais il ne devrait pas présenter une solution unique comme objectivement supérieure sans connaître ces contraintes."
+        ]
+      },
+      {
+        "title": "Mieux séparer le moteur et l'interface",
+        "paragraphs": [
+          "Je renforcerais encore la séparation entre le moteur et l'interface. Les premiers développements ont parfois rapproché le calcul de l'état visuel pour obtenir rapidement un résultat. Une logique entièrement testable indépendamment du navigateur faciliterait l'ajout de recettes, la détection des régressions et une éventuelle réutilisation du moteur dans un autre support."
+        ]
+      },
+      {
+        "title": "Observer les usages réels",
+        "paragraphs": [
+          "Enfin, les visites hebdomadaires ne suffisent pas à prouver que les utilisateurs terminent leur planification ou comprennent tous les résultats. La prochaine étape de recul serait donc d'observer les parcours de manière respectueuse, de recueillir quelques retours directs et de mesurer les endroits où une personne abandonne ou corrige plusieurs fois la même donnée."
+        ]
+      }
+    ]
+  },
+  "stack": [
+    "Next.js",
+    "Vercel"
+  ],
+  "skills": [
+    {
+      "label": "Front-end",
+      "href": "/competences/front-end"
+    },
+    {
+      "label": "Architecture logicielle",
+      "href": "/competences/architecture-logicielle"
+    },
+    {
+      "label": "Résolution de problèmes",
+      "href": "/competences/resolution-de-problemes"
+    },
+    {
+      "label": "Déploiement & DevOps",
+      "href": "/competences/deploiement-devops"
+    },
+    {
+      "label": "Autonomie",
+      "href": "/competences/autonomie"
+    },
+    {
+      "label": "Adaptabilité",
+      "href": "/competences/adaptabilite"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "slug": "methodes-agiles",
+  "category": "non-technique",
+  "title": "Méthodes agiles",
+  "description": "Organisation du développement en cycles itératifs, collaboration au sein d'une équipe et adaptation aux évolutions des besoins grâce aux méthodes Scrum et Kanban.",
+  "level": 3.5,
+  "accentColor": "#F97316",
+  "icon": "PresentationChartLineIcon",
+  "heroImage": "/images/illustration-1.png",
+  "galleryImage": "/images/photo-about-me.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Avancer ensemble, étape par étape",
+        "paragraphs": [
+          "Pour moi, les méthodes agiles représentent avant tout une manière d'organiser le travail en équipe pour avancer progressivement vers un objectif commun, tout en conservant la possibilité de s'adapter lorsque les besoins évoluent.",
+          "Contrairement à une organisation dans laquelle l'ensemble du projet est défini dès le départ, l'agilité permet de découper le travail en plusieurs étapes, de fixer des priorités et de réévaluer régulièrement ce qui doit être réalisé."
+        ]
+      },
+      {
+        "title": "La communication avant les outils",
+        "paragraphs": [
+          "Ce que je trouve particulièrement intéressant dans cette approche, c'est la place accordée à la communication. Une bonne organisation ne repose pas uniquement sur un tableau de tâches ou sur des réunions régulières. Elle nécessite surtout que les membres de l'équipe comprennent les objectifs, connaissent les priorités et puissent facilement échanger lorsqu'ils rencontrent une difficulté."
+        ]
+      },
+      {
+        "title": "Mon apprentissage",
+        "paragraphs": [
+          "Dans mon parcours, j'ai découvert les méthodes agiles pendant mon BUT informatique à l'IUT, où elles faisaient partie de l'organisation de nos projets collectifs. J'ai ensuite eu l'occasion de les appliquer quotidiennement dans un environnement professionnel chez Cikaba.",
+          "Aujourd'hui, je suis particulièrement à l'aise avec Scrum et Kanban, ainsi qu'avec les pratiques associées comme les sprints, le backlog produit, les user stories, les estimations collectives et les rétrospectives."
+        ]
+      },
+      {
+        "title": "Un cadre à adapter",
+        "paragraphs": [
+          "Cependant, je considère que l'agilité ne consiste pas simplement à appliquer une méthode à la lettre. Son intérêt est surtout d'améliorer la coordination, de rendre l'avancement plus visible et de permettre à une équipe de réagir aux changements sans perdre de vue ses objectifs."
+        ]
+      }
+    ],
+    "proof": {
+      "intro": [
+        {
+          "title": "Les projets de l'IUT",
+          "paragraphs": [
+            "J'ai principalement développé cette compétence à travers les projets de groupe réalisés pendant mon BUT informatique et mon expérience professionnelle chez Cikaba.",
+            "À l'IUT, les projets collectifs étaient généralement accompagnés d'une organisation agile. Cette pratique régulière m'a permis de découvrir différentes méthodes de travail, d'apprendre à découper un projet en tâches et à collaborer avec d'autres développeurs autour d'un objectif commun.",
+            "J'ai notamment utilisé Jira pour suivre l'avancement des projets, des tableaux Kanban pour visualiser les tâches et des pratiques d'estimation collective comme le Planning Poker.",
+            "J'ai également eu l'occasion d'occuper différents rôles au sein des équipes, principalement celui de développeur, mais aussi celui de Scrum Master sur un projet d'application de suivi des scores de bowling."
+          ]
+        },
+        {
+          "title": "La pratique en entreprise",
+          "paragraphs": [
+            "Chez Cikaba, ces connaissances ont pris une dimension plus concrète. Nous travaillons selon une organisation Scrum avec des sprints de trois semaines, un backlog produit et un suivi des tâches sous forme de Kanban.",
+            "Cette expérience m'a permis de comprendre comment les méthodes agiles s'appliquent dans une entreprise où les demandes peuvent évoluer rapidement, notamment lorsque certains besoins clients deviennent prioritaires."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Découvrir les responsabilités d'un Scrum Master à travers un projet de groupe à l'IUT",
+          "blocks": [
+            {
+              "title": "Le contexte des projets de groupe",
+              "paragraphs": [
+                "Pendant mon BUT informatique, les projets de groupe occupaient une place importante dans notre formation. Au-delà des compétences techniques, ils devaient nous apprendre à travailler collectivement et à organiser le développement d'une application sur plusieurs semaines.",
+                "Pour accompagner ces projets, nous utilisions régulièrement des méthodes agiles. Cela nous permettait de découvrir leur fonctionnement dans des situations concrètes, avec des tâches à répartir, des échéances à respecter et des difficultés techniques à gérer collectivement.",
+                "La plupart du temps, j'occupais le rôle de développeur. Je participais alors à la réalisation des fonctionnalités, aux échanges techniques et au suivi de l'avancement."
+              ]
+            },
+            {
+              "title": "Mon rôle de Scrum Master",
+              "paragraphs": [
+                "Cependant, j'ai également eu l'occasion d'endosser le rôle de Scrum Master, notamment lors d'un projet consistant à développer une application de suivi des scores de parties de bowling.",
+                "Cette expérience a été intéressante, car elle m'a amené à porter davantage d'attention à l'organisation du groupe et pas uniquement à mes propres tâches de développement.",
+                "Le rôle de Scrum Master consiste notamment à faciliter l'application du cadre Scrum, à favoriser les échanges entre les membres de l'équipe et à aider le groupe à identifier les difficultés qui ralentissent sa progression.",
+                "Dans le cadre de ce projet, j'ai dû prendre en compte ces différentes responsabilités et m'intéresser au suivi collectif du travail. L'un des enjeux était de permettre à chacun de comprendre ce qui devait être développé, les tâches en cours et les éléments qui restaient à réaliser."
+              ]
+            },
+            {
+              "title": "Suivre et découper le travail",
+              "paragraphs": [
+                "L'utilisation d'un outil de suivi comme Jira et d'un tableau Kanban nous permettait d'organiser les tâches et de visualiser leur progression. Cette représentation était importante, car elle évitait de dépendre uniquement des échanges oraux pour connaître l'état du projet.",
+                "Nous avons également appris à découper les fonctionnalités en tâches plus précises, plutôt que de conserver des objectifs trop généraux qui auraient été difficiles à suivre."
+              ]
+            },
+            {
+              "title": "Estimer collectivement",
+              "paragraphs": [
+                "J'ai découvert l'intérêt des estimations collectives, notamment à travers le Planning Poker. Cette pratique permet à plusieurs développeurs de confronter leur perception de la complexité d'une tâche.",
+                "J'ai trouvé cette approche intéressante, car chacun peut anticiper des difficultés différentes selon ses connaissances et son expérience. Lorsqu'une estimation varie fortement entre deux personnes, la discussion permet souvent de mieux comprendre le travail à réaliser."
+              ]
+            },
+            {
+              "title": "Favoriser la communication",
+              "paragraphs": [
+                "Le rôle de Scrum Master m'a également permis de mieux comprendre l'importance de la communication dans une équipe. Une difficulté technique ne concerne pas forcément uniquement le développeur qui la rencontre. Elle peut avoir des conséquences sur l'avancement d'autres tâches ou sur l'organisation générale du projet.",
+                "Il est donc important de favoriser les échanges pour que les difficultés puissent être identifiées et discutées, plutôt que de laisser chacun travailler isolément."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette expérience m'a surtout permis de changer de point de vue. En tant que développeur, je me concentrais naturellement sur les fonctionnalités que je devais réaliser. En tant que Scrum Master, j'ai davantage pris conscience de l'importance du fonctionnement collectif et de la visibilité sur l'ensemble du projet."
+              ]
+            }
+          ],
+          "result": [
+            "Ce projet m'a permis de mettre en pratique les méthodes agiles dans un contexte collectif, en découvrant plus particulièrement les responsabilités liées au rôle de Scrum Master. J'ai approfondi ma compréhension du suivi des tâches, de l'organisation du travail, des estimations collectives et de la communication au sein d'un groupe de développeurs.",
+            "Cette expérience m'a également permis de mieux comprendre pourquoi une équipe doit disposer d'un cadre commun pour suivre son avancement et identifier les difficultés rencontrées."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée a été de ne pas me limiter à mon rôle habituel de développeur et d'accepter de prendre davantage de responsabilités dans l'organisation collective du projet. Le fait d'endosser le rôle de Scrum Master m'a appris à m'intéresser à l'avancement de l'ensemble du groupe et à l'importance de la communication entre ses membres.",
+            "Cette expérience constitue aujourd'hui une base utile dans mon travail professionnel, car je comprends mieux les objectifs des différentes pratiques agiles et la manière dont elles contribuent au bon fonctionnement d'une équipe."
+          ],
+          "relatedItems": [
+            {
+              "label": "Projet de suivi des scores de bowling"
+            },
+            {
+              "label": "Projets IUT"
+            }
+          ]
+        },
+        {
+          "title": "Travailler en équipe agile chez Cikaba et s'adapter aux priorités d'une startup",
+          "blocks": [
+            {
+              "title": "Le contexte : Scrum dans une startup",
+              "paragraphs": [
+                "Depuis mon arrivée chez Cikaba, j'ai eu l'occasion d'appliquer les méthodes agiles dans un environnement professionnel, avec des contraintes différentes de celles rencontrées pendant mes projets étudiants.",
+                "Nous travaillons selon une organisation Scrum, avec des sprints de trois semaines et un backlog permettant de centraliser les fonctionnalités, les évolutions et les corrections à réaliser. Le suivi du travail repose également sur un tableau Kanban, qui permet de visualiser les tâches et leur état d'avancement.",
+                "Cette organisation est particulièrement importante dans notre contexte, car Cikaba est une startup dans laquelle les besoins évoluent régulièrement et où l'équipe de développement doit répondre à plusieurs types de demandes."
+              ]
+            },
+            {
+              "title": "Les rituels de l'équipe",
+              "paragraphs": [
+                "Nous organisons différentes réunions, notamment des daily meetings, des sprint reviews, des rétrospectives et des séances de backlog refinement. Ces échanges permettent de conserver une vision commune des objectifs, de suivre les développements et de discuter des améliorations possibles dans notre manière de travailler."
+              ]
+            },
+            {
+              "title": "Le rôle du Product Owner",
+              "paragraphs": [
+                "Une partie importante de cette organisation repose également sur notre Product Owner. Dans une startup, les sollicitations de l'équipe de développement peuvent être nombreuses. Certaines concernent de nouvelles fonctionnalités, d'autres des évolutions du produit ou des besoins particuliers exprimés par des clients.",
+                "Le Product Owner joue donc un rôle essentiel dans la gestion de ces demandes. Il permet de filtrer celles qui ne sont pas suffisamment abouties ou qui ne sont pas prioritaires, afin que l'équipe de développement puisse se concentrer sur les sujets les plus pertinents. Les demandes qui nous parviennent ont ainsi généralement déjà fait l'objet d'une première réflexion et d'une rédaction permettant de mieux comprendre le besoin.",
+                "Je trouve ce fonctionnement particulièrement intéressant, car il montre que l'agilité ne consiste pas à accepter toutes les demandes dès qu'elles apparaissent. Il faut également savoir les analyser et les prioriser pour éviter de désorganiser constamment le travail de l'équipe."
+              ]
+            },
+            {
+              "title": "Les échanges techniques",
+              "paragraphs": [
+                "Dans mon quotidien, je participe aux échanges collectifs autour des fonctionnalités et des choix techniques. Lorsqu'un développement nécessite une réflexion particulière, nous pouvons organiser des discussions pour comparer plusieurs solutions et choisir une approche adaptée.",
+                "Nous pratiquons également des revues de code quotidiennes, qui permettent de partager nos connaissances et de vérifier le travail réalisé par les autres membres de l'équipe. J'ai aussi l'occasion de travailler en pair programming, notamment lorsque certaines fonctionnalités ou difficultés techniques bénéficient d'une réflexion à plusieurs.",
+                "Ces pratiques me semblent importantes, car elles permettent d'éviter que chaque développeur travaille uniquement de son côté. Elles favorisent une compréhension commune du projet et facilitent l'entraide."
+              ]
+            },
+            {
+              "title": "S'adapter aux changements de priorité",
+              "paragraphs": [
+                "L'une des difficultés propres à notre environnement concerne les changements de priorité. Il arrive que certains clients aient besoin d'une intervention rapide ou qu'une modification importante nécessite de mobiliser une partie des ressources de développement.",
+                "Dans ces situations, les priorités initialement définies peuvent évoluer et certains travaux doivent être réorganisés. J'ai appris à accepter cette réalité et à adapter mon travail en fonction des besoins les plus importants pour l'entreprise.",
+                "Cela nécessite de conserver une certaine souplesse, tout en continuant à communiquer avec les autres membres de l'équipe pour que chacun comprenne les changements apportés à l'organisation."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette expérience m'a également permis de mieux comprendre l'intérêt des sprints. Ils donnent un cadre et des objectifs à atteindre, mais ils ne doivent pas empêcher l'équipe de réagir lorsqu'une situation importante le justifie.",
+                "Je considère aujourd'hui que l'un des principaux avantages de cette organisation est le sentiment d'avancer collectivement vers un objectif commun. Grâce aux échanges réguliers, au suivi des tâches et aux différentes réunions, nous conservons une visibilité sur les développements en cours et sur les priorités du produit."
+              ]
+            }
+          ],
+          "result": [
+            "Cette organisation me permet de travailler dans un cadre où les objectifs sont régulièrement définis, les tâches sont suivies et les développements avancent progressivement. Les échanges quotidiens, les revues de code et les discussions techniques favorisent la communication entre les membres de l'équipe et permettent de partager les connaissances.",
+            "J'ai également appris à adapter mon organisation lorsque des demandes prioritaires apparaissent, notamment dans le cadre d'interventions nécessaires pour certains clients."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée réside dans ma capacité à m'intégrer pleinement dans cette organisation collective, à communiquer régulièrement sur mon travail et à adapter mes priorités lorsque cela est nécessaire. Je participe aux échanges techniques, aux revues de code et aux pratiques de collaboration qui permettent de faire progresser l'équipe dans son ensemble.",
+            "Mon expérience m'a également appris à ne pas considérer un sprint comme une liste de tâches figée, mais comme un cadre de travail qui doit rester compatible avec les besoins réels de l'entreprise. Cette capacité d'adaptation me paraît particulièrement importante dans une startup, où il faut trouver un équilibre entre les objectifs planifiés et les demandes qui nécessitent une intervention plus rapide."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Aujourd'hui, je considère avoir un niveau avancé dans la pratique des méthodes agiles. Je suis à l'aise avec Scrum, Kanban et les différents rituels associés. Mon expérience à l'IUT m'a permis d'en comprendre les principes, tandis que mon travail chez Cikaba m'a donné l'occasion de les appliquer quotidiennement dans un environnement professionnel.",
+          "Je suis également habitué au travail collectif, aux échanges avec un Product Owner, aux revues de code et à l'adaptation des priorités en fonction des besoins du projet."
+        ]
+      },
+      {
+        "title": "Une difficulté : estimer les tâches",
+        "paragraphs": [
+          "Cependant, je considère que certains aspects de mon organisation peuvent encore être améliorés. Ma principale difficulté concerne l'estimation du temps et de la complexité de certaines tâches.",
+          "Même avec plusieurs années d'expérience, il m'arrive encore de sous-estimer le travail nécessaire pour réaliser une fonctionnalité. Certaines tâches paraissent relativement simples au moment de leur estimation, mais deviennent plus complexes une fois le développement commencé.",
+          "Cela peut notamment être lié à des contraintes techniques que je n'avais pas anticipées, à des dépendances avec d'autres parties de l'application ou à des particularités du besoin métier qui apparaissent pendant la réalisation. Je pense donc que je dois encore progresser dans ma capacité à identifier ces difficultés avant de commencer un développement."
+        ]
+      },
+      {
+        "title": "Ce que j'en retiens",
+        "paragraphs": [
+          "Avec le recul, j'ai compris qu'une estimation ne doit pas uniquement prendre en compte le temps nécessaire pour écrire du code. Elle doit aussi intégrer la compréhension du besoin, les vérifications, les éventuelles corrections et les échanges nécessaires avec les autres membres de l'équipe.",
+          "Je souhaite également améliorer ma manière de découper certaines fonctionnalités afin d'obtenir des tâches plus précises et plus faciles à estimer.",
+          "Enfin, je considère que les méthodes agiles doivent rester un moyen d'améliorer le fonctionnement de l'équipe, et non devenir une contrainte supplémentaire. Il faut donc conserver une certaine souplesse et éviter de multiplier les réunions ou les procédures lorsqu'elles n'apportent pas de réelle valeur au projet."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de mon regard",
+        "paragraphs": [
+          "Mon rapport aux méthodes agiles a beaucoup évolué depuis mes premières expériences à l'IUT. Au début, je les considérais principalement comme un cadre imposé pour organiser les projets de groupe. Nous devions utiliser un tableau de suivi, répartir les tâches et respecter certaines étapes de travail.",
+          "Avec l'expérience, j'ai progressivement compris que leur intérêt allait au-delà de cette organisation formelle. Le rôle de Scrum Master que j'ai occupé pendant un projet étudiant m'a permis de mieux comprendre l'importance de la communication et du suivi collectif.",
+          "Mon expérience chez Cikaba a ensuite renforcé cette compréhension, en me confrontant à un environnement dans lequel les priorités peuvent évoluer rapidement et où la collaboration est essentielle.",
+          "Aujourd'hui, je considère que l'agilité repose surtout sur la capacité d'une équipe à partager une vision commune, à identifier les difficultés et à adapter son travail lorsque cela est nécessaire."
+        ]
+      },
+      {
+        "title": "À court terme",
+        "paragraphs": [
+          "À court terme, je souhaite principalement progresser sur l'estimation des tâches et l'anticipation des contraintes techniques. Je veux apprendre à mieux identifier les éléments qui peuvent compliquer un développement, notamment en prenant davantage de recul lors de l'analyse du besoin et du découpage des fonctionnalités.",
+          "Je souhaite également continuer à développer ma capacité à participer aux décisions collectives et à contribuer aux échanges techniques au sein de l'équipe."
+        ]
+      },
+      {
+        "title": "À plus long terme",
+        "paragraphs": [
+          "À plus long terme, j'aimerais gagner encore en autonomie dans l'organisation de projets et dans l'accompagnement du travail collectif. Mon objectif n'est pas simplement de savoir appliquer Scrum ou Kanban, mais de comprendre comment adapter ces méthodes aux besoins réels d'une équipe, afin de favoriser la collaboration, la visibilité et la livraison progressive de fonctionnalités utiles."
+        ]
+      }
+    ]
+  },
+  "relatedProjects": [
+    {
+      "label": "Expériences Cikaba",
+      "href": "/parcours#cikaba"
+    },
+    {
+      "label": "Projets IUT"
+    },
+    {
+      "label": "Projet de suivi des scores de bowling"
+    },
+    {
+      "label": "JustMusic",
+      "href": "/projects/justmusic"
+    }
+  ]
+}

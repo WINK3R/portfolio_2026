@@ -1,0 +1,251 @@
+{
+  "slug": "adaptabilite",
+  "category": "non-technique",
+  "title": "Adaptabilité",
+  "description": "Capacité à apprendre de nouvelles technologies, à comprendre des environnements inconnus et à ajuster ma manière de travailler face aux évolutions des besoins et des priorités.",
+  "level": 4,
+  "accentColor": "#84CC16",
+  "icon": "ArrowsPointingOutIcon",
+  "heroImage": "/images/illustration-2.png",
+  "galleryImage": "/images/photo-about-me-2.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Sortir de ses habitudes",
+        "paragraphs": [
+          "Pour moi, l'adaptabilité correspond à la capacité de sortir de ses habitudes pour apprendre, comprendre et répondre à une situation nouvelle. Dans le développement informatique, je considère que c'est une qualité particulièrement importante, car les technologies, les méthodes de travail et les besoins des utilisateurs évoluent constamment.",
+          "Être adaptable ne signifie pas simplement accepter de changer de technologie ou de tâche. Il faut également être capable de comprendre pourquoi ce changement est nécessaire, d'identifier les connaissances qui nous manquent et de trouver la bonne manière de les acquérir."
+        ]
+      },
+      {
+        "title": "Une compétence construite par l'expérience",
+        "paragraphs": [
+          "C'est une compétence que j'ai progressivement développée au cours de mes études et surtout pendant mes trois années d'alternance chez Cikaba. J'ai régulièrement été amené à découvrir de nouveaux frameworks, à travailler sur des projets différents et à prendre en charge des sujets qui dépassaient parfois mon domaine de spécialisation initial."
+        ]
+      },
+      {
+        "title": "Ma façon d'apprendre",
+        "paragraphs": [
+          "Lorsque je suis confronté à quelque chose que je ne connais pas, mon premier réflexe est généralement de chercher à comprendre son fonctionnement. Je consulte la documentation, je m'appuie sur des tutoriels ou des cours en ligne et j'utilise également les outils d'intelligence artificielle pour m'aider à explorer certains concepts.",
+          "Lorsque cela est nécessaire, je n'hésite pas non plus à demander conseil à des collègues plus expérimentés. Je considère que savoir solliciter les bonnes personnes fait aussi partie de l'adaptabilité, car il n'est pas toujours pertinent de chercher seul pendant longtemps lorsqu'un échange permet de mieux comprendre un problème."
+        ]
+      },
+      {
+        "title": "Au-delà de la technique",
+        "paragraphs": [
+          "Avec l'expérience, j'ai également compris que l'adaptabilité ne concerne pas uniquement la technique. Elle consiste aussi à comprendre un domaine métier, à collaborer avec différents profils et à faire évoluer ses priorités lorsque le contexte l'exige."
+        ]
+      }
+    ],
+    "proof": {
+      "intro": [
+        {
+          "title": "Des technologies variées",
+          "paragraphs": [
+            "J'ai principalement développé cette compétence à travers les différentes technologies utilisées pendant mon parcours de formation et mon expérience professionnelle chez Cikaba. Au cours de mes projets, j'ai été amené à travailler avec des environnements variés, notamment Vue.js, Next.js, Spring Boot, Flutter ou encore Supabase.",
+            "Ces expériences m'ont appris à ne pas considérer une technologie comme une fin en soi, mais plutôt comme un outil qu'il faut comprendre et utiliser en fonction des besoins du projet."
+          ]
+        },
+        {
+          "title": "Un nouvel environnement chez Cikaba",
+          "paragraphs": [
+            "Mon arrivée chez Cikaba a particulièrement renforcé cette capacité d'apprentissage, puisque j'ai dû découvrir Vue.js et participer au développement de nouvelles applications dans un environnement technique qui évoluait.",
+            "En parallèle, j'ai également dû m'adapter à un secteur d'activité que je ne connaissais absolument pas : le domaine QHSE, qui regroupe les enjeux de qualité, d'hygiène, de sécurité et d'environnement.",
+            "Cette découverte m'a demandé d'apprendre un nouveau vocabulaire, de comprendre des processus métier parfois complexes et de prendre progressivement davantage de responsabilités dans la conception des fonctionnalités."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Apprendre Vue.js et accompagner l'évolution technique des applications chez Cikaba",
+          "blocks": [
+            {
+              "title": "Le contexte : un framework inconnu",
+              "paragraphs": [
+                "L'une des expériences qui représente le mieux mon adaptabilité technique est mon arrivée chez Cikaba. Lorsque j'ai commencé mon alternance, je ne connaissais pas Vue.js, qui allait pourtant devenir la technologie principale de mon activité professionnelle.",
+                "Cette situation constituait un véritable changement pour moi, car je devais apprendre un nouveau framework tout en découvrant le fonctionnement de l'entreprise et les applications sur lesquelles j'allais travailler.",
+                "À mon arrivée, aucune stack Vue.js n'avait encore été mise en place chez Cikaba. Il ne s'agissait donc pas simplement de rejoindre une équipe travaillant sur une application Vue.js existante, mais d'accompagner l'utilisation de cette technologie dans les nouveaux développements."
+              ]
+            },
+            {
+              "title": "Ma démarche d'apprentissage",
+              "paragraphs": [
+                "J'ai dû rapidement monter en compétence pour être capable de participer à la conception et au développement des interfaces. Pour cela, je me suis principalement appuyé sur la documentation officielle, des tutoriels, des cours en ligne et des recherches personnelles. J'ai également utilisé les outils d'intelligence artificielle pour m'aider à comprendre certaines notions et explorer différentes solutions techniques."
+              ]
+            },
+            {
+              "title": "M'appuyer sur ce que je connais déjà",
+              "paragraphs": [
+                "L'une des choses qui m'a facilité cet apprentissage a été ma capacité à faire des liens avec les technologies que je connaissais déjà. Par exemple, j'avais auparavant utilisé Redux dans un contexte React Native pour gérer des états partagés au sein d'une application.",
+                "En découvrant Vue.js, j'ai retrouvé des besoins similaires, notamment la nécessité de centraliser certaines données et de les rendre accessibles à plusieurs composants. J'ai alors découvert Pinia, qui répond à ce type de problématique dans l'écosystème Vue.js.",
+                "Même si son fonctionnement et sa syntaxe diffèrent de Redux, le fait de comprendre les principes de la gestion d'état m'a permis de retrouver plus rapidement mes repères.",
+                "Cet exemple illustre assez bien ma manière d'apprendre. Lorsque je découvre une technologie, je ne repars pas nécessairement de zéro. J'essaie d'identifier les concepts que je connais déjà, de comprendre leurs équivalents dans le nouvel environnement et de me concentrer sur les différences importantes."
+              ]
+            },
+            {
+              "title": "Gagner en autonomie",
+              "paragraphs": [
+                "La principale difficulté n'était donc pas de surmonter un problème technique particulièrement bloquant, mais plutôt d'acquérir suffisamment de connaissances pour faire les bons choix de conception dans un framework que je découvrais. Avec le temps, j'ai progressivement gagné en autonomie et approfondi ma maîtrise de Vue.js, jusqu'à en faire ma spécialisation principale.",
+                "J'ai ainsi participé au développement de différentes applications et interfaces chez Cikaba, notamment des dashboards, des interfaces de configuration utilisateur et des outils liés aux workflows et aux formulaires. Aujourd'hui, les applications de Cikaba reposent sur cette stack, ce qui représente une évolution importante par rapport à la situation que j'ai connue à mon arrivée."
+              ]
+            },
+            {
+              "title": "Réutiliser cette méthode ailleurs",
+              "paragraphs": [
+                "Cette capacité à découvrir de nouveaux environnements techniques ne s'est pas limitée à Vue.js. Pendant mes projets personnels, j'ai également dû apprendre Next.js, notamment pour Gliint et SFHelper. Dans le cadre de projets étudiants, j'ai découvert Flutter et Supabase pour répondre à des besoins de développement mobile. J'ai aussi abordé Spring Boot lors de ma formation.",
+                "Ces expériences ont renforcé ma capacité à identifier les particularités d'un nouvel environnement et à transférer certaines connaissances d'une technologie à une autre."
+              ]
+            }
+          ],
+          "result": [
+            "Cette montée en compétence m'a permis de passer d'une absence de connaissances sur Vue.js à une utilisation quotidienne et approfondie de ce framework dans mon activité professionnelle. J'ai pu contribuer à la réalisation de plusieurs applications fonctionnelles chez Cikaba, notamment des dashboards, des interfaces de configuration et des fonctionnalités liées aux workflows et aux formulaires.",
+            "Elle m'a également permis de développer une méthode d'apprentissage que je peux réutiliser lorsque je découvre d'autres technologies dans mes projets personnels ou pendant ma formation."
+          ],
+          "valueAdded": [
+            "Ma principale valeur ajoutée a été de réussir à prendre en main une technologie nouvelle pour moi et à l'utiliser dans un contexte professionnel, alors même que cette stack n'était pas encore présente dans l'entreprise à mon arrivée.",
+            "J'ai appris à m'appuyer sur mes connaissances existantes pour comprendre plus rapidement de nouveaux concepts, plutôt que de considérer chaque changement de technologie comme un apprentissage entièrement différent.",
+            "Cette expérience démontre également ma capacité à apprendre en autonomie, à rechercher les informations nécessaires et à demander conseil lorsque cela peut m'aider à progresser. Elle m'a surtout montré qu'une technologie que je ne maîtrise pas encore ne constitue pas nécessairement un obstacle, à condition de prendre le temps d'en comprendre les principes et de les appliquer progressivement à des besoins concrets."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Découvrir le domaine QHSE et développer ma polyvalence dans une startup",
+          "blocks": [
+            {
+              "title": "Le contexte : un métier inconnu",
+              "paragraphs": [
+                "Mon arrivée chez Cikaba m'a également demandé une autre forme d'adaptation, qui ne concernait pas directement le développement informatique. Avant de rejoindre l'entreprise, je ne connaissais absolument pas le domaine QHSE.",
+                "Je n'avais pas de connaissances particulières sur les processus métier associés à la qualité, à l'hygiène, à la sécurité ou à l'environnement. J'ai donc dû découvrir un nouveau vocabulaire et comprendre les problématiques auxquelles les solutions développées par Cikaba devaient répondre.",
+                "Cette découverte était importante pour mon travail, car concevoir une interface ne consiste pas simplement à afficher des données ou à ajouter des boutons. Il faut également comprendre ce que représentent les informations présentées, pourquoi elles sont nécessaires et comment elles seront utilisées dans le contexte professionnel des clients."
+              ]
+            },
+            {
+              "title": "Comprendre le métier",
+              "paragraphs": [
+                "Pour développer cette compréhension, je me suis appuyé sur plusieurs moyens. J'ai notamment échangé avec mon Product Owner afin de mieux comprendre les besoins exprimés et les objectifs des fonctionnalités à développer.",
+                "J'ai également appris grâce aux discussions avec mes collègues, à l'exploration des applications existantes, à l'analyse des tickets et aux retours liés à l'utilisation du produit. Progressivement, j'ai commencé à mieux comprendre les différents processus métier et la manière dont ils se traduisent dans les fonctionnalités de l'application."
+              ]
+            },
+            {
+              "title": "Concevoir pour des situations variées",
+              "paragraphs": [
+                "L'un des aspects qui m'a particulièrement demandé de m'adapter concerne la diversité des situations rencontrées sur le terrain. Chez Cikaba, nous devons concevoir des fonctionnalités capables de répondre à des besoins qui peuvent varier selon les utilisateurs et les contextes d'utilisation.",
+                "Il ne suffit donc pas toujours de développer une solution adaptée à un cas précis. Nous cherchons aussi à construire des fonctionnalités suffisamment génériques pour pouvoir être réutilisées dans différentes situations.",
+                "Cette contrainte influence directement ma manière de concevoir et de développer les interfaces. Lorsque je travaille sur une fonctionnalité, je dois prendre en compte les besoins exprimés, mais également réfléchir à la manière dont celle-ci pourrait être utilisée dans d'autres contextes.",
+                "Cela m'amène à éviter, lorsque c'est possible, des solutions trop spécifiques qui seraient difficiles à adapter par la suite. La conception des interfaces liées aux workflows et aux formulaires représente notamment un domaine dans lequel cette compréhension métier est importante, car les informations et les processus peuvent présenter plusieurs niveaux de complexité.",
+                "Cette expérience m'a appris à ne pas me concentrer uniquement sur la solution technique, mais à chercher à comprendre le besoin avant de décider comment y répondre."
+              ]
+            },
+            {
+              "title": "Devenir polyvalent",
+              "paragraphs": [
+                "Mon adaptabilité s'exprime également à travers la polyvalence demandée par mon environnement professionnel. Chez Cikaba, je ne travaille pas exclusivement comme développeur front-end. Je prends également en charge une partie importante de la conception UI/UX, en proposant l'apparence des interfaces et leur organisation avant leur développement.",
+                "Je dois donc régulièrement passer d'une réflexion orientée expérience utilisateur à des problématiques plus techniques liées au développement. Il m'arrive également de participer à des tâches full-stack ou à des interventions qui sortent de mes responsabilités habituelles."
+              ]
+            },
+            {
+              "title": "Réagir aux urgences",
+              "paragraphs": [
+                "Le fonctionnement d'une startup implique aussi de devoir s'adapter à des changements de priorité parfois rapides. Certaines demandes urgentes ou certains correctifs, notamment les hotfixes, nécessitent de mobiliser rapidement les développeurs sur un sujet qui n'était pas initialement prévu.",
+                "Dans ces situations, je peux être amené à interrompre temporairement un travail pour intervenir sur une autre fonctionnalité ou un autre domaine technique. Cela demande de comprendre rapidement le contexte du problème et d'être capable de changer de sujet sans perdre de vue les contraintes du projet.",
+                "Même si cette polyvalence est enrichissante, elle m'a également appris que l'adaptabilité doit rester organisée. Accepter de nouvelles responsabilités ou répondre à une urgence ne doit pas conduire à perdre complètement le suivi des tâches déjà commencées."
+              ]
+            }
+          ],
+          "result": [
+            "Cette expérience m'a permis de développer progressivement ma compréhension du domaine QHSE et de mieux intégrer les contraintes métier dans mon travail de développeur. Je suis aujourd'hui capable de participer à la conception de fonctionnalités en tenant compte non seulement des aspects techniques, mais également des besoins des utilisateurs et de la nécessité de proposer des solutions suffisamment génériques.",
+            "Mon travail chez Cikaba m'a également permis de développer une plus grande polyvalence, en intervenant sur la conception UI/UX, le développement front-end et ponctuellement sur d'autres sujets techniques."
+          ],
+          "valueAdded": [
+            "Ma principale valeur ajoutée réside dans ma capacité à comprendre un environnement métier que je ne connaissais pas et à adapter progressivement mon travail aux besoins de celui-ci. Je ne me limite plus à recevoir une demande et à développer la fonctionnalité correspondante. Je cherche également à comprendre son utilisation, ses contraintes et la manière dont elle peut s'intégrer au reste du produit.",
+            "Ma polyvalence constitue aussi un avantage dans le fonctionnement de l'équipe, car elle me permet d'intervenir sur différents aspects d'un projet et de m'adapter lorsque les priorités évoluent. Cette expérience m'a montré que l'adaptabilité ne repose pas uniquement sur la rapidité d'apprentissage, mais aussi sur la capacité à comprendre un contexte, à collaborer avec les autres et à ajuster ses décisions en fonction des besoins réels."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Aujourd'hui, je considère l'adaptabilité comme l'une de mes qualités les plus importantes. Je suis à l'aise lorsqu'il faut découvrir une nouvelle technologie, comprendre un sujet inconnu ou changer temporairement de domaine de travail. Mon expérience m'a appris à me documenter, à rechercher les bonnes informations et à solliciter mes collègues lorsque cela est nécessaire."
+        ]
+      },
+      {
+        "title": "Une limite : vouloir aller trop vite",
+        "paragraphs": [
+          "Cependant, je suis conscient que ma volonté d'apprendre et de répondre rapidement aux besoins peut parfois devenir une limite. J'ai notamment tendance à vouloir aller trop vite et à accepter de nouvelles tâches avant d'avoir complètement terminé celles sur lesquelles je travaille.",
+          "Dans une startup, les demandes peuvent évoluer rapidement et certaines urgences nécessitent réellement de modifier les priorités. Cependant, toutes les sollicitations ne justifient pas forcément d'interrompre immédiatement le travail en cours.",
+          "Il m'arrive parfois de vouloir aider un collègue ou prendre en charge un nouveau sujet sans suffisamment réfléchir aux conséquences sur l'organisation de mes propres tâches. Cette situation peut entraîner une multiplication des travaux commencés et rendre plus difficile le suivi de leur avancement."
+        ]
+      },
+      {
+        "title": "Mon principal axe de progression",
+        "paragraphs": [
+          "Avec le recul, je comprends donc que l'adaptabilité ne doit pas être confondue avec une disponibilité permanente. Être capable de changer de priorité est une qualité, mais il faut aussi savoir déterminer si ce changement est réellement nécessaire et comment l'organiser.",
+          "Je pense que mon principal axe de progression concerne aujourd'hui cette capacité à prendre davantage de recul avant d'accepter une nouvelle tâche. Je souhaite apprendre à mieux distinguer les urgences réelles des demandes qui peuvent attendre, afin de conserver une organisation plus rigoureuse."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de cette compétence",
+        "paragraphs": [
+          "Au début de mon parcours, mon adaptabilité reposait principalement sur ma capacité à apprendre de nouvelles technologies. Je cherchais surtout à acquérir les connaissances nécessaires pour réaliser les projets qui m'étaient confiés, en découvrant progressivement différents langages et frameworks.",
+          "Mon arrivée chez Cikaba a renforcé cette capacité, notamment avec l'apprentissage de Vue.js et la découverte d'un environnement technique nouveau. Avec les années, j'ai progressivement compris que l'adaptabilité allait beaucoup plus loin. J'ai dû apprendre à comprendre les contraintes d'un secteur d'activité inconnu, à travailler avec différents interlocuteurs et à prendre en charge des responsabilités variées.",
+          "Aujourd'hui, je me sens capable de passer d'un sujet technique à un autre, de découvrir de nouveaux outils et de m'adapter à l'évolution des besoins de l'entreprise."
+        ]
+      },
+      {
+        "title": "Mieux organiser les changements de priorité",
+        "paragraphs": [
+          "Cependant, je souhaite désormais faire évoluer cette compétence vers une approche plus structurée. Mon objectif n'est plus uniquement d'être capable de réagir rapidement, mais également de mieux organiser les changements de priorité et de préserver la continuité de mon travail.",
+          "Je veux notamment apprendre à terminer plus systématiquement les tâches engagées avant d'en accepter de nouvelles, sauf lorsqu'une urgence justifie réellement une interruption.",
+          "Je souhaite également progresser dans ma capacité à évaluer l'importance d'une sollicitation et à échanger avec mes collègues ou mon Product Owner lorsqu'un arbitrage est nécessaire."
+        ]
+      },
+      {
+        "title": "À plus long terme",
+        "paragraphs": [
+          "À plus long terme, je veux continuer à développer ma polyvalence technique, notamment en approfondissant mes compétences back-end pour compléter ma spécialisation front-end. Je souhaite conserver cette curiosité et cette facilité d'apprentissage, tout en développant une méthode de travail plus rigoureuse.",
+          "Pour moi, l'objectif est donc de devenir un développeur capable de s'adapter à des environnements et à des besoins variés, sans que cette flexibilité se fasse au détriment de l'organisation, de la qualité ou de la finalisation des projets."
+        ]
+      }
+    ]
+  },
+  "relatedProjects": [
+    {
+      "label": "Expériences Cikaba",
+      "href": "/parcours#cikaba"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "SFHelper",
+      "href": "/projects/sfhelper"
+    },
+    {
+      "label": "Projets étudiants"
+    },
+    {
+      "label": "Exercice Kanban"
+    },
+    {
+      "label": "Squad",
+      "href": "/projects/squad"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "slug": "back-end",
+  "category": "technique",
+  "title": "Développement back-end",
+  "description": "Conception d'API, gestion des données et développement de logiques métier pour assurer le bon fonctionnement d'une application.",
+  "level": 3.5,
+  "accentColor": "#22A06B",
+  "icon": "ServerStackIcon",
+  "heroImage": "/images/illustration-2.png",
+  "galleryImage": "/images/photo-about-me-2.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "La partie invisible de l'application",
+        "paragraphs": [
+          "Pour moi, le back-end représente toute la partie d'une application que l'utilisateur ne voit pas directement, mais qui est pourtant indispensable à son fonctionnement. C'est ce qui permet de traiter les informations, de gérer les données, de communiquer avec une base de données et de faire fonctionner les différentes fonctionnalités proposées par l'interface."
+        ]
+      },
+      {
+        "title": "Un atout pour un développeur front-end",
+        "paragraphs": [
+          "Même si je suis aujourd'hui davantage spécialisé dans le développement front-end, je considère qu'avoir des compétences en back-end est un véritable avantage. Cela me permet de mieux comprendre le fonctionnement global d'une application et de ne pas me limiter uniquement à sa partie visible.",
+          "Lorsqu'une fonctionnalité ne fonctionne pas comme prévu, je peux ainsi mieux identifier si le problème vient de l'interface, des échanges avec l'API ou des traitements réalisés côté serveur."
+        ]
+      },
+      {
+        "title": "Mon apprentissage",
+        "paragraphs": [
+          "J'ai commencé à développer cette compétence pendant mon BUT informatique, notamment à travers l'utilisation de C# avec .NET et la découverte des bases de données. J'ai ensuite continué à travailler sur le back-end au cours de mon mastère à l'ISCOD, en utilisant notamment Java avec Spring Boot, PostgreSQL et MongoDB."
+        ]
+      },
+      {
+        "title": "Ce qui fait un bon back-end",
+        "paragraphs": [
+          "Dans un environnement professionnel, je considère qu'un bon back-end ne doit pas simplement permettre à une application de fonctionner. Il doit également être organisé, compréhensible et suffisamment fiable pour faciliter les évolutions futures.",
+          "C'est un aspect qui me paraît particulièrement important, car une fonctionnalité peut sembler simple du point de vue de l'utilisateur alors qu'elle nécessite plusieurs vérifications et traitements pour fonctionner correctement."
+        ]
+      }
+    ],
+    "proof": {
+      "intro": [
+        {
+          "title": "Une pratique née en formation",
+          "paragraphs": [
+            "Mes compétences en back-end se sont principalement construites à travers les projets réalisés pendant mon parcours de formation, mais également grâce à certaines interventions effectuées dans mon entreprise Cikaba."
+          ]
+        },
+        {
+          "title": "Une pratique ponctuelle chez Cikaba",
+          "paragraphs": [
+            "Contrairement au front-end, que je pratique quotidiennement, le back-end reste une compétence que j'utilise de manière plus ponctuelle dans mon activité professionnelle.",
+            "Chez Cikaba, j'ai notamment conçu une nouvelle route d'API pour accélérer le chargement d'une liste d'entreprises. Cette intervention m'a permis de travailler sur le format des données renvoyées par le serveur et sur ses conséquences directes pour l'affichage dans l'interface."
+          ]
+        },
+        {
+          "title": "Un projet représentatif",
+          "paragraphs": [
+            "L'un des projets les plus représentatifs de cette compétence est un outil de gestion de tickets sous forme de tableau Kanban, que j'ai entièrement développé seul pendant mon mastère. Ce projet m'a demandé de prendre en charge plusieurs aspects du développement back-end, de la gestion des données jusqu'aux droits d'accès des utilisateurs."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Développer le back-end de PMT Project, un outil de gestion de tickets",
+          "blocks": [
+            {
+              "title": "Le contexte et l'objectif",
+              "paragraphs": [
+                "Pendant mon mastère à l'ISCOD, j'ai développé PMT Project, une application de gestion de tickets organisée autour d'un tableau Kanban. L'objectif était de permettre à plusieurs utilisateurs de travailler dans un même espace, de créer des tickets, de les organiser dans différentes colonnes et de suivre leur avancement."
+              ]
+            },
+            {
+              "title": "Ma démarche technique",
+              "paragraphs": [
+                "J'ai réalisé ce projet en autonomie, ce qui m'a amené à prendre en charge aussi bien la partie front-end que le back-end. Pour cette dernière, j'ai utilisé Spring Boot avec une base de données PostgreSQL, ainsi qu'un système d'authentification reposant sur des tokens.",
+                "J'ai développé les API permettant de créer et de modifier les tickets, de les organiser en colonnes et de les déplacer par glisser-déposer. J'ai également mis en place un système d'invitation par e-mail pour permettre à plusieurs personnes de rejoindre un même espace de travail. Cette dimension collaborative m'a demandé de réfléchir aux droits de chaque utilisateur sur les ressources de l'application."
+              ]
+            },
+            {
+              "title": "La gestion des droits d'accès",
+              "paragraphs": [
+                "L'une des difficultés concernait les droits d'accès aux espaces de travail. J'ai retenu une règle simple : un utilisateur devait être connecté et membre de l'espace pour pouvoir consulter ou modifier les tickets de cet espace. L'authentification seule ne suffisait donc pas à autoriser une action.",
+                "J'ai placé cette vérification côté serveur, avant toute modification des données. Lorsqu'une requête concernait un ticket, le traitement retrouvait son espace de travail puis vérifiait que l'utilisateur connecté en était membre.",
+                "Pour un déplacement, je contrôlais également que la colonne de destination appartenait au même espace. Cela évitait qu'une requête modifiée manuellement permette de déplacer un ticket vers une ressource non autorisée."
+              ]
+            },
+            {
+              "title": "La position des tickets",
+              "paragraphs": [
+                "Le glisser-déposer nécessitait aussi de conserver l'organisation du tableau. Après le geste, l'interface transmettait l'identifiant du ticket, la colonne de destination et sa nouvelle position. Le serveur vérifiait les autorisations, enregistrait ces changements dans PostgreSQL et ajustait l'ordre des tickets concernés. Le déplacement était ainsi conservé après un rechargement de la page."
+              ]
+            },
+            {
+              "title": "Les tests automatisés",
+              "paragraphs": [
+                "Pour vérifier ces règles, j'ai mis en place des tests automatisés couvrant les accès autorisés et les cas de refus. Ils contrôlaient notamment qu'un utilisateur extérieur à un espace ne pouvait pas modifier ses tickets et qu'un déplacement vers une colonne d'un autre espace était refusé, sans modifier les données.",
+                "Ces tests permettaient de vérifier les protections côté serveur indépendamment des restrictions affichées dans l'interface.",
+                "Ces vérifications servaient également à prévenir les régressions. Après une évolution du code, je pouvais relancer les tests pour m'assurer que les règles d'autorisation existantes fonctionnaient toujours.",
+                "Cette démarche m'a appris à traiter ensemble les droits d'accès, la cohérence des données et leur vérification : un déplacement doit être autorisé, enregistré correctement et restitué de la même manière lorsque l'utilisateur revient sur son tableau."
+              ]
+            }
+          ],
+          "result": [
+            "Au terme du projet, j'ai obtenu une application de gestion de tickets disposant d'un back-end permettant de gérer les espaces de travail, les invitations par e-mail, les tickets, leur organisation dans un tableau Kanban et les autorisations des utilisateurs.",
+            "Ce projet m'a permis de mettre en pratique plusieurs compétences techniques dans une même réalisation : le développement d'API avec Spring Boot, l'utilisation de PostgreSQL, la gestion de l'authentification par tokens et la prise en compte des permissions dans les traitements côté serveur. Il m'a également permis de comprendre comment différentes fonctionnalités qui semblent indépendantes doivent finalement fonctionner ensemble pour constituer une application cohérente."
+          ],
+          "resultCarousel": {
+            "title": "PMT Project : du projet au suivi des tickets",
+            "images": [
+              {
+                "src": "/images/competences/back-end/pmt/kanban-board.png",
+                "alt": "Tableau Kanban de PMT Project avec les colonnes To Do, In Progress, Canceled et Completed.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Tableau Kanban : les tickets sont répartis par statut pour suivre leur avancement dans un projet. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/back-end/pmt/create-ticket.png",
+                "alt": "Fenêtre de création d'un ticket dans PMT Project avec description, catégorie, priorité, statut et échéance.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Création d'un ticket : le formulaire rassemble les informations nécessaires à son suivi, notamment la priorité, le statut et l'échéance. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/back-end/pmt/ticket-details.png",
+                "alt": "Détail d'un ticket dans un panneau latéral de PMT Project, avec priorité, affectation et historique des modifications.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Détail d'un ticket : le panneau latéral présente ses informations et l'historique des changements, tout en conservant le tableau en arrière-plan. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/back-end/pmt/project-team.png",
+                "alt": "Panneau d'un projet PMT Project montrant les membres de l'équipe, les rôles Owner et Member et un champ d'invitation par e-mail.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Équipe du projet : les membres et leurs rôles sont visibles, avec un champ permettant d'inviter une personne par e-mail. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/back-end/pmt/projects-list.png",
+                "alt": "Liste des projets dans PMT Project, avec une carte de projet et une action de création.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Liste des projets : chaque carte donne accès à un tableau de tickets et présente des indicateurs de suivi. Cliquer sur la capture pour l'agrandir."
+              },
+              {
+                "src": "/images/competences/back-end/pmt/create-account.png",
+                "alt": "Écran de création de compte dans PMT Project, avec un formulaire d'inscription et un lien de connexion.",
+                "width": 1920,
+                "height": 1080,
+                "caption": "Création de compte : le parcours d'inscription constitue le point d'entrée avant l'accès aux projets et aux tickets. Cliquer sur la capture pour l'agrandir."
+              }
+            ]
+          },
+          "valueAdded": [
+            "Ma principale valeur ajoutée sur ce projet a été ma capacité à prendre en charge seul l'ensemble du développement, tout en accordant une attention particulière à la logique métier et aux autorisations. Je n'ai pas simplement développé des API permettant de créer ou de modifier des données. J'ai également dû réfléchir aux conditions dans lesquelles ces opérations pouvaient être réalisées et aux conséquences qu'elles pouvaient avoir sur les autres utilisateurs.",
+            "Cette expérience m'a apporté une vision plus complète du développement d'une application. Elle m'a aussi permis de mieux comprendre les contraintes rencontrées par les développeurs back-end, ce qui est aujourd'hui utile dans mon travail de développeur front-end lorsque je dois intégrer des API ou échanger sur leur fonctionnement."
+          ],
+          "relatedItems": [
+            {
+              "label": "Exercice Kanban"
+            }
+          ]
+        },
+        {
+          "title": "Accélérer le chargement d'une liste d'entreprises chez Cikaba",
+          "blocks": [
+            {
+              "title": "Le problème rencontré",
+              "paragraphs": [
+                "Chez Cikaba, je suis intervenu sur un problème de lenteur lors du chargement d'une liste d'entreprises. L'utilisateur devait pouvoir parcourir cette liste, mais l'attente avant son affichage dégradait l'utilisation de l'interface. Même si le problème était visible dans le front-end, sa résolution nécessitait une intervention sur les données préparées par le serveur."
+              ]
+            },
+            {
+              "title": "L'analyse de la route existante",
+              "paragraphs": [
+                "La route utilisée chargeait des entités d'entreprise complexes, avec leurs images et leurs entités sous-jacentes. Ces informations dépassaient le besoin de la liste : chaque ligne ne présentait qu'une partie des données récupérées. Le serveur traitait donc une structure plus lourde que celle nécessaire à cet affichage."
+              ]
+            },
+            {
+              "title": "La solution : une route dédiée",
+              "paragraphs": [
+                "J'ai choisi de créer une nouvelle route dédiée à la liste, avec des représentations allégées des entreprises, appelées entités « lite ». L'objectif était de définir une réponse adaptée à cet usage précis, composée uniquement des informations nécessaires à l'affichage d'une ligne.",
+                "J'ai personnellement défini cette route et le format du payload de réponse, c'est-à-dire les données transmises au front-end. J'ai réduit le contenu des objets renvoyés pour ne plus y inclure les images et les entités sous-jacentes inutiles à la liste. Ce travail demandait de distinguer les informations utiles à une vue synthétique de celles qui appartenaient à une représentation plus complète de l'entreprise.",
+                "Ce choix permettait d'agir sur le volume de données traité et transmis, plutôt que de chercher uniquement à masquer l'attente dans l'interface. La liste disposait ainsi d'un contrat de réponse plus simple, directement lié à ce qu'elle devait afficher."
+              ]
+            },
+            {
+              "title": "Le gain observé",
+              "paragraphs": [
+                "Après cette intervention, le traitement de la requête était sensiblement plus rapide et la liste s'affichait plus rapidement dans le front-end. Le gain observé portait donc à la fois sur la réponse du serveur et sur la réactivité du parcours utilisateur."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette expérience m'a appris qu'une API doit être conçue en fonction de son usage. Une entité complète peut contenir des informations pertinentes pour une fiche détaillée tout en étant trop coûteuse à charger pour une liste. Adapter la représentation des données au besoin de l'écran constitue ainsi un choix de conception back-end qui améliore directement l'expérience utilisateur."
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/competences/back-end/company-list-optimization.png",
+            "alt": "Comparaison illustrative : GET /companies charge les images et les entités liées, tandis que GET /companies/lite renvoie uniquement les informations de la ligne. Les durées fictives de 3 200 ms et 400 ms illustrent le principe d'allègement.",
+            "width": 2560,
+            "height": 2356,
+            "caption": "Les informations réelles appartiennent à Cikaba. Les routes, payloads et durées sont donc fictifs et illustrent simplement le principe. Cliquez sur l'image pour l'agrandir."
+          },
+          "result": [
+            "La nouvelle route renvoie des objets allégés, limités aux informations nécessaires à chaque ligne de la liste d'entreprises. La suppression des données inutiles à cet affichage a réduit la lenteur du traitement de la requête et accéléré l'apparition de la liste dans l'interface. Le résultat est une amélioration observable des performances sur ce parcours."
+          ],
+          "valueAdded": [
+            "Ma contribution a consisté à relier un problème rencontré dans l'interface à la conception de la réponse d'API, puis à définir et mettre en place une route adaptée au besoin. Cette intervention illustre ma capacité à dépasser le périmètre du front-end pour faire évoluer les échanges avec le serveur et améliorer les performances d'une fonctionnalité existante."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau",
+        "paragraphs": [
+          "Aujourd'hui, je considère avoir un niveau intermédiaire en back-end. Je suis capable de développer des API, de travailler avec des bases de données et de mettre en place des fonctionnalités nécessitant une logique métier, comme j'ai pu le faire sur mon projet de gestion de tickets.",
+          "Je reste cependant conscient que mon expérience professionnelle dans ce domaine est encore limitée. Chez Cikaba, je travaille avant tout sur le front-end et mes interventions côté serveur restent ponctuelles. Mon expérience back-end repose donc davantage sur mes projets de formation que sur des développements complexes réalisés en entreprise."
+        ]
+      },
+      {
+        "title": "Mieux séparer les responsabilités",
+        "paragraphs": [
+          "Avec le recul, l'un de mes principaux axes d'amélioration concerne la séparation des responsabilités dans le code. Lorsque je développe seul une application, j'ai parfois tendance à me concentrer d'abord sur le fait que la fonctionnalité fonctionne correctement.",
+          "Pourtant, je sais qu'une bonne organisation du code est essentielle pour éviter de mélanger les différentes responsabilités et pour simplifier la maintenance. Je souhaite notamment mieux appliquer les principes SOLID, en particulier le principe de responsabilité unique, afin de construire des services et des composants plus ciblés, plus faciles à tester et moins risqués à faire évoluer."
+        ]
+      },
+      {
+        "title": "Gagner en automatismes",
+        "paragraphs": [
+          "Je souhaite également gagner en automatisme. Comme je pratique moins régulièrement le back-end que le front-end, certaines opérations me demandent encore un temps de réflexion ou de recherche plus important. C'est notamment le cas lorsque je dois retrouver la bonne organisation d'un traitement ou reprendre un environnement technique que je n'ai pas utilisé depuis quelque temps."
+        ]
+      },
+      {
+        "title": "Approfondir la sécurité des accès",
+        "paragraphs": [
+          "Enfin, le projet Kanban m'a montré que la gestion des permissions et la sécurité des accès demandent une attention particulière. Je retrouve également cette problématique en entreprise, où certaines ressources envoyées à l'application front-end doivent être limitées en fonction du rôle et des autorisations de l'utilisateur.",
+          "Cette expérience m'a permis de mettre en pratique ces principes dans un contexte professionnel, même si je souhaite encore les approfondir pour être plus à l'aise face à des applications présentant davantage de contraintes."
+        ]
+      },
+      {
+        "title": "Mon bilan",
+        "paragraphs": [
+          "Je considère donc cette compétence comme acquise sur les fondamentaux, mais encore en développement sur les architectures plus complexes et les bonnes pratiques nécessaires aux projets professionnels de plus grande envergure."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "Devenir plus polyvalent",
+        "paragraphs": [
+          "Mon objectif est de continuer à développer mes compétences back-end afin de devenir progressivement plus polyvalent et de pouvoir intervenir sur une application dans son ensemble.",
+          "Mon expérience en front-end m'a appris à construire des interfaces en tenant compte des besoins des utilisateurs. Je souhaite maintenant renforcer ma capacité à comprendre et à développer les traitements qui se trouvent derrière ces interfaces."
+        ]
+      },
+      {
+        "title": "Mes priorités de progression",
+        "paragraphs": [
+          "Pour progresser, je veux notamment travailler sur une meilleure séparation des responsabilités, avec une organisation du code qui distingue clairement les différentes étapes des traitements. Je souhaite également gagner en rapidité et en autonomie dans la conception d'API, la manipulation des données et la mise en place des règles métier.",
+          "Je compte pour cela continuer à pratiquer à travers mes projets personnels et profiter des occasions qui se présentent chez Cikaba pour intervenir sur des tâches full-stack."
+        ]
+      },
+      {
+        "title": "Mon objectif à long terme",
+        "paragraphs": [
+          "À plus long terme, mon objectif n'est pas d'abandonner ma spécialisation front-end, qui reste le domaine dans lequel je possède le plus d'expérience. Je souhaite plutôt la compléter avec des compétences back-end suffisamment solides pour comprendre les enjeux techniques d'une application de bout en bout et être capable de contribuer à différentes étapes de son développement.",
+          "Cette polyvalence représente pour moi une évolution logique de mon parcours et un moyen de gagner en autonomie dans la réalisation de projets numériques."
+        ]
+      }
+    ]
+  },
+  "relatedProjects": [
+    {
+      "label": "Exercice Kanban"
+    },
+    {
+      "label": "Expériences Cikaba",
+      "href": "/parcours#cikaba"
+    },
+    {
+      "label": "JustMusic",
+      "href": "/projects/justmusic"
+    },
+    {
+      "label": "Canap",
+      "href": "/projects/canap"
+    },
+    {
+      "label": "Squad",
+      "href": "/projects/squad"
+    }
+  ]
+}

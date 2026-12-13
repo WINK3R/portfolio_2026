@@ -1,4 +1,9 @@
-import projects from "@/data/projects.json";
+import canap from "@/data/projects/canap.json";
+import gliint from "@/data/projects/gliint.json";
+import justmusic from "@/data/projects/justmusic.json";
+import sfhelper from "@/data/projects/sfhelper.json";
+import squad from "@/data/projects/squad.json";
+import type { TextBlock } from "@/lib/content";
 
 export type ProjectSkillLink = {
   label: string;
@@ -22,19 +27,26 @@ export type Project = {
   screenPlaceholders: number;
   status: "detailled" | "placeholder";
   sections: {
-    presentation: string[];
-    objectives: string[];
-    steps: string[];
-    actors: string[];
-    results: string[];
-    aftermath: string[];
-    criticalView: string[];
+    presentation: TextBlock[];
+    objectives: TextBlock[];
+    steps: TextBlock[];
+    actors: TextBlock[];
+    results: TextBlock[];
+    aftermath: TextBlock[];
+    criticalView: TextBlock[];
   };
   stack: string[];
   skills: ProjectSkillLink[];
 };
 
-export const allProjects = projects as Project[];
+// Cet ordre est celui du menu, des listes et de la navigation entre fiches.
+export const allProjects = [
+  gliint,
+  justmusic,
+  canap,
+  squad,
+  sfhelper,
+] as Project[];
 
 export function getProjectBySlug(slug: string) {
   return allProjects.find((project) => project.slug === slug);

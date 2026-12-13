@@ -1,0 +1,241 @@
+{
+  "slug": "squad",
+  "title": "Squad",
+  "subtitle": "Application mobile d'organisation de parties avec salons vocaux Discord à la demande",
+  "description": "Une application mobile React Native encore en phase de développement, reliée à une API Spring Boot, pensée pour organiser des parties entre joueurs et automatiser la création de salons vocaux Discord grâce à un bot Python.",
+  "shortDescription": "Application mobile en développement avec API Spring Boot et bot Discord Python pour créer des salons vocaux à la demande.",
+  "coverImage": "/images/projects/squad/squad-banner.png",
+  "logo": "/images/projects/squad/squad-logo.png",
+  "screenshotDisplay": "phone",
+  "screenshots": [
+    "/images/projects/squad/image-1.png",
+    "/images/projects/squad/image-2.png",
+    "/images/projects/squad/image-3.png",
+    "/images/projects/squad/image-4.png",
+    "/images/projects/squad/image-5.png",
+    "/images/projects/squad/image-6.png",
+    "/images/projects/squad/image-7.png",
+    "/images/projects/squad/image-8.png",
+    "/images/projects/squad/image-9.png",
+    "/images/projects/squad/image-10.png",
+    "/images/projects/squad/image-11.png",
+    "/images/projects/squad/image-12.png"
+  ],
+  "screenPlaceholders": 8,
+  "status": "detailled",
+  "sections": {
+    "presentation": [
+      {
+        "title": "Organiser des parties entre joueurs",
+        "paragraphs": [
+          "Squad est une application mobile encore en développement, conçue pour simplifier l'organisation de parties entre joueurs. Elle permet de créer un groupe autour d'un jeu, d'indiquer les informations utiles et de rejoindre une partie correspondant à ses disponibilités. L'objectif est d'éviter les messages dispersés et les recherches répétées dans plusieurs communautés avant de trouver des partenaires."
+        ]
+      },
+      {
+        "title": "Créer un salon vocal Discord à la demande",
+        "paragraphs": [
+          "La particularité du projet est de prolonger l'organisation jusqu'au moment où la partie commence réellement. Lorsqu'un groupe est prêt, un bot peut créer à la demande un salon vocal Discord adapté aux participants. L'utilisateur prépare donc sa partie depuis l'application, puis retrouve directement un espace de discussion sans devoir configurer manuellement un nouveau salon."
+        ]
+      },
+      {
+        "title": "Trois applications complémentaires",
+        "paragraphs": [
+          "Cette expérience repose sur trois applications complémentaires : une interface mobile développée avec React Native, une API Spring Boot qui centralise la logique métier et un bot Discord écrit en Python. Squad m'a ainsi permis de travailler sur un système distribué dans lequel chaque composant possède son propre cycle de vie, tout en devant présenter un parcours unique et compréhensible à l'utilisateur."
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "title": "Objectif : former un groupe plus vite",
+        "paragraphs": [
+          "Mon premier objectif était de réduire le nombre d'étapes entre l'envie de jouer et la constitution d'un groupe. L'utilisateur devait pouvoir consulter les parties ouvertes, comprendre rapidement leurs critères, rejoindre celle qui lui correspond ou créer la sienne depuis un téléphone. L'interface devait rester efficace même lorsque plusieurs jeux et plusieurs sessions étaient proposés en même temps."
+        ]
+      },
+      {
+        "title": "Enjeu : automatiser Discord sans mélanger les responsabilités",
+        "paragraphs": [
+          "Le second objectif consistait à automatiser le passage vers Discord sans mélanger les responsabilités. L'application mobile ne devait pas communiquer directement avec le bot ni connaître les permissions du serveur. L'API devait rester la source de vérité sur la partie, puis demander au bot d'appliquer dans Discord une décision déjà validée côté métier."
+        ]
+      },
+      {
+        "title": "Risque : des environnements désynchronisés",
+        "paragraphs": [
+          "Le principal risque provenait de la synchronisation entre ces environnements. Une partie peut exister dans l'application alors que Discord est temporairement indisponible, un utilisateur peut déclencher deux fois la même action ou un salon peut être supprimé manuellement. Le produit devait donc prévoir ces écarts plutôt que supposer que chaque opération externe réussit immédiatement."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Représenter le cycle de vie d'une partie",
+        "paragraphs": [
+          "J'ai commencé par représenter le cycle de vie d'une partie. Elle est d'abord créée avec un jeu, un horaire, un nombre de places et des critères éventuels, puis elle accepte des participants jusqu'à atteindre sa capacité ou être fermée par son organisateur. Ce travail m'a permis de définir les actions autorisées selon l'état de la partie et d'éviter que l'interface invente ses propres règles."
+        ]
+      },
+      {
+        "title": "Concevoir les écrans mobiles",
+        "paragraphs": [
+          "J'ai ensuite conçu les principaux écrans mobiles : liste des parties, filtres, détail, création et suivi du groupe rejoint. React Native m'a permis de construire des composants communs pour les cartes, les profils de joueurs et les formulaires.",
+          "Une attention particulière a été portée aux états qui ne correspondent pas au parcours idéal, notamment une liste vide, une partie complète pendant sa consultation ou une connexion interrompue au moment de rejoindre un groupe."
+        ]
+      },
+      {
+        "title": "Centraliser les règles dans l'API",
+        "paragraphs": [
+          "L'API Spring Boot a été construite comme point de coordination du système. Elle valide les données reçues, applique les règles métier et conserve l'état des utilisateurs et des parties.",
+          "Par exemple, rejoindre une partie ne consiste pas seulement à ajouter un identifiant dans une liste. L'API vérifie que la session est encore ouverte, qu'une place reste disponible et que le joueur n'est pas déjà inscrit avant de confirmer l'opération à l'application."
+        ]
+      },
+      {
+        "title": "Définir des contrats d'échange explicites",
+        "paragraphs": [
+          "J'ai structuré les échanges autour de contrats explicites afin que l'application mobile ne dépende pas directement du modèle interne du serveur. Les réponses indiquent à la fois les données utiles et les erreurs métier que l'interface peut traduire clairement. Cette séparation facilite l'évolution du backend et évite qu'un changement de stockage impose de réécrire les écrans React Native."
+        ]
+      },
+      {
+        "title": "Limiter le rôle du bot Discord",
+        "paragraphs": [
+          "Le bot Discord a été développé en Python et limité aux responsabilités propres à la plateforme. Il se connecte au serveur, vérifie les permissions disponibles, crée le salon vocal et renvoie son identifiant. Il ne décide pas lui-même qui peut lancer une partie ou combien de joueurs peuvent la rejoindre. Ces règles restent dans Spring Boot, tandis que le bot exécute une demande déjà autorisée."
+        ]
+      },
+      {
+        "title": "Éviter les salons créés en double",
+        "paragraphs": [
+          "La création du salon vocal a fait apparaître un problème concret. Si l'utilisateur appuyait plusieurs fois sur l'action ou si l'API répétait une demande après un délai de réponse, plusieurs salons pouvaient être créés pour la même partie.",
+          "J'ai corrigé ce comportement en associant l'identifiant Discord à la partie et en vérifiant son existence avant toute nouvelle création. L'action devient ainsi idempotente : la répéter renvoie le salon existant au lieu d'en produire un autre."
+        ]
+      },
+      {
+        "title": "Prévoir une panne de Discord",
+        "paragraphs": [
+          "J'ai également prévu le cas où Discord ne répond pas. La partie reste valide dans Squad, mais son état indique que la création du vocal n'a pas abouti.",
+          "L'application peut alors afficher un message compréhensible et proposer une nouvelle tentative, sans demander à l'utilisateur de recréer son groupe. Des journaux côté API et côté bot permettent de distinguer une permission manquante, un serveur inaccessible ou une erreur lors de la requête."
+        ]
+      },
+      {
+        "title": "Nettoyer les salons en fin de partie",
+        "paragraphs": [
+          "Le nettoyage des salons a demandé de raisonner sur la fin de vie d'une partie. Un salon ne doit pas rester ouvert indéfiniment après la fin de la session, mais sa suppression ne doit pas interrompre un groupe encore actif.",
+          "J'ai donc prévu une fermeture liée à l'état de la partie, complétée par une vérification des salons devenus orphelins. Cette logique reste en cours de consolidation, notamment pour les suppressions effectuées directement depuis Discord."
+        ]
+      },
+      {
+        "title": "Tester chaque brique, puis l'ensemble",
+        "paragraphs": [
+          "Enfin, j'ai testé les trois briques séparément avant de vérifier les parcours complets. Les règles de capacité et d'inscription peuvent être contrôlées au niveau de l'API, les commandes Discord au niveau du bot et les écrans avec des réponses simulées. Les tests d'intégration valident ensuite le scénario qui part d'une action mobile et aboutit à la création ou à la récupération d'un salon vocal."
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "title": "Mon rôle : concevoir et relier les trois composants",
+        "paragraphs": [
+          "Mon rôle sur Squad couvre la conception générale du produit et l'intégration de ses trois composants. Je travaille sur les parcours React Native, les règles portées par Spring Boot et les interactions du bot Python avec Discord. Cette position transversale est utile pour suivre une action de bout en bout et identifier précisément le composant responsable lorsqu'un problème apparaît."
+        ]
+      },
+      {
+        "title": "Joueurs, organisateur et administrateurs",
+        "paragraphs": [
+          "Les acteurs fonctionnels sont les joueurs, l'organisateur de la partie et les administrateurs du serveur Discord. Leurs droits ne sont pas identiques : un joueur peut rejoindre ou quitter un groupe, l'organisateur contrôle sa session et le bot dépend des permissions accordées sur le serveur. Ces différences doivent être reflétées dans l'API plutôt que gérées uniquement par l'affichage mobile."
+        ]
+      },
+      {
+        "title": "Discord, un service que Squad ne contrôle pas",
+        "paragraphs": [
+          "Discord est à la fois un service externe et un environnement que les utilisateurs peuvent modifier sans passer par Squad. Cette particularité impose de ne jamais considérer l'état du salon comme définitivement acquis. L'application doit pouvoir détecter un décalage et continuer à fonctionner même si le bot ou le serveur n'est temporairement pas disponible."
+        ]
+      }
+    ],
+    "results": [
+      {
+        "title": "Une application et une API structurées",
+        "paragraphs": [
+          "À ce stade, Squad dispose d'une application mobile structurée autour de la création et de la recherche de parties, ainsi que d'une API capable d'appliquer les principales règles d'inscription. Le lien avec Discord permet de transformer une partie organisée dans l'application en salon vocal identifiable et réutilisable par le groupe."
+        ]
+      },
+      {
+        "title": "Des responsabilités clairement séparées",
+        "paragraphs": [
+          "Le résultat technique le plus important est la séparation claire des responsabilités. React Native présente les informations et recueille les actions, Spring Boot décide si elles sont valides, puis le bot Python traduit certaines décisions dans Discord. Cette organisation rend le comportement plus facile à tester et limite les dépendances directes entre l'interface et la plateforme externe."
+        ]
+      },
+      {
+        "title": "Un prototype encore en développement",
+        "paragraphs": [
+          "Le projet étant encore en développement, je ne présente pas de résultat d'adoption ou d'utilisation publique. Sa valeur actuelle réside dans le prototype fonctionnel et dans les problèmes d'architecture déjà traités, notamment les créations en double, les erreurs Discord et la cohérence entre l'état d'une partie et celui de son salon."
+        ]
+      }
+    ],
+    "aftermath": [
+      {
+        "title": "Consolider la synchronisation avec Discord",
+        "paragraphs": [
+          "La priorité est de consolider la synchronisation avec Discord. Je souhaite mieux traiter les permissions insuffisantes, les salons supprimés manuellement et les événements reçus avec retard. Une file de traitement permettrait également de découpler davantage l'API du bot et de rejouer certaines opérations sans bloquer la réponse envoyée à l'application."
+        ]
+      },
+      {
+        "title": "Améliorer la recherche de parties",
+        "paragraphs": [
+          "Je souhaite ensuite améliorer la recherche avec des filtres liés au jeu, au niveau, à l'horaire, à la langue ou au style de partie. Ces critères ne devront pas seulement enrichir l'interface. Ils devront être modélisés de manière assez stable pour permettre plus tard des suggestions pertinentes sans rendre la création d'une session trop longue."
+        ]
+      },
+      {
+        "title": "Préparer une ouverture plus large",
+        "paragraphs": [
+          "Avant une ouverture plus large, le projet devra aussi renforcer les notifications, la sécurité de l'API, les tests de charge et l'observation des trois services. Une phase de test avec un groupe restreint permettrait de vérifier si l'intégration Discord réduit réellement les étapes ou si elle introduit de nouvelles incompréhensions."
+        ]
+      }
+    ],
+    "criticalView": [
+      {
+        "title": "Plusieurs services, plus de complexité",
+        "paragraphs": [
+          "Squad m'a montré qu'un découpage en plusieurs services ne rend pas automatiquement une architecture plus robuste. Il ajoute des délais, des erreurs réseau et des états intermédiaires qu'une application unique ne rencontre pas de la même manière. Cette complexité est justifiée ici par l'intégration de Discord, mais chaque échange doit apporter une valeur claire au parcours."
+        ]
+      },
+      {
+        "title": "Définir plus tôt les états possibles",
+        "paragraphs": [
+          "Avec du recul, j'aurais défini plus tôt un modèle explicite des états de la partie et du salon. Des valeurs comme en attente, prêt, erreur ou fermé permettent de raisonner plus proprement qu'une accumulation de booléens. Elles facilitent aussi l'affichage mobile et la reprise d'une opération après un échec."
+        ]
+      },
+      {
+        "title": "Renforcer l'observabilité",
+        "paragraphs": [
+          "Je renforcerais enfin l'observabilité avant d'ajouter des fonctions communautaires. Lorsqu'une action traverse trois technologies, un simple message d'erreur côté mobile ne suffit pas pour comprendre son origine. Des identifiants de corrélation, des journaux structurés et des métriques sur les créations de salons rendraient le système plus facile à maintenir et à fiabiliser."
+        ]
+      }
+    ]
+  },
+  "stack": [
+    "React Native",
+    "Spring Boot",
+    "Python",
+    "Discord Bot"
+  ],
+  "skills": [
+    {
+      "label": "Front-end",
+      "href": "/competences/front-end"
+    },
+    {
+      "label": "Back-end",
+      "href": "/competences/back-end"
+    },
+    {
+      "label": "Architecture logicielle",
+      "href": "/competences/architecture-logicielle"
+    },
+    {
+      "label": "Résolution de problèmes",
+      "href": "/competences/resolution-de-problemes"
+    },
+    {
+      "label": "Adaptabilité",
+      "href": "/competences/adaptabilite"
+    },
+    {
+      "label": "Déploiement & DevOps",
+      "href": "/competences/deploiement-devops"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "slug": "deploiement-devops",
+  "category": "technique",
+  "title": "Déploiement & DevOps",
+  "description": "Mise en production d'applications, gestion des environnements, automatisation des déploiements et intégration d'outils de qualité pour garantir la fiabilité des projets.",
+  "level": 3.5,
+  "accentColor": "#F59E0B",
+  "icon": "RocketLaunchIcon",
+  "heroImage": "/images/illustration-2.png",
+  "galleryImage": "/images/photo-about-me.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Rendre une application réellement utilisable",
+        "paragraphs": [
+          "Pour moi, le déploiement et le DevOps regroupent l'ensemble des pratiques qui permettent de faire passer une application d'un environnement de développement à un environnement réellement utilisable. Il ne suffit pas de développer une fonctionnalité qui fonctionne sur son ordinateur : il faut également être capable de la tester, de la préparer et de la mettre à disposition des utilisateurs dans de bonnes conditions.",
+          "Cette compétence comprend plusieurs aspects, comme la gestion des environnements, la configuration des variables, la création de pipelines CI/CD, la conteneurisation des applications ou encore la mise en place de tests automatisés."
+        ]
+      },
+      {
+        "title": "Fiabiliser et reproduire les livraisons",
+        "paragraphs": [
+          "Je considère que l'un des principaux objectifs du DevOps est de rendre les différentes étapes de livraison plus fiables et reproductibles. Plus les procédures sont structurées et automatisées, moins les développeurs risquent de rencontrer des problèmes liés à des manipulations manuelles ou à des différences entre les environnements."
+        ]
+      },
+      {
+        "title": "Mon apprentissage",
+        "paragraphs": [
+          "Dans mon parcours, j'ai découvert ces pratiques pendant mon BUT informatique, puis je les ai approfondies durant mon mastère à l'ISCOD. J'ai notamment travaillé avec Docker, Kubernetes, GitLab CI/CD et SonarQube, tout en abordant la mise en place de tests automatisés.",
+          "Mon expérience chez Cikaba m'a ensuite permis de découvrir une dimension plus professionnelle du déploiement, avec des procédures de mise en production établies, des environnements de test et de production distincts et une préparation des livraisons réalisée en amont."
+        ]
+      },
+      {
+        "title": "Sa place dans mon métier",
+        "paragraphs": [
+          "Aujourd'hui, je considère que cette compétence est complémentaire à mon activité de développeur front-end. Comprendre les étapes de livraison me permet de ne pas limiter mon travail à la réalisation d'une fonctionnalité, mais de mieux appréhender les conditions nécessaires pour qu'elle puisse être utilisée dans un environnement réel."
+        ]
+      }
+    ],
+    "proof": {
+      "intro": [
+        {
+          "title": "Trois types d'expériences",
+          "paragraphs": [
+            "J'ai développé mes compétences en déploiement et DevOps à travers trois types d'expériences : les mises en production réalisées chez Cikaba, les travaux techniques effectués pendant ma formation et les projets personnels que j'ai déployés."
+          ]
+        },
+        {
+          "title": "En entreprise",
+          "paragraphs": [
+            "Dans mon entreprise, je participe à la préparation des mises en production ainsi qu'aux déploiements sur les environnements de test et de production. Je suis également amené à intervenir sur les pipelines existants, à résoudre certains problèmes liés à leur exécution et à travailler sur la configuration des environnements."
+          ]
+        },
+        {
+          "title": "En formation et dans mes projets",
+          "paragraphs": [
+            "En parallèle, mes formations m'ont permis d'expérimenter des outils d'infrastructure comme Docker et Kubernetes, tandis que mes projets personnels m'ont donné l'occasion de mettre en place mes propres déploiements et automatisations.",
+            "Ces expériences m'ont progressivement appris à considérer le déploiement comme une étape à part entière du développement logiciel, qui nécessite autant de rigueur et d'organisation que la conception du code."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Participer aux mises en production et à la gestion des environnements chez Cikaba",
+          "blocks": [
+            {
+              "title": "Le contexte professionnel",
+              "paragraphs": [
+                "L'une de mes expériences les plus concrètes dans cette compétence vient de mon travail chez Cikaba, où je participe aux différentes étapes de livraison de l'application.",
+                "Dans un environnement professionnel, une mise en production ne consiste pas simplement à envoyer une nouvelle version du code sur un serveur. Les fonctionnalités développées doivent être vérifiées, les environnements correctement configurés et les opérations réalisées dans un ordre précis pour limiter les risques."
+              ]
+            },
+            {
+              "title": "Préparer les mises en production",
+              "paragraphs": [
+                "Chez Cikaba, nous disposons de procédures de déploiement déjà établies. Les mises en production sont préparées en amont à l'aide d'une feuille de route permettant d'organiser les différentes étapes à réaliser.",
+                "Je participe à cette préparation ainsi qu'aux opérations de mise en production. Cela m'a permis de comprendre l'importance d'anticiper les interventions plutôt que de découvrir les problèmes au moment où une nouvelle version doit être livrée."
+              ]
+            },
+            {
+              "title": "Déployer en test et en production",
+              "paragraphs": [
+                "Une partie de mon travail concerne également les déploiements sur les environnements de test et de production. L'environnement de test permet de vérifier le comportement des évolutions avant leur mise à disposition dans l'environnement de production.",
+                "Cette séparation est importante, car une fonctionnalité qui fonctionne pendant le développement doit également être compatible avec les configurations et les contraintes de l'application une fois déployée.",
+                "J'ai également été amené à travailler sur la configuration de variables d'environnement. Ces variables permettent notamment d'adapter le comportement d'une application à son contexte d'exécution, sans devoir modifier directement son code pour chaque environnement."
+              ]
+            },
+            {
+              "title": "Intervenir sur les pipelines existants",
+              "paragraphs": [
+                "Dans ce cadre, je suis aussi amené à intervenir sur les pipelines existants lorsque cela est nécessaire, notamment pour comprendre leur fonctionnement ou résoudre des problèmes liés à leur exécution.",
+                "Même si je n'ai pas conçu les pipelines CI/CD de l'entreprise, leur utilisation régulière m'a permis de mieux comprendre les différentes étapes automatisées qui interviennent dans la livraison d'une application."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris : anticiper",
+              "paragraphs": [
+                "Cette expérience m'a également appris que les problèmes de déploiement ne se résolvent pas uniquement lorsqu'ils apparaissent. Une grande partie du travail consiste justement à les anticiper.",
+                "Chez Cikaba, les procédures et la préparation des mises en production permettent de limiter les imprévus. Je n'ai donc pas forcément rencontré de nombreux incidents majeurs, mais cela m'a permis de développer une approche plus méthodique et préventive."
+              ]
+            }
+          ],
+          "result": [
+            "Ma participation aux préparations et aux mises en production chez Cikaba m'a permis d'acquérir une expérience concrète du déploiement d'une application dans un environnement professionnel.",
+            "J'ai pu intervenir sur les environnements de test et de production, participer aux opérations de livraison, travailler avec des variables d'environnement et mieux comprendre l'utilisation des pipelines CI/CD existants. Ces expériences m'ont également permis de prendre conscience de l'importance des procédures et de la coordination dans la réussite d'une mise en production."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée réside principalement dans ma capacité à participer aux différentes étapes de livraison tout en respectant les procédures établies. Je ne considère plus le déploiement comme une simple opération technique réalisée à la fin du développement.",
+            "Je comprends désormais qu'il doit être préparé, organisé et vérifié en amont. Cette expérience m'a également permis de gagner en autonomie sur les environnements de l'entreprise et de mieux comprendre les contraintes liées à la livraison de fonctionnalités destinées à être utilisées en production."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Conteneuriser et déployer des applications avec Docker et Kubernetes",
+          "blocks": [
+            {
+              "title": "Le contexte de formation",
+              "paragraphs": [
+                "Pendant mon BUT informatique, puis durant mon mastère à l'ISCOD, j'ai eu l'occasion d'étudier et de mettre en pratique différentes technologies liées à la conteneurisation et au déploiement d'applications."
+              ]
+            },
+            {
+              "title": "Créer des images avec Docker",
+              "paragraphs": [
+                "Docker est l'un des outils que j'ai le plus utilisés dans ce cadre. J'ai notamment appris à créer des Dockerfiles afin de définir les étapes nécessaires à la construction d'une image, puis à lancer les applications dans des conteneurs disposant de leur propre environnement d'exécution.",
+                "L'intérêt de cette approche est de pouvoir reproduire plus facilement un environnement et de limiter les différences entre les machines sur lesquelles une application est exécutée."
+              ]
+            },
+            {
+              "title": "Organiser plusieurs services avec Docker Compose",
+              "paragraphs": [
+                "J'ai également travaillé avec Docker Compose, qui permet de définir et de démarrer plusieurs services à partir d'une configuration commune. Cette fonctionnalité est particulièrement intéressante dans le cadre d'applications composées de plusieurs éléments, par exemple un front-end, un back-end et une base de données.",
+                "J'ai ainsi été amené à manipuler les différentes notions associées à ce fonctionnement : configuration des services, réseaux entre conteneurs, volumes pour la gestion des données et variables d'environnement.",
+                "Ces exercices m'ont permis de mieux comprendre que chaque service possède son propre rôle, mais doit également pouvoir communiquer correctement avec les autres pour assurer le fonctionnement global de l'application. J'ai pu réutiliser certaines de ces connaissances dans mes projets personnels, notamment Squad, dans lequel j'ai également travaillé avec Docker."
+              ]
+            },
+            {
+              "title": "Découvrir l'orchestration avec Kubernetes",
+              "paragraphs": [
+                "En complément, j'ai découvert Kubernetes lors de travaux pratiques réalisés pendant mon BUT. J'ai abordé les notions de Pods, de Deployments et de Services, ainsi que les mécanismes permettant d'organiser l'exécution de plusieurs conteneurs dans une infrastructure.",
+                "J'ai également expérimenté la configuration de ressources Kubernetes dans le cadre d'exercices. Mon utilisation de Kubernetes est cependant restée limitée à ce contexte pédagogique. Je connais ses principaux concepts et j'ai déjà eu l'occasion de les mettre en pratique, mais je n'ai pas encore administré d'infrastructure Kubernetes complexe dans un environnement de production.",
+                "Ces différents travaux m'ont permis de comprendre la distinction entre Docker, qui permet notamment de construire et d'exécuter des conteneurs, et Kubernetes, qui intervient dans l'orchestration de ces conteneurs à plus grande échelle."
+              ]
+            }
+          ],
+          "result": [
+            "Ces expériences m'ont permis d'acquérir une pratique concrète de Docker, de la création d'images et de l'organisation de plusieurs services avec Docker Compose.",
+            "J'ai également développé des connaissances sur Kubernetes et les principaux mécanismes d'orchestration, grâce aux travaux pratiques réalisés pendant ma formation. L'utilisation de Docker dans mes projets personnels m'a permis de réinvestir ces connaissances en dehors du cadre purement pédagogique."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée est de comprendre les enjeux de l'environnement d'exécution d'une application et de ne pas me limiter au développement de son code. Je suis capable de travailler avec Docker pour organiser les différents services d'un projet et de comprendre leur fonctionnement dans un environnement conteneurisé.",
+            "Cette compétence me permet également de mieux appréhender les contraintes rencontrées lors du déploiement d'applications composées de plusieurs services, tout en disposant de premières bases en orchestration avec Kubernetes."
+          ],
+          "relatedItems": [
+            {
+              "label": "Squad",
+              "href": "/projects/squad"
+            },
+            {
+              "label": "Docker & Kubernetes"
+            }
+          ]
+        },
+        {
+          "title": "Automatiser les vérifications avec la CI/CD, Jest et SonarQube",
+          "blocks": [
+            {
+              "title": "Mettre en place des pipelines",
+              "paragraphs": [
+                "En parallèle des déploiements, j'ai également développé mes compétences sur les outils qui permettent d'automatiser certaines étapes du développement et de contrôler la qualité du code.",
+                "Durant mes formations et dans plusieurs projets personnels, j'ai eu l'occasion de mettre en place des pipelines CI/CD, notamment avec GitLab CI/CD. Contrairement à mon expérience chez Cikaba, où les pipelines sont déjà présents, ces projets m'ont permis de travailler directement sur leur mise en place et leur configuration.",
+                "L'objectif d'un pipeline est d'automatiser différentes opérations qui seraient autrement réalisées manuellement, comme les vérifications du code, l'exécution des tests ou la préparation d'une version destinée au déploiement."
+              ]
+            },
+            {
+              "title": "Écrire des tests avec Jest",
+              "paragraphs": [
+                "J'ai également travaillé avec Jest pour mettre en place des tests unitaires et des tests d'intégration. Les tests unitaires permettent de vérifier le comportement d'une fonction ou d'une partie précise du code, tandis que les tests d'intégration permettent de contrôler le fonctionnement de plusieurs éléments lorsqu'ils interagissent.",
+                "L'intérêt de ces tests est de pouvoir vérifier régulièrement qu'une modification n'a pas provoqué de régression sur des fonctionnalités existantes. J'ai cherché à intégrer ces vérifications dans une démarche de CI/CD afin qu'elles puissent accompagner les évolutions du projet, plutôt que d'être réalisées uniquement à la fin du développement."
+              ]
+            },
+            {
+              "title": "Contrôler la qualité avec SonarQube",
+              "paragraphs": [
+                "J'ai également utilisé SonarQube pour analyser la qualité du code et identifier les points qui nécessitaient des améliorations. Cet outil m'a notamment permis de travailler sur la détection des code smells, la duplication de code, les problèmes de fiabilité et les indicateurs de dette technique.",
+                "Lorsque je l'utilise, mon objectif est de conserver une base de code aussi propre que possible. J'essaie notamment de maintenir le nombre de code smells à zéro et de limiter au maximum la dette technique signalée par l'outil. Cela demande parfois de revenir sur certaines parties du code pour les simplifier, améliorer leur organisation ou limiter des répétitions inutiles.",
+                "J'ai progressivement compris que faire fonctionner une application ne suffisait pas à garantir sa qualité. Un code peut produire le comportement attendu tout en étant difficile à maintenir ou à faire évoluer. Les outils d'analyse et les tests automatisés permettent donc d'apporter des vérifications complémentaires au travail du développeur."
+              ]
+            },
+            {
+              "title": "Mettre des projets en ligne",
+              "paragraphs": [
+                "J'ai également mis en ligne des projets web comme Gliint et SFHelper, et participé à la publication de JustMusic sur le Google Play Store. J'ai aussi travaillé avec différentes solutions d'hébergement telles que Vercel, OVHcloud et AWS.",
+                "Ces expériences m'ont permis d'aborder différentes manières de rendre un projet accessible en dehors de mon environnement local. Canap reste un projet de développement iOS qui n'a pas été déployé ni publié sur l'App Store."
+              ]
+            }
+          ],
+          "result": [
+            "Ces réalisations m'ont permis de mettre en pratique la configuration de pipelines CI/CD, l'utilisation de tests automatisés avec Jest et l'analyse de qualité du code avec SonarQube. J'ai également acquis de l'expérience dans la mise en ligne de projets personnels et découvert plusieurs solutions d'hébergement adaptées à différents contextes."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée réside dans ma volonté d'intégrer les vérifications et la qualité du code tout au long du développement. Je cherche à ne pas attendre la fin d'un projet pour identifier les problèmes de maintenabilité ou les comportements incorrects.",
+            "L'utilisation combinée des tests automatisés, des pipelines CI/CD et de SonarQube me permet de travailler avec une démarche plus structurée, dans laquelle la qualité du code fait partie du processus de développement."
+          ],
+          "relatedItems": [
+            {
+              "label": "Gliint",
+              "href": "/projects/gliint"
+            },
+            {
+              "label": "JustMusic",
+              "href": "/projects/justmusic"
+            },
+            {
+              "label": "SFHelper",
+              "href": "/projects/sfhelper"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau",
+        "paragraphs": [
+          "Aujourd'hui, je considère avoir un niveau intermédiaire en déploiement et DevOps. Je possède des connaissances pratiques sur Docker, Docker Compose, les pipelines CI/CD, les tests automatisés et les outils d'analyse de qualité comme SonarQube.",
+          "Mon expérience chez Cikaba m'a également permis de participer à de véritables mises en production et de comprendre l'importance des environnements, de leur configuration et des procédures de livraison."
+        ]
+      },
+      {
+        "title": "Mes limites en entreprise et sur Kubernetes",
+        "paragraphs": [
+          "Cependant, je reste conscient que cette compétence n'est pas ma spécialité principale. Même si je participe aux déploiements en entreprise, je travaille dans un environnement où les pipelines et les procédures sont déjà en place. Je n'ai donc pas encore eu à concevoir seul une chaîne complète de déploiement pour une application professionnelle de cette envergure.",
+          "De la même manière, mes connaissances de Kubernetes reposent principalement sur des travaux pratiques réalisés pendant ma formation. Je comprends ses concepts et j'ai déjà manipulé certaines de ses ressources, mais je manque encore d'expérience sur son utilisation dans une infrastructure de production."
+        ]
+      },
+      {
+        "title": "Mes axes de progression",
+        "paragraphs": [
+          "Je souhaite également approfondir ma compréhension des aspects liés à la supervision et à la maintenance des applications après leur déploiement. J'ai appris à construire, tester et livrer des applications, mais je considère qu'il me reste encore à progresser sur le suivi de leur fonctionnement dans la durée et sur la gestion d'incidents plus complexes.",
+          "Enfin, même si j'essaie de maintenir de bons indicateurs dans SonarQube, je suis conscient que la qualité d'un projet ne se résume pas à l'absence de code smells ou à un faible niveau de dette technique. Elle dépend également de la pertinence des tests, de la conception du code et de sa capacité à évoluer."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de ma vision",
+        "paragraphs": [
+          "Au début de mon parcours, je considérais principalement le déploiement comme l'étape qui permettait de mettre un projet en ligne une fois son développement terminé.",
+          "Mes formations et mon expérience professionnelle m'ont progressivement permis de développer une vision plus complète. J'ai découvert que le déploiement commence bien avant la mise en production, notamment avec la configuration des environnements, l'organisation des services, les tests et la préparation des différentes étapes de livraison.",
+          "Aujourd'hui, j'essaie d'intégrer davantage ces réflexions dans mes projets personnels, notamment en utilisant Docker, en mettant en place des tests et en exploitant les outils de CI/CD lorsque cela est pertinent."
+        ]
+      },
+      {
+        "title": "À court terme",
+        "paragraphs": [
+          "À court terme, je souhaite gagner en autonomie dans la configuration de pipelines et dans l'organisation d'environnements conteneurisés. Je souhaite également approfondir mes connaissances de Kubernetes afin de dépasser le cadre des exercices réalisés pendant ma formation et de mieux comprendre son utilisation dans des infrastructures réelles."
+        ]
+      },
+      {
+        "title": "À plus long terme",
+        "paragraphs": [
+          "À plus long terme, j'aimerais développer davantage mes compétences en supervision et en maintenance des applications déployées, notamment pour mieux comprendre comment identifier et analyser les problèmes qui peuvent survenir en production.",
+          "Mon objectif n'est pas nécessairement de devenir spécialiste DevOps, mais de disposer de compétences suffisamment solides pour comprendre l'ensemble du cycle de vie d'une application, depuis son développement jusqu'à sa mise en production et son exploitation.",
+          "Cette polyvalence me paraît importante dans mon évolution vers un profil de développeur plus complet, capable de participer aussi bien à la conception d'une fonctionnalité qu'aux différentes étapes nécessaires à sa livraison."
+        ]
+      }
+    ]
+  },
+  "relatedProjects": [
+    {
+      "label": "Expériences Cikaba",
+      "href": "/parcours#cikaba"
+    },
+    {
+      "label": "Squad",
+      "href": "/projects/squad"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "JustMusic",
+      "href": "/projects/justmusic"
+    },
+    {
+      "label": "SFHelper",
+      "href": "/projects/sfhelper"
+    },
+    {
+      "label": "Docker & Kubernetes"
+    },
+    {
+      "label": "CI/CD, Jest et SonarQube"
+    }
+  ]
+}

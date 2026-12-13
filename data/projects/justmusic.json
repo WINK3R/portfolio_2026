@@ -1,0 +1,246 @@
+{
+  "slug": "justmusic",
+  "title": "JustMusic",
+  "subtitle": "Application mobile sociale centrée sur la musique et le partage quotidien",
+  "description": "Une application mobile pensée comme un réseau social musical : chaque jour, un utilisateur peut publier une musique accompagnée d'un selfie, puis découvrir, liker, commenter ou sauvegarder les titres partagés par les autres.",
+  "shortDescription": "Application mobile sociale de découverte musicale, construite autour du partage quotidien d'une musique et d'un selfie.",
+  "coverImage": "/images/projects/justMusic/justMusic-banner.png",
+  "logo": "/images/projects/justMusic/justMusic-logo.png",
+  "screenshotDisplay": "phone",
+  "screenshots": [
+    "/images/projects/justMusic/image-1.png",
+    "/images/projects/justMusic/image-2.png",
+    "/images/projects/justMusic/image-3.png",
+    "/images/projects/justMusic/image-4.png",
+    "/images/projects/justMusic/image-5.png",
+    "/images/projects/justMusic/image-6.png",
+    "/images/projects/justMusic/image-7.png",
+    "/images/projects/justMusic/image-8.png",
+    "/images/projects/justMusic/image-9.png"
+  ],
+  "screenPlaceholders": 6,
+  "status": "detailled",
+  "sections": {
+    "presentation": [
+      {
+        "title": "Partager un morceau et un selfie chaque jour",
+        "paragraphs": [
+          "JustMusic est une application mobile réalisée en équipe de trois personnes autour d'une idée simple : transformer la musique écoutée au quotidien en point de départ d'une interaction sociale. Son fonctionnement s'inspire de la spontanéité de BeReal. Chaque jour, l'utilisateur peut associer un morceau à un selfie, publier cet instant, puis découvrir les choix musicaux de ses proches."
+        ]
+      },
+      {
+        "title": "Prolonger la publication par la découverte",
+        "paragraphs": [
+          "L'expérience ne s'arrête pas à la publication. Les utilisateurs peuvent aimer et commenter les contenus, mais aussi sauvegarder les morceaux qu'ils souhaitent retrouver. Cette mécanique donne une utilité durable au fil social : une publication éphémère peut devenir une recommandation musicale et conduire à la découverte d'un artiste ou d'un titre."
+        ]
+      },
+      {
+        "title": "Mon rôle : développeur full-stack et designer",
+        "paragraphs": [
+          "Le projet a été mené depuis la définition du concept jusqu'à la diffusion d'une version sur le Google Play Store. J'y ai occupé un rôle de développeur fullstack et de designer, avec des interventions sur les maquettes Figma, les écrans Flutter, la structure des données Firebase et les intégrations Google et Spotify.",
+          "Cette double responsabilité m'a permis de relier directement les décisions d'interface à leurs conséquences techniques."
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "title": "Objectif : rendre le partage quotidien rapide",
+        "paragraphs": [
+          "Notre objectif principal était de rendre le partage quotidien suffisamment rapide pour devenir une habitude. L'utilisateur devait pouvoir se connecter, choisir un morceau, prendre une photo et publier sans traverser une succession d'écrans complexes. En parallèle, le fil devait laisser une place équilibrée à la photographie, aux informations musicales et aux interactions sociales."
+        ]
+      },
+      {
+        "title": "Enjeu technique : une application connectée complète",
+        "paragraphs": [
+          "Le projet comportait aussi un objectif technique important. Nous voulions construire une application connectée complète, capable de gérer les comptes, les profils, les publications, les commentaires, les mentions J'aime, les sauvegardes et l'accès au catalogue Spotify. Ces données devaient rester cohérentes alors qu'elles étaient créées ou modifiées depuis plusieurs écrans et par plusieurs utilisateurs."
+        ]
+      },
+      {
+        "title": "Risques : perdre l'identité musicale et viser trop grand",
+        "paragraphs": [
+          "Le principal risque était de reproduire trop de mécanismes d'un réseau social généraliste et de perdre l'identité musicale du produit. Nous avons donc recentré les décisions sur la découverte de titres et sur le rendez-vous quotidien.",
+          "L'autre risque concernait l'ampleur du projet pour une équipe de trois personnes : il fallait définir une version publiable sans chercher à intégrer immédiatement notifications avancées, recommandations personnalisées et modération complète."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Définir le concept et les maquettes",
+        "paragraphs": [
+          "Nous avons commencé par préciser le concept et les parcours indispensables à une première version. Sur Figma, nous avons représenté l'inscription, le fil d'actualité, la recherche d'un morceau, la prise de photo, la publication et la consultation d'un profil.",
+          "Les premières maquettes accordaient trop de place aux actions secondaires pendant la création d'une publication. Nous avons donc regroupé le choix du morceau et la prise du selfie dans un parcours plus direct, avec une prévisualisation avant validation."
+        ]
+      },
+      {
+        "title": "Découper le projet en sprints",
+        "paragraphs": [
+          "Le projet a ensuite été découpé en fonctionnalités et organisé sous forme de sprints. Les tâches étaient réparties selon leur priorité et les dépendances entre les écrans, les données et les services externes.",
+          "Des points réguliers permettaient de montrer les avancées, de signaler rapidement les blocages et de réajuster la charge. Cette organisation était particulièrement utile lorsqu'un écran développé par une personne dépendait d'une structure Firebase ou d'un service préparé par une autre."
+        ]
+      },
+      {
+        "title": "Développer les écrans avec Flutter",
+        "paragraphs": [
+          "Nous avons choisi Flutter pour partager une base de code mobile et conserver une grande maîtrise du rendu. J'ai participé à la création des composants visuels communs, à la navigation et à plusieurs écrans du parcours social.",
+          "Le travail ne consistait pas seulement à reproduire les maquettes : il fallait aussi traiter le clavier, les chargements, les erreurs, les listes longues et les différences de dimensions entre téléphones. Les composants ont donc été pensés pour s'adapter au contenu plutôt que pour fonctionner avec des tailles figées."
+        ]
+      },
+      {
+        "title": "Modéliser les données dans Firebase",
+        "paragraphs": [
+          "La modélisation Firebase a constitué une étape centrale. Nous avons séparé les utilisateurs, les publications et les interactions afin d'éviter de dupliquer toutes les informations d'un profil dans chaque contenu.",
+          "Une publication conservait les références nécessaires au morceau, à la photographie et à son auteur, tandis que les mentions J'aime, commentaires et sauvegardes pouvaient évoluer indépendamment. Cette structure devait permettre d'alimenter le fil tout en gardant des écritures compréhensibles et des règles d'accès maîtrisables."
+        ]
+      },
+      {
+        "title": "Intégrer la connexion Google et les droits d'accès",
+        "paragraphs": [
+          "L'authentification Google a été intégrée pour réduire les frictions à l'inscription. Après la première connexion, l'application créait le profil nécessaire à son fonctionnement, puis réutilisait la session lors des ouvertures suivantes.",
+          "Nous avons aussi défini des règles Firebase pour distinguer les contenus consultables des opérations réservées à leur propriétaire. Un utilisateur pouvait interagir avec une publication, mais il ne devait pas pouvoir modifier le profil ou le contenu d'un autre compte."
+        ]
+      },
+      {
+        "title": "Connecter le catalogue Spotify",
+        "paragraphs": [
+          "Pour la partie musicale, l'API Spotify servait à rechercher des titres et à récupérer des informations homogènes, notamment le nom du morceau, l'artiste, l'album et son visuel. L'une des difficultés consistait à faire cohabiter une recherche distante avec une interface mobile réactive.",
+          "Nous avons limité les appels déclenchés pendant la saisie, affiché un état de chargement et prévu les cas où Spotify ne renvoyait aucun résultat. Lors de la publication, les informations utiles étaient conservées afin que le fil ne dépende pas d'un nouvel appel complet pour chaque carte affichée."
+        ]
+      },
+      {
+        "title": "Alléger le fil social",
+        "paragraphs": [
+          "Le fil social a demandé plusieurs ajustements. Chaque carte devait afficher une photographie, les informations du morceau et les compteurs d'interaction sans devenir trop chargée. Nous avons progressivement réduit les éléments secondaires et déplacé certaines actions dans des vues dédiées, notamment les commentaires.",
+          "Il fallait également mettre à jour l'interface immédiatement après un J'aime ou une sauvegarde, tout en conservant Firebase comme source de vérité en cas d'échec de l'opération."
+        ]
+      },
+      {
+        "title": "Stabiliser et publier sur le Google Play Store",
+        "paragraphs": [
+          "La dernière phase a été consacrée à la stabilisation et à la distribution. Nous avons testé ensemble les parcours principaux sur plusieurs appareils, corrigé des problèmes de mise en page et vérifié les cas liés à une connexion lente ou interrompue.",
+          "La préparation de la version Android a aussi demandé de configurer l'application pour la production, de générer une version signée et de fournir les éléments nécessaires à sa fiche Google Play. Cette étape a transformé notre prototype en application réellement installable."
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "title": "Une équipe organisée autour de Scrum",
+        "paragraphs": [
+          "JustMusic a été réalisé par une équipe de trois personnes avec une organisation inspirée de Scrum. Nous partagions un backlog, sélectionnions les tâches prioritaires pour chaque itération et présentions régulièrement ce qui était réellement fonctionnel. Ce rythme nous obligeait à parler des difficultés avant qu'elles ne bloquent une autre partie du projet."
+        ]
+      },
+      {
+        "title": "Mon rôle entre design et développement",
+        "paragraphs": [
+          "Mon rôle associait développement fullstack et design. J'ai participé à la définition de l'identité visuelle et des parcours, puis à leur traduction dans Flutter et Firebase. Cette position transversale m'a souvent amené à expliquer les conséquences techniques d'un choix de maquette ou, inversement, à proposer une solution visuelle lorsqu'une fonctionnalité devenait trop complexe pour le temps disponible."
+        ]
+      },
+      {
+        "title": "Les points d'accord entre nos travaux",
+        "paragraphs": [
+          "La collaboration demandait une attention particulière aux interfaces entre nos travaux. Nous devions nous accorder sur la forme des données, les responsabilités de chaque composant et les critères permettant de considérer une tâche comme terminée. Les revues collectives sur appareil nous ont aidés à repérer des incohérences qu'une validation isolée de chaque écran n'aurait pas révélées."
+        ]
+      }
+    ],
+    "results": [
+      {
+        "title": "Une application mobile fonctionnelle",
+        "paragraphs": [
+          "Nous avons obtenu une application mobile fonctionnelle couvrant le parcours prévu : connexion avec Google, création d'un profil, recherche d'un morceau Spotify, publication avec une photographie, consultation du fil, commentaires, mentions J'aime et sauvegarde de titres. Le produit reliait ainsi une interface mobile, une base de données distante et un catalogue musical externe dans une expérience cohérente."
+        ]
+      },
+      {
+        "title": "Pour l'équipe : une publication sur le Google Play Store",
+        "paragraphs": [
+          "La publication sur le Google Play Store a constitué le résultat le plus concret du projet. Elle nous a confrontés à des sujets absents d'une simple démonstration locale, comme la signature de l'application, la configuration de production, la présentation de la fiche et la vérification d'une version installée en dehors de nos environnements de développement.",
+          "JustMusic n'est plus disponible aujourd'hui, mais cette diffusion a validé notre capacité à conduire une application jusqu'à sa distribution."
+        ]
+      },
+      {
+        "title": "Pour moi : trois domaines de progression",
+        "paragraphs": [
+          "Sur le plan personnel, le projet m'a fait progresser dans trois domaines complémentaires : la conception d'une interface mobile, la structuration de données sociales et la collaboration autour d'un produit commun. Ma valeur ajoutée a notamment été de pouvoir intervenir des deux côtés de la maquette et du développement, ce qui facilitait les arbitrages et limitait les écarts entre l'intention graphique et le résultat final."
+        ]
+      }
+    ],
+    "aftermath": [
+      {
+        "title": "Consolider le socle",
+        "paragraphs": [
+          "Une nouvelle version devrait d'abord consolider le socle plutôt que multiplier les fonctions. Je commencerais par revoir la structure des données les plus consultées, renforcer la gestion des erreurs et automatiser les tests des parcours critiques. J'ajouterais également des outils de suivi afin d'identifier les erreurs rencontrées sur les appareils sans dépendre uniquement des retours directs des utilisateurs."
+        ]
+      },
+      {
+        "title": "Enrichir la partie sociale",
+        "paragraphs": [
+          "La partie sociale pourrait ensuite être enrichie avec des notifications, des recommandations musicales et des profils plus expressifs. Ces évolutions devraient cependant rester au service de la découverte et non transformer JustMusic en réseau généraliste. Il serait donc nécessaire d'observer quels contenus sont réellement sauvegardés ou commentés avant de choisir les prochaines mécaniques d'engagement."
+        ]
+      },
+      {
+        "title": "Préparer une remise en ligne",
+        "paragraphs": [
+          "Enfin, une remise en ligne demanderait un travail plus approfondi sur la confidentialité, la suppression des comptes, le signalement et la modération. Ces sujets étaient moins développés dans la première version, mais ils deviennent indispensables dès qu'une application sociale accueille un public plus large."
+        ]
+      }
+    ],
+    "criticalView": [
+      {
+        "title": "Une idée simple, une forte complexité technique",
+        "paragraphs": [
+          "Le principal enseignement de JustMusic est qu'une idée simple pour l'utilisateur peut cacher une forte complexité technique. Une publication associe un compte, une photographie, un morceau externe et plusieurs types d'interactions.",
+          "Lorsque ces éléments sont conçus séparément, le fil peut rapidement produire des données incohérentes ou devenir coûteux à charger. Nous avons réussi à rendre le parcours fonctionnel, mais une application destinée à changer d'échelle demanderait une analyse plus poussée des lectures Firebase et de la pagination."
+        ]
+      },
+      {
+        "title": "Un périmètre ambitieux pour l'équipe",
+        "paragraphs": [
+          "Avec du recul, notre périmètre initial restait ambitieux pour trois personnes. Nous avons parfois développé plusieurs fonctions en parallèle alors qu'il aurait été plus efficace de stabiliser entièrement le parcours de publication avant d'enrichir les interactions.",
+          "Je conserverais aujourd'hui une définition de fin plus stricte pour chaque fonctionnalité, comprenant le comportement nominal, les erreurs, les droits d'accès et la validation sur appareil."
+        ]
+      },
+      {
+        "title": "La modération et la confidentialité à traiter plus tôt",
+        "paragraphs": [
+          "Je porterais aussi plus tôt les sujets de modération et de confidentialité. Ils sont moins visibles qu'un écran ou qu'une intégration Spotify, mais ils font partie du produit dès la première publication créée par un utilisateur.",
+          "Cette prise de recul ne diminue pas la valeur de la version réalisée. Elle montre plutôt le passage entre un projet mobile fonctionnel et un service social suffisamment robuste pour être maintenu dans la durée."
+        ]
+      }
+    ]
+  },
+  "stack": [
+    "Flutter",
+    "Firebase",
+    "Figma",
+    "Google Auth",
+    "Spotify API"
+  ],
+  "skills": [
+    {
+      "label": "Front-end",
+      "href": "/competences/front-end"
+    },
+    {
+      "label": "Back-end",
+      "href": "/competences/back-end"
+    },
+    {
+      "label": "Design UI/UX",
+      "href": "/competences/design-ui-ux"
+    },
+    {
+      "label": "Architecture logicielle",
+      "href": "/competences/architecture-logicielle"
+    },
+    {
+      "label": "Méthodes agiles",
+      "href": "/competences/methodes-agiles"
+    },
+    {
+      "label": "Travail en équipe",
+      "href": "/competences/travail-en-equipe"
+    },
+    {
+      "label": "Déploiement & DevOps",
+      "href": "/competences/deploiement-devops"
+    }
+  ]
+}

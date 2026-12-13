@@ -1,0 +1,293 @@
+{
+  "slug": "architecture-logicielle",
+  "category": "technique",
+  "title": "Architecture logicielle",
+  "description": "Conception et organisation d'applications maintenables, modulaires et évolutives, en m'appuyant sur les principes SOLID, les design patterns et la séparation des responsabilités.",
+  "level": 4,
+  "accentColor": "#7C5CFF",
+  "icon": "Square3Stack3DIcon",
+  "heroImage": "/images/illustration-1.png",
+  "galleryImage": "/images/photo-about-me-2.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Organiser le code pour qu'il dure",
+        "paragraphs": [
+          "Pour moi, l'architecture logicielle correspond à la manière dont on organise une application pour qu'elle puisse fonctionner correctement aujourd'hui, mais surtout continuer à évoluer dans le temps sans devenir trop complexe à maintenir.",
+          "Lorsque je développe une fonctionnalité, je ne cherche pas uniquement à obtenir le comportement attendu. J'essaie également de réfléchir à la place que doit occuper chaque partie du code, à ses responsabilités et à la manière dont elle va communiquer avec les autres éléments de l'application."
+        ]
+      },
+      {
+        "title": "Faciliter le travail des développeurs",
+        "paragraphs": [
+          "Je considère qu'une bonne architecture doit avant tout faciliter le travail des développeurs. Un projet bien organisé doit permettre de retrouver rapidement une fonctionnalité, de comprendre son fonctionnement et de la modifier sans avoir à intervenir dans de nombreuses parties du code.",
+          "Cette compétence est particulièrement importante dans mon activité de développeur front-end chez Cikaba. Une application professionnelle évolue régulièrement, avec de nouvelles fonctionnalités, des modifications de comportements et parfois des besoins communs à plusieurs applications. Sans une organisation adaptée, le code peut rapidement devenir difficile à maintenir."
+        ]
+      },
+      {
+        "title": "Des principes à adapter au besoin",
+        "paragraphs": [
+          "Au cours de mon parcours, j'ai appris à m'appuyer sur plusieurs principes de conception, notamment SOLID, DRY, la séparation des responsabilités, la modularité et certains design patterns.",
+          "Cependant, je ne considère pas ces principes comme des règles à appliquer systématiquement. Ils doivent avant tout répondre à un besoin réel. Par exemple, créer plusieurs couches d'abstraction n'a pas forcément d'intérêt si cela rend une fonctionnalité simple beaucoup plus difficile à comprendre.",
+          "C'est justement cet équilibre que je recherche aujourd'hui : concevoir un code suffisamment structuré pour évoluer, sans créer une architecture inutilement complexe."
+        ]
+      }
+    ],
+    "proof": {
+      "intro": [
+        {
+          "title": "Séparer les responsabilités au quotidien",
+          "paragraphs": [
+            "J'ai développé mes compétences en architecture logicielle à travers mes projets personnels, ma formation et surtout mon expérience professionnelle chez Cikaba. Dans mon travail quotidien sur Vue.js, j'accorde une attention particulière à la séparation des responsabilités. J'essaie d'éviter que les composants d'interface prennent en charge trop de traitements différents.",
+            "Par exemple, j'utilise des services pour isoler certaines interactions avec les API et des stores Pinia pour organiser les états qui doivent être partagés entre plusieurs parties de l'application.",
+            "Cette organisation me permet de distinguer plus clairement ce qui relève de l'affichage, de la gestion des données et des traitements nécessaires au fonctionnement des fonctionnalités."
+          ]
+        },
+        {
+          "title": "Décider en équipe",
+          "paragraphs": [
+            "Je participe également aux réflexions de conception avec mes collègues développeurs. Ces échanges sont importants, car ils permettent de confronter plusieurs approches techniques avant de faire un choix, notamment lorsqu'une modification peut avoir des conséquences sur plusieurs applications."
+          ]
+        },
+        {
+          "title": "Deux exemples",
+          "paragraphs": [
+            "L'un des exemples les plus représentatifs de cette compétence concerne la mutualisation d'un composant de formulaire utilisé dans plusieurs applications de Cikaba. J'ai également appliqué des principes similaires dans mon projet personnel Gliint, en travaillant sur la séparation des couches et la réduction des dépendances aux fournisseurs de données."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Mutualiser un composant de formulaire entre plusieurs applications chez Cikaba",
+          "blocks": [
+            {
+              "title": "Le problème : une logique dupliquée",
+              "paragraphs": [
+                "Dans le cadre de mon travail chez Cikaba, j'ai été confronté à une problématique d'architecture concernant un composant permettant d'afficher et d'interagir avec des formulaires.",
+                "Ce composant était présent dans deux applications différentes, avec une logique similaire qui avait été dupliquée. Cette situation posait un problème de maintenabilité. Lorsque deux applications possèdent leur propre implémentation d'une même fonctionnalité, chaque évolution ou correction peut nécessiter d'intervenir à plusieurs endroits.",
+                "À terme, cela peut également entraîner des différences de fonctionnement entre les applications si une modification est réalisée dans l'une, mais pas dans l'autre."
+              ]
+            },
+            {
+              "title": "La solution : un package privé commun",
+              "paragraphs": [
+                "J'ai donc travaillé sur une solution permettant de centraliser cette fonctionnalité dans un package privé commun, qui pourrait ensuite être utilisé par les différentes applications consommatrices. L'objectif était de ne plus faire porter à chaque application la responsabilité de développer et maintenir sa propre version du composant de formulaire."
+              ]
+            },
+            {
+              "title": "Éviter la duplication avec le principe DRY",
+              "paragraphs": [
+                "Pour concevoir cette solution, je me suis notamment appuyé sur plusieurs principes d'architecture logicielle. Le premier est le principe DRY (Don't Repeat Yourself), qui consiste à éviter de dupliquer inutilement une même logique. Plutôt que de conserver deux implémentations indépendantes, j'ai choisi de mutualiser le comportement commun dans une seule base de code.",
+                "Cette approche permet de centraliser les évolutions et de réduire le risque de différences entre les applications."
+              ]
+            },
+            {
+              "title": "Donner une responsabilité unique au package",
+              "paragraphs": [
+                "Je me suis également appuyé sur le principe de responsabilité unique, ou Single Responsibility Principle (SRP), qui fait partie des principes SOLID.",
+                "Mon objectif était que le package possède une responsabilité clairement définie : prendre en charge l'affichage des formulaires ainsi que les interactions nécessaires à leur fonctionnement. Les applications consommatrices n'avaient ainsi plus à reproduire l'ensemble de cette logique."
+              ]
+            },
+            {
+              "title": "Séparer l'interface des traitements",
+              "paragraphs": [
+                "Pour cela, j'ai également travaillé sur la séparation entre l'interface et les traitements techniques. J'ai notamment extrait la gestion des interactions et les appels aux API dans un service commun intégré au package.",
+                "Le composant se concentre ainsi sur la présentation et les interactions utilisateur, tandis que le service prend en charge les échanges nécessaires avec les API. Cette séparation facilite la compréhension du code, car chaque partie possède un rôle plus précis.",
+                "Elle permet également de faire évoluer certains traitements sans devoir systématiquement modifier la structure visuelle du formulaire. Cette démarche rejoint le principe de séparation des responsabilités et une approche modulaire de l'architecture."
+              ]
+            },
+            {
+              "title": "Sécuriser l'accès au package",
+              "paragraphs": [
+                "Au-delà de l'organisation du code, une autre difficulté concernait la distribution du package. Le package étant privé, les différentes applications devaient pouvoir y accéder de manière sécurisée à travers le GitLab Package Registry.",
+                "J'ai donc dû prendre en compte la gestion des tokens GitLab permettant d'autoriser cet accès. L'enjeu était de permettre aux applications et à leurs environnements de récupérer le package sans utiliser des tokens disposant de permissions trop importantes.",
+                "Cette partie m'a amené à réfléchir à la sécurité des accès et au principe du moindre privilège : un token ne doit disposer que des autorisations nécessaires à l'opération qu'il doit effectuer."
+              ]
+            },
+            {
+              "title": "Limiter les régressions",
+              "paragraphs": [
+                "Enfin, l'un des points de vigilance les plus importants concernait le risque de régression. Le composant étant utilisé dans plusieurs applications, une modification de son comportement pouvait avoir des conséquences sur différents contextes d'utilisation.",
+                "Je devais donc tenir compte des fonctionnalités existantes et de la compatibilité avec les applications consommatrices lors de la conception de cette nouvelle organisation."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette expérience m'a montré qu'une décision d'architecture ne concerne pas uniquement la propreté du code. Elle doit également prendre en compte la maintenance, la réutilisation, la sécurité et les conséquences des évolutions sur les autres projets."
+              ]
+            }
+          ],
+          "result": [
+            "Cette réalisation a permis de concevoir un composant de formulaire mutualisé au sein d'un package privé, destiné à être utilisé par plusieurs applications de Cikaba. La logique commune d'affichage et d'interaction a ainsi été regroupée dans une base partagée, avec une organisation séparant davantage les composants d'interface des services chargés des traitements et des appels API.",
+            "La gestion de l'accès au package via GitLab a également fait partie du travail, avec une attention particulière portée aux autorisations nécessaires pour les applications consommatrices."
+          ],
+          "valueAdded": [
+            "Ma principale valeur ajoutée a été d'identifier une duplication de logique entre plusieurs applications et de proposer une architecture permettant de centraliser cette responsabilité. Plutôt que de continuer à faire évoluer deux composants indépendants, j'ai participé à la mise en place d'une solution modulaire et réutilisable.",
+            "Cette approche permet de centraliser les modifications, de limiter les répétitions et de conserver une logique commune entre les applications. Elle démontre également ma capacité à réfléchir au-delà d'un composant isolé, en prenant en compte son utilisation dans plusieurs projets et les contraintes techniques liées à sa distribution.",
+            "Cette expérience a renforcé ma compréhension des principes SOLID et DRY, car j'ai pu les appliquer à une problématique professionnelle réelle, avec des enjeux concrets de maintenabilité et de sécurité."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expériences Cikaba",
+              "href": "/parcours#cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Concevoir une architecture modulaire et indépendante des fournisseurs de données avec Gliint",
+          "blocks": [
+            {
+              "title": "Le contexte : des choix à faire moi-même",
+              "paragraphs": [
+                "En complément de mon expérience chez Cikaba, j'ai également travaillé sur l'architecture de mon projet personnel Gliint. Contrairement à une application professionnelle dont l'organisation existe déjà, un projet personnel me permet de prendre directement les décisions concernant la structure du code et la répartition des responsabilités.",
+                "Sur Gliint, j'ai notamment cherché à concevoir une architecture capable de séparer les différentes parties de l'application et de limiter les dépendances entre les composants."
+              ]
+            },
+            {
+              "title": "Séparer l'application en couches",
+              "paragraphs": [
+                "J'ai commencé par distinguer le front-end et le back-end afin de conserver une séparation claire entre l'interface utilisateur et les traitements réalisés côté serveur. Cette organisation permet de faire évoluer chacune de ces parties sans mélanger leurs responsabilités. J'ai également travaillé sur une architecture organisée autour de plusieurs couches, notamment les contrôleurs, les services et les repositories.",
+                "Les contrôleurs constituent les points d'entrée des requêtes et orientent les traitements vers les services appropriés. Les services regroupent la logique nécessaire au fonctionnement des fonctionnalités, tandis que les repositories prennent en charge les opérations d'accès aux données. Cette séparation permet d'éviter de concentrer l'ensemble des traitements dans une seule partie du code."
+              ]
+            },
+            {
+              "title": "Ne pas dépendre d'un seul fournisseur",
+              "paragraphs": [
+                "L'un des aspects sur lesquels j'ai particulièrement réfléchi concernait la possibilité d'utiliser plusieurs API ou fournisseurs de données sans devoir modifier directement tous les composants qui en dépendent.",
+                "Dans une architecture trop dépendante d'une implémentation précise, changer de fournisseur de données peut nécessiter de modifier de nombreuses parties de l'application. J'ai donc choisi de m'appuyer sur des interfaces afin de définir les méthodes attendues indépendamment de leur implémentation concrète.",
+                "L'idée est que les parties de l'application qui utilisent un service connaissent les opérations qu'il propose, sans devoir nécessairement connaître les détails techniques de la manière dont ces opérations sont réalisées.",
+                "Par exemple, si plusieurs fournisseurs de données peuvent proposer une fonctionnalité similaire, chacun peut disposer de sa propre implémentation tout en respectant un contrat commun. Les composants qui utilisent ces données peuvent alors s'appuyer sur ce contrat plutôt que de dépendre directement d'un fournisseur particulier."
+              ]
+            },
+            {
+              "title": "Les principes appliqués",
+              "paragraphs": [
+                "Cette approche rejoint le principe d'inversion des dépendances (Dependency Inversion Principle), qui fait partie des principes SOLID. Elle se rapproche également d'une logique de type Strategy, dans laquelle plusieurs implémentations peuvent répondre à un même besoin à travers une interface commune.",
+                "Ce choix était particulièrement intéressant pour Gliint, car je souhaitais conserver la possibilité d'utiliser différentes API dans des composants partagés. L'objectif était de pouvoir faire évoluer les sources de données sans devoir reconstruire toute la logique de l'application."
+              ]
+            },
+            {
+              "title": "Les difficultés de conception",
+              "paragraphs": [
+                "Cette architecture demande néanmoins un travail supplémentaire dès la conception. Il faut identifier les responsabilités de chaque couche, définir les contrats nécessaires et éviter que les différents éléments ne deviennent trop dépendants les uns des autres.",
+                "J'ai également dû réfléchir à la bonne manière d'organiser ces abstractions. Créer des interfaces pour chaque élément n'est pas toujours nécessaire. Il faut surtout identifier les parties du projet pour lesquelles une séparation apporte un véritable intérêt, notamment lorsqu'une implémentation est susceptible d'évoluer."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette expérience m'a donc amené à considérer l'architecture comme un ensemble de choix techniques qui doivent être adaptés au contexte du projet, plutôt que comme un modèle unique à reproduire systématiquement."
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/competences/architecture-logicielle/gliint-architecture.png",
+            "alt": "Architecture simplifiée de Gliint : l'interface Next.js appelle les contrôleurs et les services. Les repositories accèdent à Supabase, tandis que les adaptateurs de scraping et d'API officielle implémentent une même interface fournisseur.",
+            "width": 2560,
+            "height": 1684,
+            "caption": "Schéma simplifié de Gliint. Les services utilisent une interface commune : l'adaptateur de scraping a été remplacé par celui de l'API officielle sans changer ce contrat. Cliquer sur le schéma pour l'agrandir."
+          },
+          "result": [
+            "J'ai structuré Gliint autour d'une séparation entre le front-end et le back-end, en organisant les responsabilités côté serveur entre les contrôleurs, les services et les repositories.",
+            "J'ai également utilisé des interfaces pour définir des contrats communs et limiter les dépendances directes aux implémentations des fournisseurs de données. Cette organisation fournit une base modulaire dans laquelle les différentes parties de l'application possèdent des responsabilités identifiées."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée sur ce projet a été de réfléchir à l'architecture dès la conception, plutôt que d'attendre que le code devienne difficile à maintenir pour le réorganiser. J'ai notamment cherché à anticiper les évolutions possibles des sources de données en évitant de lier directement les composants à une implémentation unique.",
+            "Cette expérience démontre ma capacité à utiliser des principes comme l'inversion des dépendances, la séparation des responsabilités et la modularité dans un projet que je développe en autonomie. Elle m'a également permis de prendre conscience que l'architecture doit rester proportionnée aux besoins du projet et que les abstractions ne sont pertinentes que lorsqu'elles apportent un réel avantage."
+          ],
+          "relatedItems": [
+            {
+              "label": "Gliint",
+              "href": "/projects/gliint"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Aujourd'hui, je considère avoir un niveau intermédiaire en architecture logicielle. Je suis capable d'organiser une application en séparant les responsabilités, d'identifier certaines duplications de logique et de proposer des solutions modulaires pour faciliter la maintenance et la réutilisation du code.",
+          "Mon expérience chez Cikaba m'a permis de mettre en pratique ces principes dans un environnement professionnel, notamment avec la création d'un package partagé entre plusieurs applications.",
+          "Mes projets personnels, comme Gliint, m'ont également donné l'occasion de prendre davantage de décisions architecturales en autonomie et de réfléchir à la manière de limiter les dépendances entre les différentes couches d'une application."
+        ]
+      },
+      {
+        "title": "Mon axe de progression : rester simple",
+        "paragraphs": [
+          "Cependant, je pense que mon principal axe d'amélioration concerne aujourd'hui la recherche du bon équilibre entre la qualité architecturale et la simplicité du code.",
+          "Lorsque l'on découvre des principes comme SOLID, la Clean Architecture ou certains design patterns, on peut facilement être tenté de vouloir les appliquer partout. Avec le recul, je me rends compte qu'une architecture très structurée n'est pas forcément une bonne architecture si elle impose de nombreuses abstractions pour réaliser des opérations simples.",
+          "Par exemple, multiplier les interfaces, les services ou les couches intermédiaires peut rendre le projet plus complexe sans nécessairement améliorer sa maintenabilité. Je souhaite donc progresser dans ma capacité à déterminer quand une abstraction est réellement utile et quand une solution plus directe serait préférable."
+        ]
+      },
+      {
+        "title": "Le manque d'expérience à grande échelle",
+        "paragraphs": [
+          "Je considère également que je manque encore d'expérience sur les décisions d'architecture à grande échelle, notamment lorsque plusieurs services, applications ou équipes doivent évoluer ensemble sur une longue période. Je suis à l'aise avec les principes fondamentaux, mais je souhaite encore gagner en recul sur les conséquences à long terme de certains choix techniques."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de mon approche",
+        "paragraphs": [
+          "Au début de mon parcours, je me concentrais principalement sur le développement des fonctionnalités demandées. Mon objectif était avant tout de produire un code fonctionnel, et je réfléchissais moins systématiquement aux conséquences de son organisation sur les évolutions futures.",
+          "Avec l'expérience, notamment chez Cikaba, j'ai progressivement compris l'importance de structurer correctement les responsabilités et de limiter les dépendances inutiles.",
+          "Aujourd'hui, lorsque je développe un composant ou une fonctionnalité, j'essaie davantage de réfléchir à son rôle dans l'application et à la manière dont il pourra évoluer."
+        ]
+      },
+      {
+        "title": "Deux expériences déterminantes",
+        "paragraphs": [
+          "L'expérience du package partagé chez Cikaba a particulièrement renforcé cette approche, car elle m'a permis de travailler sur une problématique dépassant le cadre d'un seul composant ou d'une seule application.",
+          "Mon projet Gliint m'a également permis d'approfondir ces réflexions en travaillant sur une architecture séparant les différentes couches et en utilisant des interfaces pour limiter les dépendances techniques."
+        ]
+      },
+      {
+        "title": "À court terme",
+        "paragraphs": [
+          "À court terme, je souhaite continuer à appliquer les principes SOLID et les design patterns lorsque leur utilisation apporte une véritable valeur au projet. Je veux également améliorer ma capacité à anticiper les évolutions sans tomber dans une conception trop complexe."
+        ]
+      },
+      {
+        "title": "À plus long terme",
+        "paragraphs": [
+          "À plus long terme, mon objectif est de gagner en autonomie sur les décisions d'architecture plus importantes, en comprenant mieux les compromis entre modularité, simplicité, performance et maintenabilité.",
+          "Je souhaite surtout développer une approche plus pragmatique : ne pas chercher à construire l'architecture la plus élaborée possible, mais choisir celle qui répond le mieux aux besoins du projet et qui reste compréhensible pour les développeurs amenés à travailler dessus."
+        ]
+      }
+    ]
+  },
+  "relatedProjects": [
+    {
+      "label": "Expériences Cikaba",
+      "href": "/parcours#cikaba"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "Squad",
+      "href": "/projects/squad"
+    },
+    {
+      "label": "SFHelper",
+      "href": "/projects/sfhelper"
+    },
+    {
+      "label": "Exercice Kanban"
+    },
+    {
+      "label": "JustMusic",
+      "href": "/projects/justmusic"
+    },
+    {
+      "label": "Canap",
+      "href": "/projects/canap"
+    }
+  ]
+}

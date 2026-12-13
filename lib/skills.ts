@@ -1,6 +1,16 @@
-import skills from "@/data/skills.json";
+import adaptabilite from "@/data/skills/adaptabilite.json";
+import architectureLogicielle from "@/data/skills/architecture-logicielle.json";
+import autonomie from "@/data/skills/autonomie.json";
+import backEnd from "@/data/skills/back-end.json";
+import deploiementDevops from "@/data/skills/deploiement-devops.json";
+import designUiUx from "@/data/skills/design-ui-ux.json";
+import frontEnd from "@/data/skills/front-end.json";
+import methodesAgiles from "@/data/skills/methodes-agiles.json";
+import resolutionDeProblemes from "@/data/skills/resolution-de-problemes.json";
+import travailEnEquipe from "@/data/skills/travail-en-equipe.json";
+import type { TextBlock } from "@/lib/content";
 
-type RelatedItem = {
+export type RelatedItem = {
   label: string;
   href?: string;
 };
@@ -13,17 +23,17 @@ export type SkillIllustration = {
   caption: string;
 };
 
-type SkillStory = {
+export type SkillStory = {
   title: string;
-  paragraphs: string[];
+  blocks: TextBlock[];
   illustration?: SkillIllustration;
   resultImages?: SkillIllustration[];
   resultCarousel?: {
     title: string;
     images: SkillIllustration[];
   };
-  result?: string;
-  valueAdded?: string;
+  result?: string[];
+  valueAdded?: string[];
   relatedItems?: RelatedItem[];
 };
 
@@ -52,19 +62,31 @@ export type Skill = {
   heroImage: string;
   galleryImage: string;
   sections: {
-    definition: string[];
+    definition: TextBlock[];
     proof: {
-      intro: string | string[];
+      intro: TextBlock[];
       stories: SkillStory[];
-      closing: string[];
+      closing: TextBlock[];
     };
-    selfReview: string[];
-    growth: string[];
+    selfReview: TextBlock[];
+    growth: TextBlock[];
   };
   relatedProjects: RelatedItem[];
 };
 
-const allSkills = skills as Skill[];
+// Cet ordre est celui du menu, des listes et de la navigation entre fiches.
+const allSkills = [
+  frontEnd,
+  backEnd,
+  designUiUx,
+  deploiementDevops,
+  architectureLogicielle,
+  methodesAgiles,
+  adaptabilite,
+  autonomie,
+  travailEnEquipe,
+  resolutionDeProblemes,
+] as Skill[];
 
 export { allSkills };
 
