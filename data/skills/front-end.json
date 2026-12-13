@@ -37,7 +37,7 @@
       {
         "title": "Une dimension responsive",
         "paragraphs": [
-          "La troisième dimension concerne le responsive des écrans. Aujourd'hui, un produit numérique peut être consulté depuis un ordinateur, une tablette ou un téléphone. Il est donc nécessaire de penser le responsive design dès la conception, afin que l'interface conserve sa lisibilité, sa cohérence et ses fonctionnalités, quelle que soit la taille de l'écran."
+          "La troisième dimension concerne l'adaptation aux différents écrans. Aujourd'hui, un produit numérique peut être consulté depuis un ordinateur, une tablette ou un téléphone. Il est donc nécessaire de penser le responsive design dès la conception, afin que l'interface conserve sa lisibilité, sa cohérence et ses fonctionnalités, quelle que soit la taille de l'écran."
         ]
       },
       {
@@ -50,7 +50,7 @@
       {
         "title": "Un enjeu fort en entreprise",
         "paragraphs": [
-          "Dans un environnement professionnel, cette compétence joue un rôle essentiel, car l'interface constitue généralement le premier point de contact lors d'une démonstration à un prospect, ce qui peut avoir un impact extrêmement positif comme négatif pour la vente du produit. C'est souvent à travers sa fluidité, sa lisibilité et son comportement que l'utilisateur se construit une opinion sur la qualité globale de l'application.",
+          "Dans un environnement professionnel, cette compétence joue un rôle essentiel, car l'interface constitue généralement le premier point de contact lors d'une démonstration à un prospect, ce qui peut avoir un impact extrêmement positif comme négatif sur la vente du produit. C'est souvent à travers sa fluidité, sa lisibilité et son comportement que l'utilisateur se construit une opinion sur la qualité globale de l'application.",
           "Une fonctionnalité peut être techniquement performante, mais perdre une grande partie de son intérêt si son utilisation est complexe ou si sa présentation ne permet pas d'en comprendre rapidement le fonctionnement.",
           "C'est pour cette raison que je considère le développement front-end comme une compétence à la fois technique, visuelle et fonctionnelle. Elle demande de comprendre les besoins utilisateurs, de traduire ces besoins en interfaces concrètes et de trouver un équilibre entre qualité graphique, simplicité d'utilisation et contraintes de développement."
         ]
@@ -78,7 +78,7 @@
           "title": "Une compétence au centre de mon quotidien",
           "paragraphs": [
             "Le développement front-end est l'une des compétences que j'ai le plus régulièrement mises en pratique au cours de mon parcours. Elle occupe une place centrale dans mes projets, car elle me permet d'intervenir directement sur la construction des interfaces, leur organisation visuelle et leur fonctionnement.",
-            "Dans mon quotidien professionnel, elle représente la plus grande partie de mon travail car je suis orienté principalement vers la conception et le développement des interfaces.",
+            "Dans mon quotidien professionnel, elle représente la plus grande partie de mon travail, car je suis orienté principalement vers la conception et le développement des interfaces.",
             "Au fil de mes réalisations, j'ai progressivement dépassé la simple intégration d'éléments graphiques pour développer une approche plus complète. Je ne cherche plus uniquement à afficher correctement une page, mais également à comprendre son objectif, à organiser les contenus en fonction de leur importance et à construire une expérience cohérente pour les utilisateurs.",
             "Cette progression s'est notamment traduite par une attention plus importante portée à la structure des pages, au responsive design, à l'organisation des composants et à l'harmonisation des éléments graphiques."
           ]

@@ -78,6 +78,11 @@
       "title": "Le travail d'équipe à l'IUT",
       "description": "Travail en équipe, anecdote 1",
       "href": "/competences/travail-en-equipe#anecdote-1"
+    },
+    {
+      "title": "Découvrir Flutter dans des projets étudiants",
+      "description": "Adaptabilité, anecdote 1",
+      "href": "/competences/adaptabilite#anecdote-1"
     }
   ],
   "projects": ["justmusic"]

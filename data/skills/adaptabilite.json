@@ -118,10 +118,10 @@
             "steps": [
               {
                 "title": "2023 : Flutter",
-                "text": "Projets de BUT Bowl'in et JustMusic, puis version mobile du jeu sérieux de l'INRAE."
+                "text": "Projet de BUT Bowl'in, version mobile du jeu sérieux de l'INRAE, puis JustMusic."
               },
               {
-                "title": "2024 : Vue.js",
+                "title": "Septembre 2023 : Vue.js",
                 "text": "Arrivée chez Cikaba, où il devient ma technologie principale."
               },
               {
@@ -337,7 +337,8 @@
       "href": "/projects/sfhelper"
     },
     {
-      "label": "Projets étudiants"
+      "label": "Projets de BUT",
+      "href": "/parcours/but-informatique"
     },
     {
       "label": "PMT Project (Kanban)",

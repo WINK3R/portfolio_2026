@@ -312,7 +312,7 @@
               "}"
             ],
             "explanation": [
-              "La progression n'est pas enregistrée : elle est recalculée à partir des épisodes vus. Il n'y a donc pas deux informations à maintenir d'accord."
+              "La progression n'est pas enregistrée : elle est recalculée à partir des épisodes vus. Il n'y a donc pas deux informations à garder cohérentes."
             ]
           }
         ]

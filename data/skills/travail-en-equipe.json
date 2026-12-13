@@ -151,7 +151,7 @@
             {
               "title": "Intervenir sur plusieurs parties de l'application",
               "paragraphs": [
-                "Chez Cikaba, je suis amené à intervenir sur différentes parties des applications, aussi bien sur le frontend que sur le backend ou sur la gestion des données. Cette polyvalence est quelque chose que j'apprécie particulièrement, car elle me permet d'avoir une vision relativement globale du fonctionnement d'une application.",
+                "Chez Cikaba, je suis amené à intervenir sur différentes parties des applications, aussi bien sur le front-end que sur le back-end ou sur la gestion des données. Cette polyvalence est quelque chose que j'apprécie particulièrement, car elle me permet d'avoir une vision relativement globale du fonctionnement d'une application.",
                 "Cependant, j'ai aussi compris qu'avoir une bonne compréhension technique ne suffit pas. Lorsque l'on travaille sur un projet qui comporte plusieurs composants, les modifications réalisées à un endroit peuvent avoir des conséquences sur le travail d'autres personnes.",
                 "Par exemple, une modification apportée à une API peut nécessiter une adaptation de l'interface qui l'utilise. De la même manière, un changement dans la structure des données peut avoir un impact sur plusieurs fonctionnalités."
               ]
@@ -205,7 +205,7 @@
             "J'ai aussi gagné en confiance dans les échanges techniques. Je me sens plus à l'aise pour poser des questions, partager mon avis ou discuter de plusieurs solutions possibles."
           ],
           "valueAdded": [
-            "Je pense que ma principale valeur ajoutée dans ce contexte est ma capacité à comprendre différents aspects techniques d'une application. Le fait de travailler à la fois sur le frontend, le backend et les données me permet de faire plus facilement le lien entre différents composants et de mieux comprendre les contraintes qui peuvent apparaître. J'essaie également d'apporter une attitude constructive dans les échanges.",
+            "Je pense que ma principale valeur ajoutée dans ce contexte est ma capacité à comprendre différents aspects techniques d'une application. Le fait de travailler à la fois sur le front-end, le back-end et les données me permet de faire plus facilement le lien entre différents composants et de mieux comprendre les contraintes qui peuvent apparaître. J'essaie également d'apporter une attitude constructive dans les échanges.",
             "Mon objectif n'est pas de défendre systématiquement ma première idée, mais de participer à la recherche d'une solution qui fonctionne et qui reste cohérente avec le projet. Cette expérience m'a surtout appris que, dans un environnement professionnel, travailler en équipe signifie aussi être responsable de la manière dont son propre travail s'intègre à celui des autres."
           ],
           "relatedItems": [
@@ -380,7 +380,8 @@
   },
   "relatedProjects": [
     {
-      "label": "Projets IUT"
+      "label": "Projets de BUT",
+      "href": "/parcours/but-informatique"
     },
     {
       "label": "JustMusic",

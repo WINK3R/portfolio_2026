@@ -162,7 +162,7 @@
       {
         "title": "Définir des contrats d'échange explicites",
         "paragraphs": [
-          "J'ai structuré les échanges autour de contrats explicites afin que l'application mobile ne dépende pas directement du modèle interne du serveur. Les réponses indiquent à la fois les données utiles et les erreurs métier que l'interface peut traduire clairement. Cette séparation facilite l'évolution du backend et évite qu'un changement de stockage impose de réécrire les écrans React Native."
+          "J'ai structuré les échanges autour de contrats explicites afin que l'application mobile ne dépende pas directement du modèle interne du serveur. Les réponses indiquent à la fois les données utiles et les erreurs métier que l'interface peut traduire clairement. Cette séparation facilite l'évolution du back-end et évite qu'un changement de stockage impose de réécrire les écrans React Native."
         ],
         "diagram": {
           "title": "Ce que chaque service vérifie",

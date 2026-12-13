@@ -87,14 +87,14 @@
             {
               "title": "Le projet en bref",
               "paragraphs": [
-                "Le projet s'appelait Bowl'in et s'est déroulé de janvier à avril 2023, pendant ma deuxième année de BUT. Nous étions cinq étudiants à développer une application mobile avec Flutter, reliée à une API Quarkus.",
+                "L'un de ces projets s'appelait Bowl'in. Il s'est déroulé de janvier à avril 2023, pendant ma deuxième année de BUT. Nous étions cinq étudiants à développer une application mobile avec Flutter, reliée à une API Quarkus.",
                 "L'application permettait de configurer une partie, de saisir les lancers et de consulter des scores, un classement et des statistiques. Les tests, l'analyse de qualité et le déploiement de l'API étaient automatisés. Chaque retard sur une de ces parties pouvait donc avoir un effet sur les autres."
               ]
             },
             {
               "title": "Mon rôle de Scrum Master",
               "paragraphs": [
-                "Cependant, j'ai également eu l'occasion d'endosser le rôle de Scrum Master, notamment lors d'un projet consistant à développer une application de suivi des scores de parties de bowling.",
+                "Sur ce projet, j'ai eu l'occasion d'endosser le rôle de Scrum Master.",
                 "Cette expérience a été intéressante, car elle m'a amené à porter davantage d'attention à l'organisation du groupe et pas uniquement à mes propres tâches de développement.",
                 "Le rôle de Scrum Master consiste notamment à faciliter l'application du cadre Scrum, à favoriser les échanges entre les membres de l'équipe et à aider le groupe à identifier les difficultés qui ralentissent sa progression.",
                 "Dans le cadre de ce projet, j'ai dû prendre en compte ces différentes responsabilités et m'intéresser au suivi collectif du travail. L'un des enjeux était de permettre à chacun de comprendre ce qui devait être développé, les tâches en cours et les éléments qui restaient à réaliser."
@@ -142,7 +142,8 @@
               "href": "/competences/travail-en-equipe#anecdote-1"
             },
             {
-              "label": "Projets IUT"
+              "label": "Projets de BUT",
+              "href": "/parcours/but-informatique"
             }
           ]
         },
@@ -339,7 +340,8 @@
       "href": "/parcours/cikaba"
     },
     {
-      "label": "Projets IUT"
+      "label": "Projets de BUT",
+      "href": "/parcours/but-informatique"
     },
     {
       "label": "Bowl'in, suivi des scores de bowling",

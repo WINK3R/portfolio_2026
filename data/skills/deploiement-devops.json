@@ -225,9 +225,6 @@
             {
               "label": "Squad",
               "href": "/projects/squad"
-            },
-            {
-              "label": "Docker & Kubernetes"
             }
           ]
         },
@@ -461,10 +458,8 @@
       "href": "/projects/sfhelper"
     },
     {
-      "label": "Docker & Kubernetes"
-    },
-    {
-      "label": "CI/CD, Jest et SonarQube"
+      "label": "PMT Project (Kanban)",
+      "href": "/competences/back-end#anecdote-1"
     }
   ]
 }

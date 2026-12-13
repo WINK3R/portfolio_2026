@@ -20,7 +20,7 @@ export const formations: Formation[] = [
     title: "Baccalauréat général",
     level: "Spécialités mathématiques et informatique",
     school: "Lycée Édouard Herriot",
-    place: "Lyon 6ème",
+    place: "Lyon 6e",
     period: "2021",
     timelineOrder: 1,
     logo: "/formation/lycee.png",

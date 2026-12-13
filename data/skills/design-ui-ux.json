@@ -272,7 +272,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Travaux Figma"
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
             }
           ]
         }
@@ -384,9 +385,6 @@
     }
   },
   "relatedProjects": [
-    {
-      "label": "Travaux Figma"
-    },
     {
       "label": "Expérience Cikaba",
       "href": "/parcours/cikaba"

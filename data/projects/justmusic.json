@@ -2,7 +2,7 @@
   "slug": "justmusic",
   "title": "JustMusic",
   "subtitle": "Application mobile sociale centrée sur la musique et le partage quotidien",
-  "description": "Une application mobile pensée comme un réseau social musical : chaque jour, un utilisateur peut publier une musique accompagnée d'un selfie, puis découvrir, liker, commenter ou sauvegarder les titres partagés par les autres.",
+  "description": "Une application mobile pensée comme un réseau social musical : chaque jour, un utilisateur peut publier une musique accompagnée d'un selfie, puis découvrir, aimer, commenter ou sauvegarder les titres partagés par les autres.",
   "shortDescription": "Application mobile sociale de découverte musicale, construite autour du partage quotidien d'une musique et d'un selfie.",
   "coverImage": "/images/projects/justMusic/justMusic-banner.png",
   "logo": "/images/projects/justMusic/justMusic-logo.png",
@@ -70,7 +70,7 @@
       {
         "title": "Mon rôle : développeur full-stack et designer",
         "paragraphs": [
-          "Le projet a été mené depuis la définition du concept jusqu'à la diffusion d'une version sur le Google Play Store. J'y ai occupé un rôle de développeur fullstack et de designer, avec des interventions sur les maquettes Figma, les écrans Flutter, la structure des données Firebase et les intégrations Google et Spotify.",
+          "Le projet a été mené depuis la définition du concept jusqu'à la diffusion d'une version sur le Google Play Store. J'y ai occupé un rôle de développeur full-stack et de designer, avec des interventions sur les maquettes Figma, les écrans Flutter, la structure des données Firebase et les intégrations Google et Spotify.",
           "Cette double responsabilité m'a permis de relier directement les décisions d'interface à leurs conséquences techniques."
         ]
       }
@@ -190,7 +190,7 @@
       {
         "title": "Mon rôle entre design et développement",
         "paragraphs": [
-          "Mon rôle associait développement fullstack et design. J'ai participé à la définition de l'identité visuelle et des parcours, puis à leur traduction dans Flutter et Firebase. Cette position transversale m'a souvent amené à expliquer les conséquences techniques d'un choix de maquette ou, inversement, à proposer une solution visuelle lorsqu'une fonctionnalité devenait trop complexe pour le temps disponible."
+          "Mon rôle associait développement full-stack et design. J'ai participé à la définition de l'identité visuelle et des parcours, puis à leur traduction dans Flutter et Firebase. Cette position transversale m'a souvent amené à expliquer les conséquences techniques d'un choix de maquette ou, inversement, à proposer une solution visuelle lorsqu'une fonctionnalité devenait trop complexe pour le temps disponible."
         ]
       },
       {

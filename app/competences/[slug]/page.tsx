@@ -15,6 +15,7 @@ import {
   StepsDiagram,
 } from "@/components/evidence";
 import { experiences } from "@/components/experiences-section";
+import { formations } from "@/components/formations-section";
 import { NavigationBar } from "@/components/navigation-bar";
 import { PageSummary } from "@/components/page-summary";
 import { Paragraphs } from "@/components/paragraphs";
@@ -80,6 +81,19 @@ function toRelatedCard(item: RelatedItem): RelatedCard {
       description: `${experience.title}, ${experience.period}`,
       href: item.href,
       image: experience.logo.src,
+    };
+  }
+
+  const formation = formations.find(
+    ({ slug }) => item.href === `/parcours/${slug}`,
+  );
+
+  if (formation) {
+    return {
+      title: item.label,
+      description: `${formation.title}, ${formation.period}`,
+      href: item.href,
+      image: formation.logo,
     };
   }
 

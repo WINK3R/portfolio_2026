@@ -30,7 +30,7 @@ export const experiences: Experience[] = [
   {
     slug: "cikaba",
     title: "Développeur web",
-    period: "2024 – 2026",
+    period: "Septembre 2023 – décembre 2026",
     timelineOrder: 4,
     role: "3e année de BUT, puis mastère ISCOD",
     place: "Cikaba",

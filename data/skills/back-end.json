@@ -287,7 +287,7 @@
             "alt": "Comparaison illustrative : GET /companies charge les images et les entités liées, et la liste s'affiche en plus de 20 secondes. GET /companies/lite renvoie uniquement les informations de la ligne, et l'affichage est presque instantané.",
             "width": 2560,
             "height": 2356,
-            "caption": "Les informations réelles appartiennent à Cikaba. Les routes et les payloads sont donc fictifs. Les durées correspondent à l'ordre de grandeur que j'ai constaté. Cliquez sur l'image pour l'agrandir."
+            "caption": "Les informations réelles appartiennent à Cikaba. Les routes et les payloads sont donc fictifs. Les durées correspondent à l'ordre de grandeur que j'ai constaté. Cliquer sur l'image pour l'agrandir."
           },
           "result": [
             "Le chargement de la liste d'entreprises est passé de plus de 20 secondes à un affichage presque instantané. La nouvelle route renvoie des objets allégés, limités aux informations nécessaires à chaque ligne, au lieu d'entités complètes avec leurs images et leurs données liées."
