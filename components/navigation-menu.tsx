@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 
 type NavigationLink = {
   label: string;
@@ -21,6 +22,9 @@ export type NavigationItem = NavigationLink & {
 
 const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black";
+
+const collapsed = { height: 0 };
+const unfolded = { height: "auto" };
 
 function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(`${href}/`);
@@ -57,6 +61,12 @@ export function NavigationMenu({
   const [menuOpen, setMenuOpen] = useState(false);
   const [openSubmenu, setOpenSubmenu] = useState<string | null>(null);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  const reduceMotion = useReducedMotion();
+  const transition = {
+    duration: reduceMotion ? 0 : 0.28,
+    ease: [0.22, 1, 0.36, 1] as const,
+  };
 
   const closeAll = () => {
     setMenuOpen(false);
@@ -169,51 +179,62 @@ export function NavigationMenu({
                     ) : null}
                   </div>
 
-                  {item.groups && expanded ? (
-                    <div
-                      id={submenuId}
-                      className="absolute left-1/2 top-full -translate-x-1/2 pt-3"
-                    >
-                      <div className="rounded-3xl bg-white p-5 shadow-[0_24px_60px_rgba(0,0,0,0.16)] ring-1 ring-black/8">
-                        <div className="flex gap-6">
-                          {item.groups.map((group) => (
-                            <div key={group.title} className="min-w-52">
-                              <p className="px-3 text-xs font-semibold text-black/55">
-                                {group.title}
-                              </p>
-                              <ul className="mt-2">
-                                {group.links.map((link) => (
-                                  <li key={link.href}>
-                                    <Link
-                                      href={link.href}
-                                      onClick={closeAll}
-                                      aria-current={
-                                        pathname === link.href
-                                          ? "page"
-                                          : undefined
-                                      }
-                                      className={`block whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium transition hover:bg-black/5 aria-[current=page]:bg-black/[0.07] ${focusRing}`}
-                                    >
-                                      {link.label}
-                                    </Link>
-                                  </li>
-                                ))}
-                              </ul>
+                  <AnimatePresence>
+                    {item.groups && expanded ? (
+                      <div
+                        key={submenuId}
+                        id={submenuId}
+                        className="absolute left-1/2 top-full -translate-x-1/2 pt-3"
+                      >
+                        <motion.div
+                          initial={collapsed}
+                          animate={unfolded}
+                          exit={collapsed}
+                          transition={transition}
+                          className="overflow-hidden rounded-3xl bg-white shadow-[0_24px_60px_rgba(0,0,0,0.16)] ring-1 ring-black/8"
+                        >
+                          <div className="p-5">
+                            <div className="flex gap-6">
+                              {item.groups.map((group) => (
+                                <div key={group.title} className="min-w-52">
+                                  <p className="px-3 text-xs font-semibold text-black/55">
+                                    {group.title}
+                                  </p>
+                                  <ul className="mt-2">
+                                    {group.links.map((link) => (
+                                      <li key={link.href}>
+                                        <Link
+                                          href={link.href}
+                                          onClick={closeAll}
+                                          aria-current={
+                                            pathname === link.href
+                                              ? "page"
+                                              : undefined
+                                          }
+                                          className={`block whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium transition hover:bg-black/5 aria-[current=page]:bg-black/[0.07] ${focusRing}`}
+                                        >
+                                          {link.label}
+                                        </Link>
+                                      </li>
+                                    ))}
+                                  </ul>
+                                </div>
+                              ))}
                             </div>
-                          ))}
-                        </div>
-                        {item.footerLink ? (
-                          <Link
-                            href={item.footerLink.href}
-                            onClick={closeAll}
-                            className={`mt-4 block rounded-xl bg-[#F2F2F2] px-3 py-2.5 text-center text-sm font-semibold transition hover:bg-black/10 ${focusRing}`}
-                          >
-                            {item.footerLink.label}
-                          </Link>
-                        ) : null}
+                            {item.footerLink ? (
+                              <Link
+                                href={item.footerLink.href}
+                                onClick={closeAll}
+                                className={`mt-4 block rounded-xl bg-[#F2F2F2] px-3 py-2.5 text-center text-sm font-semibold transition hover:bg-black/10 ${focusRing}`}
+                              >
+                                {item.footerLink.label}
+                              </Link>
+                            ) : null}
+                          </div>
+                        </motion.div>
                       </div>
-                    </div>
-                  ) : null}
+                    ) : null}
+                  </AnimatePresence>
                 </li>
               );
             })}
@@ -255,105 +276,128 @@ export function NavigationMenu({
           </button>
         </div>
 
-        {menuOpen ? (
-          <div
-            id="menu-mobile"
-            className="max-h-[calc(100dvh-6rem)] overflow-y-auto border-t border-black/8 px-3 pb-3 pt-2 lg:hidden"
-          >
-            <ul className="space-y-1">
-              {items.map((item) => {
-                const expanded = openSubmenu === item.label;
-                const submenuId = `sous-menu-mobile-${item.href.slice(1)}`;
+        <AnimatePresence>
+          {menuOpen ? (
+            <motion.div
+              key="menu-mobile"
+              id="menu-mobile"
+              initial={collapsed}
+              animate={unfolded}
+              exit={collapsed}
+              transition={transition}
+              className="overflow-hidden lg:hidden"
+            >
+              <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto border-t border-black/8 px-3 pb-3 pt-2">
+                <ul className="space-y-1">
+                  {items.map((item) => {
+                    const expanded = openSubmenu === item.label;
+                    const submenuId = `sous-menu-mobile-${item.href.slice(1)}`;
 
-                return (
-                  <li key={item.label}>
-                    <div className="flex items-center">
-                      <Link
-                        href={item.href}
-                        onClick={closeAll}
-                        aria-current={
-                          pathname === item.href ? "page" : undefined
-                        }
-                        className={`flex-1 rounded-2xl px-4 py-3 text-base font-medium ${
-                          isActive(pathname, item.href) ? "bg-black/[0.07]" : ""
-                        } ${focusRing}`}
-                      >
-                        {item.label}
-                      </Link>
-                      {item.groups ? (
-                        <button
-                          type="button"
-                          onClick={() => toggleSubmenu(item.label)}
-                          aria-expanded={expanded}
-                          aria-controls={submenuId}
-                          aria-label={`Sous-menu ${item.label}`}
-                          className={`flex size-11 items-center justify-center rounded-full ${focusRing}`}
-                        >
-                          <ChevronDown
-                            aria-hidden="true"
-                            className={`size-5 transition-transform ${
-                              expanded ? "rotate-180" : ""
-                            }`}
-                          />
-                        </button>
-                      ) : null}
-                    </div>
-                    {item.groups && expanded ? (
-                      <div id={submenuId} className="space-y-4 px-4 py-3">
-                        {item.groups.map((group) => (
-                          <div key={group.title}>
-                            <p className="text-xs font-semibold text-black/55">
-                              {group.title}
-                            </p>
-                            <ul className="mt-1">
-                              {group.links.map((link) => (
-                                <li key={link.href}>
-                                  <Link
-                                    href={link.href}
-                                    onClick={closeAll}
-                                    className={`block rounded-xl py-2.5 text-sm font-medium text-black/75 ${focusRing}`}
-                                  >
-                                    {link.label}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        ))}
-                        {item.footerLink ? (
+                    return (
+                      <li key={item.label}>
+                        <div className="flex items-center">
                           <Link
-                            href={item.footerLink.href}
+                            href={item.href}
                             onClick={closeAll}
-                            className={`block rounded-xl bg-white px-3 py-2.5 text-center text-sm font-semibold ${focusRing}`}
+                            aria-current={
+                              pathname === item.href ? "page" : undefined
+                            }
+                            className={`flex-1 rounded-2xl px-4 py-3 text-base font-medium ${
+                              isActive(pathname, item.href)
+                                ? "bg-black/[0.07]"
+                                : ""
+                            } ${focusRing}`}
                           >
-                            {item.footerLink.label}
+                            {item.label}
                           </Link>
-                        ) : null}
-                      </div>
-                    ) : null}
-                  </li>
-                );
-              })}
-            </ul>
+                          {item.groups ? (
+                            <button
+                              type="button"
+                              onClick={() => toggleSubmenu(item.label)}
+                              aria-expanded={expanded}
+                              aria-controls={submenuId}
+                              aria-label={`Sous-menu ${item.label}`}
+                              className={`flex size-11 items-center justify-center rounded-full ${focusRing}`}
+                            >
+                              <ChevronDown
+                                aria-hidden="true"
+                                className={`size-5 transition-transform ${
+                                  expanded ? "rotate-180" : ""
+                                }`}
+                              />
+                            </button>
+                          ) : null}
+                        </div>
+                        <AnimatePresence initial={false}>
+                          {item.groups && expanded ? (
+                            <motion.div
+                              key={submenuId}
+                              id={submenuId}
+                              initial={collapsed}
+                              animate={unfolded}
+                              exit={collapsed}
+                              transition={transition}
+                              className="overflow-hidden"
+                            >
+                              <div className="space-y-4 px-4 py-3">
+                                {item.groups.map((group) => (
+                                  <div key={group.title}>
+                                    <p className="text-xs font-semibold text-black/55">
+                                      {group.title}
+                                    </p>
+                                    <ul className="mt-1">
+                                      {group.links.map((link) => (
+                                        <li key={link.href}>
+                                          <Link
+                                            href={link.href}
+                                            onClick={closeAll}
+                                            className={`block rounded-xl py-2.5 text-sm font-medium text-black/75 ${focusRing}`}
+                                          >
+                                            {link.label}
+                                          </Link>
+                                        </li>
+                                      ))}
+                                    </ul>
+                                  </div>
+                                ))}
+                                {item.footerLink ? (
+                                  <Link
+                                    href={item.footerLink.href}
+                                    onClick={closeAll}
+                                    className={`block rounded-xl bg-white px-3 py-2.5 text-center text-sm font-semibold ${focusRing}`}
+                                  >
+                                    {item.footerLink.label}
+                                  </Link>
+                                ) : null}
+                              </div>
+                            </motion.div>
+                          ) : null}
+                        </AnimatePresence>
+                      </li>
+                    );
+                  })}
+                </ul>
 
-            <div className="mt-4 flex flex-col gap-2">
-              <a
-                href="/pdf/CV-delanier.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`rounded-full border border-black/10 px-4 py-3 text-center text-sm font-medium ${focusRing}`}
-              >
-                Voir mon CV
-              </a>
-              <a
-                href="mailto:delanierlucas@gmail.com"
-                className={`rounded-full bg-black px-4 py-3 text-center text-sm font-medium text-white ${focusRing}`}
-              >
-                Me contacter
-              </a>
-            </div>
-          </div>
-        ) : null}
+                <div className="mt-4 flex flex-col gap-2">
+                  <a
+                    href="/pdf/CV-delanier.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`rounded-full border border-black/10 px-4 py-3 text-center text-sm font-medium ${focusRing}`}
+                  >
+                    Voir mon CV
+                  </a>
+                  <a
+                    href="mailto:delanierlucas@gmail.com"
+                    className={`rounded-full bg-black px-4 py-3 text-center text-sm font-medium text-white ${focusRing}`}
+                  >
+                    Me contacter
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+          ) : null}
+        </AnimatePresence>
       </div>
     </nav>
   );
