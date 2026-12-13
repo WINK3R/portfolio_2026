@@ -7,7 +7,7 @@
     },
     {
       "label": "Statut",
-      "value": "Alternant"
+      "value": "Alternant, puis CDI à la fin de l'alternance"
     },
     {
       "label": "Responsabilité",
@@ -151,6 +151,12 @@
           "title": "Ce que je ferais autrement",
           "paragraphs": [
             "J'ai longtemps validé mes interfaces par des échanges internes et les retours reçus après la livraison. Je souhaite organiser de courts tests avec des utilisateurs avant le développement. Je veux aussi prendre en charge davantage de fonctionnalités complètes, de l'API à l'interface."
+          ]
+        },
+        {
+          "title": "La suite : un CDI chez Cikaba",
+          "paragraphs": [
+            "À la fin de mon alternance, je poursuis chez Cikaba en CDI. Cette embauche prolonge le travail commencé en 2023 et s'inscrit dans mon objectif de devenir développeur full-stack, tout en gardant une expertise en front-end."
           ]
         }
       ]

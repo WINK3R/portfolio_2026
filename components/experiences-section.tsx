@@ -42,7 +42,7 @@ export const experiences: Experience[] = [
     status: "Alternance",
     responsibility: "Développement et contribution produit",
     missions:
-      "Alternance commencée pendant ma troisième année de BUT et poursuivie en mastère, au sein de l'équipe produit d'une entreprise qui digitalise les processus QHSE. J'y développe le front-end des applications, avec les développeurs et l'équipe marketing, et je participe à l'amélioration des méthodes et des outils de l'équipe.",
+      "Alternance commencée pendant ma troisième année de BUT et poursuivie en mastère, au sein de l'équipe produit d'une entreprise qui digitalise les processus QHSE. J'y développe le front-end des applications, avec les développeurs et l'équipe marketing, et je participe à l'amélioration des méthodes et des outils de l'équipe. Je poursuivrai chez Cikaba en CDI à la fin de mon alternance.",
     duration: "3 ans",
     image: "/images/experiences/cikaba-banner.jpg",
     taskBadges: [
