@@ -40,16 +40,20 @@ function SkillCard({ skill }: Readonly<SkillCardProps>) {
   );
 }
 
-export function SkillsSection() {
+export function SkillsSection({
+  headingLevel: Heading = "h2",
+}: Readonly<{ headingLevel?: "h1" | "h2" }>) {
+  const GroupHeading = Heading === "h1" ? "h2" : "h3";
+
   return (
     <section
       id="skills"
       className="mt-4 py-14 text-white sm:mt-10 sm:py-24 lg:py-28"
     >
       <div className="mx-auto w-full max-w-7xl px-6 sm:px-10 lg:px-16">
-        <h2 className="text-center text-3xl font-semibold tracking-[-0.05em] text-black sm:text-5xl lg:text-6xl">
+        <Heading className="text-center text-3xl font-semibold tracking-[-0.05em] text-black sm:text-5xl lg:text-6xl">
           Mes compétences
-        </h2>
+        </Heading>
         <div className="mt-6 flex justify-center">
           <Link
             href="/competences/matrice"
@@ -73,9 +77,9 @@ export function SkillsSection() {
         </div>
 
         <div className="mt-14">
-          <h3 className="mt-2 text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
+          <GroupHeading className="mt-2 text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
             Compétences techniques
-          </h3>
+          </GroupHeading>
           <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {technicalSkills.map((skill) => (
               <SkillCard key={skill.slug} skill={skill} />
@@ -84,9 +88,9 @@ export function SkillsSection() {
         </div>
 
         <div className="mt-14">
-          <h3 className="mt-2 text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
+          <GroupHeading className="mt-2 text-2xl font-semibold tracking-[-0.05em] text-black sm:text-4xl">
             Compétences humaines
-          </h3>
+          </GroupHeading>
           <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {nonTechnicalSkills.map((skill) => (
               <SkillCard key={skill.slug} skill={skill} />

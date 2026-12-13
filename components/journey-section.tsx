@@ -26,22 +26,21 @@ const journeyItems: JourneyItem[] = [
   return second.content.timelineOrder - first.content.timelineOrder;
 });
 
-export function JourneySection() {
+export function JourneySection({
+  headingLevel: Heading = "h2",
+}: Readonly<{ headingLevel?: "h1" | "h2" }>) {
   return (
     <section
       id="parcours"
       className="relative mx-auto w-full max-w-7xl px-6 pb-16 pt-2 sm:px-10 lg:px-16 lg:pb-32"
     >
-      <span id="formation" className="absolute -top-24" />
-      <span id="experiences" className="absolute -top-24" />
-
       <div className="mx-auto max-w-3xl text-center">
         <p className="text-sm font-semibold uppercase tracking-[0.28em] text-black/36">
           Formation & expérience
         </p>
-        <h2 className="mt-3 text-3xl font-semibold tracking-[-0.05em] text-black sm:text-5xl lg:text-6xl">
+        <Heading className="mt-3 text-3xl font-semibold tracking-[-0.05em] text-black sm:text-5xl lg:text-6xl">
           Mon parcours
-        </h2>
+        </Heading>
         <p className="mt-5 text-base leading-7 text-black/52 sm:text-lg">
           Mes étapes les plus récentes en premier, de la formation aux
           expériences qui ont façonné mon profil.
@@ -73,8 +72,9 @@ export function JourneySection() {
 
             return (
               <li
-                key={`${item.type}-${item.content.title}`}
-                className="relative pl-8 sm:pl-12"
+                key={item.content.slug}
+                id={item.content.slug}
+                className="relative scroll-mt-28 pl-8 sm:pl-12"
               >
                 <span
                   aria-hidden="true"

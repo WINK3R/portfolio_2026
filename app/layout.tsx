@@ -14,8 +14,8 @@ const saansTrial = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Personal portfolio landing page",
+  title: "Lucas Delanier | Portfolio",
+  description: "Portfolio de Lucas Delanier, étudiant en ingénierie du logiciel : présentation, compétences, réalisations et parcours.",
 };
 
 export default function RootLayout({
@@ -25,7 +25,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="fr"
       className={cn("h-full", "antialiased", saansTrial.variable, "font-sans", geist.variable)}
     >
       <body className="min-h-full bg-white font-sans text-black">

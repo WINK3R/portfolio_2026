@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 export type Formation = {
+  slug: string;
   title: string;
   level: string;
   school: string;
@@ -14,8 +15,9 @@ export type Formation = {
 
 export const formations: Formation[] = [
   {
-    title: "BAC général",
-    level: "Spécialités Mathématiques / informatique",
+    slug: "baccalaureat",
+    title: "Baccalauréat général",
+    level: "Spécialités mathématiques et informatique",
     school: "Lycée Édouard Herriot",
     place: "Lyon 6ème",
     period: "2021",
@@ -26,11 +28,12 @@ export const formations: Formation[] = [
       "Un parcours général qui m'a donné une base scientifique solide et une première orientation vers les sujets informatiques.",
   },
   {
+    slug: "but-informatique",
     title: "BUT Informatique",
     level: "Développement d'applications",
     school: "Université Clermont Auvergne",
     place: "Clermont-Ferrand",
-    period: "2021 - 2024",
+    period: "2021 – 2024",
     timelineOrder: 2,
     logo: "/formation/uca.png",
     website: "https://www.uca.fr/",
@@ -38,11 +41,12 @@ export const formations: Formation[] = [
       "Une formation professionnalisante centrée sur le développement, les projets applicatifs, les bases de données et le travail en équipe.",
   },
   {
+    slug: "mastere-iscod",
     title: "Mastère Informatique",
     level: "Expert en ingénierie du logiciel - RNCP niveau 7",
     school: "ISCOD",
     place: "ISCOD",
-    period: "12 nov. 2024 — 30 nov. 2026",
+    period: "2024 – 2026",
     timelineOrder: 5,
     logo: "/formation/iscod.jpg",
     website: "https://www.iscod.fr/",
