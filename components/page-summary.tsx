@@ -9,8 +9,10 @@ export type SummaryItem = {
   children?: { id: string; label: string }[];
 };
 
+// Sans transition ni espace entre les liens : un fondu laisserait plusieurs
+// fonds visibles à la fois, et un espace éteindrait le survol entre deux liens.
 const linkClasses =
-  "block rounded-lg px-3 py-1.5 transition hover:bg-black/5 hover:text-black focus-visible:outline-2 focus-visible:outline-black aria-[current=location]:bg-black/[0.07] aria-[current=location]:font-semibold aria-[current=location]:text-black";
+  "block rounded-lg px-3 py-1.5 font-medium hover:text-black not-aria-[current=location]:hover:bg-black/5 focus-visible:outline-2 focus-visible:outline-black aria-[current=location]:bg-black/[0.07] aria-[current=location]:text-black";
 
 function SummaryLinks({
   items,
@@ -22,7 +24,7 @@ function SummaryLinks({
   onNavigate?: () => void;
 }>) {
   return (
-    <ul className="space-y-0.5 text-sm leading-5 text-black/65">
+    <ul className="text-sm leading-5 text-black/65">
       {items.map((item) => (
         <li key={item.id}>
           <a
@@ -34,7 +36,7 @@ function SummaryLinks({
             {item.label}
           </a>
           {item.children ? (
-            <ul className="ml-3 mt-0.5 space-y-0.5 border-l border-black/10 pl-1">
+            <ul className="ml-3 border-l border-black/10 pl-1">
               {item.children.map((child) => (
                 <li key={child.id}>
                   <a
