@@ -23,10 +23,26 @@ export type SkillIllustration = {
   caption: string;
 };
 
+/** Une suite d'étapes affichée sous forme de schéma. */
+export type SkillDiagram = {
+  title: string;
+  steps: { title: string; text: string }[];
+  caption?: string;
+};
+
+export type SkillCodeExcerpt = {
+  title: string;
+  source: string;
+  lines: string[];
+  explanation: string[];
+};
+
 export type SkillStory = {
   title: string;
   blocks: TextBlock[];
   illustration?: SkillIllustration;
+  diagram?: SkillDiagram;
+  codeExcerpts?: SkillCodeExcerpt[];
   resultImages?: SkillIllustration[];
   resultCarousel?: {
     title: string;
@@ -35,6 +51,24 @@ export type SkillStory = {
   result?: string[];
   valueAdded?: string[];
   relatedItems?: RelatedItem[];
+};
+
+export type SkillNews = {
+  title: string;
+  date: string;
+  source: { label: string; href: string };
+  summary: string[];
+  link: string[];
+};
+
+export type SkillPlan = {
+  targetLevel: SkillLevel;
+  horizon: string;
+  steps: {
+    label: string;
+    text: string;
+    resource?: { label: string; href: string };
+  }[];
 };
 
 export type SkillIconName =
@@ -63,6 +97,7 @@ export type Skill = {
   galleryImage: string;
   sections: {
     definition: TextBlock[];
+    news: SkillNews;
     proof: {
       intro: TextBlock[];
       stories: SkillStory[];
@@ -70,6 +105,7 @@ export type Skill = {
     };
     selfReview: TextBlock[];
     growth: TextBlock[];
+    plan: SkillPlan;
   };
   relatedProjects: RelatedItem[];
 };

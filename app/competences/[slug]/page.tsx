@@ -13,6 +13,12 @@ import {
 import { experiences } from "@/components/experiences-section";
 import { NavigationBar } from "@/components/navigation-bar";
 import { PageSummary } from "@/components/page-summary";
+import {
+  CodeExcerpt,
+  NewsCard,
+  ProgressPlan,
+  StepsDiagram,
+} from "@/components/skill-evidence";
 import { SkillIcon } from "@/components/skill-icon";
 import { SkillRating } from "@/components/skill-rating";
 import { SkillScreenshotsCarousel } from "@/components/skill-screenshots-carousel";
@@ -132,6 +138,10 @@ function Story({
         {story.illustration ? (
           <Illustration illustration={story.illustration} unoptimized />
         ) : null}
+        {story.diagram ? <StepsDiagram diagram={story.diagram} /> : null}
+        {story.codeExcerpts?.map((excerpt) => (
+          <CodeExcerpt key={excerpt.title} excerpt={excerpt} />
+        ))}
         {story.result ? (
           <section>
             <h4 className="mb-3 text-lg font-semibold text-black">
@@ -182,10 +192,11 @@ export default async function SkillDetailPage({ params }: SkillPageProps) {
     notFound();
   }
 
-  const { definition, proof, selfReview, growth } = skill.sections;
+  const { definition, news, proof, selfReview, growth, plan } = skill.sections;
   const { previous, next } = getNeighbours(allSkills, skill);
   const summaryItems = [
     { id: "definition", label: "Ma définition" },
+    { id: "actualite", label: "Dans l'actualité" },
     {
       id: "preuves",
       label: "Mes éléments de preuve",
@@ -195,7 +206,11 @@ export default async function SkillDetailPage({ params }: SkillPageProps) {
       })),
     },
     { id: "autocritique", label: "Mon autocritique" },
-    { id: "evolution", label: "Mon évolution" },
+    {
+      id: "evolution",
+      label: "Mon évolution",
+      children: [{ id: "plan", label: "Mon plan de progression" }],
+    },
     { id: "realisations", label: "Réalisations liées" },
   ];
 
@@ -245,13 +260,17 @@ export default async function SkillDetailPage({ params }: SkillPageProps) {
           </div>
 
           <div className="px-5 py-7 sm:px-8 sm:py-10 lg:px-12 lg:py-12">
-            <div className="grid gap-10 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-14">
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-14">
               <div>
                 <PageSummary items={summaryItems} />
               </div>
               <div className="space-y-14">
                 <DetailSection id="definition" title="Ma définition">
                   <TextBlocks blocks={definition} />
+                </DetailSection>
+
+                <DetailSection id="actualite" title="Dans l'actualité">
+                  <NewsCard news={news} />
                 </DetailSection>
 
                 <DetailSection id="preuves" title="Mes éléments de preuve">
@@ -282,6 +301,7 @@ export default async function SkillDetailPage({ params }: SkillPageProps) {
                   title="Mon évolution dans cette compétence"
                 >
                   <TextBlocks blocks={growth} />
+                  <ProgressPlan plan={plan} currentLevel={skill.level} />
                 </DetailSection>
 
                 <DetailSection id="realisations" title="Réalisations liées">
