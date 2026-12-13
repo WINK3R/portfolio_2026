@@ -60,6 +60,8 @@ export function NavigationMenu({
   const navRef = useRef<HTMLElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [openSubmenu, setOpenSubmenu] = useState<string | null>(null);
+  // Passage direct d'un sous-menu à l'autre : on échange les panneaux sans animation.
+  const [isSwitching, setIsSwitching] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
   const reduceMotion = useReducedMotion();
@@ -68,13 +70,28 @@ export function NavigationMenu({
     ease: [0.22, 1, 0.36, 1] as const,
   };
 
+  const submenuVariants = {
+    collapsed: (switching: boolean) => ({
+      height: 0,
+      transition: switching ? { duration: 0 } : transition,
+    }),
+    unfolded: { height: "auto", transition },
+  };
+
+  const showSubmenu = (label: string | null) => {
+    setIsSwitching(
+      label !== null && openSubmenu !== null && label !== openSubmenu,
+    );
+    setOpenSubmenu(label);
+  };
+
   const closeAll = () => {
     setMenuOpen(false);
     setOpenSubmenu(null);
   };
 
   const toggleSubmenu = (label: string) =>
-    setOpenSubmenu((current) => (current === label ? null : label));
+    showSubmenu(openSubmenu === label ? null : label);
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > 24);
@@ -124,7 +141,14 @@ export function NavigationMenu({
         <div className="hidden h-14 items-center justify-between gap-3 p-1.5 lg:flex">
           <Identity onNavigate={closeAll} />
 
-          <ul className="flex items-center">
+          <ul
+            className="flex items-center"
+            onPointerLeave={(event) => {
+              if (event.pointerType === "mouse") {
+                showSubmenu(null);
+              }
+            }}
+          >
             {items.map((item) => {
               const active = isActive(pathname, item.href);
               const expanded = openSubmenu === item.label;
@@ -136,18 +160,13 @@ export function NavigationMenu({
                   className="relative"
                   onPointerEnter={(event) => {
                     if (event.pointerType === "mouse") {
-                      setOpenSubmenu(item.groups ? item.label : null);
-                    }
-                  }}
-                  onPointerLeave={(event) => {
-                    if (event.pointerType === "mouse") {
-                      setOpenSubmenu(null);
+                      showSubmenu(item.groups ? item.label : null);
                     }
                   }}
                 >
                   <div
-                    className={`flex items-center rounded-full transition hover:bg-black/5 ${
-                      active ? "bg-black/[0.07]" : ""
+                    className={`flex items-center rounded-full hover:bg-black/10 ${
+                      expanded ? "bg-black/10" : active ? "bg-black/[0.07]" : ""
                     }`}
                   >
                     <Link
@@ -179,7 +198,7 @@ export function NavigationMenu({
                     ) : null}
                   </div>
 
-                  <AnimatePresence>
+                  <AnimatePresence custom={isSwitching}>
                     {item.groups && expanded ? (
                       <div
                         key={submenuId}
@@ -187,10 +206,11 @@ export function NavigationMenu({
                         className="absolute left-1/2 top-full -translate-x-1/2 pt-3"
                       >
                         <motion.div
-                          initial={collapsed}
-                          animate={unfolded}
-                          exit={collapsed}
-                          transition={transition}
+                          custom={isSwitching}
+                          variants={submenuVariants}
+                          initial={isSwitching ? false : "collapsed"}
+                          animate="unfolded"
+                          exit="collapsed"
                           className="overflow-hidden rounded-3xl bg-white shadow-[0_24px_60px_rgba(0,0,0,0.16)] ring-1 ring-black/8"
                         >
                           <div className="p-5">
