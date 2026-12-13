@@ -8,7 +8,7 @@ import frontEnd from "@/data/skills/front-end.json";
 import methodesAgiles from "@/data/skills/methodes-agiles.json";
 import resolutionDeProblemes from "@/data/skills/resolution-de-problemes.json";
 import travailEnEquipe from "@/data/skills/travail-en-equipe.json";
-import type { TextBlock } from "@/lib/content";
+import type { CodeSample, Diagram, TextBlock } from "@/lib/content";
 
 export type RelatedItem = {
   label: string;
@@ -23,26 +23,12 @@ export type SkillIllustration = {
   caption: string;
 };
 
-/** Une suite d'étapes affichée sous forme de schéma. */
-export type SkillDiagram = {
-  title: string;
-  steps: { title: string; text: string }[];
-  caption?: string;
-};
-
-export type SkillCodeExcerpt = {
-  title: string;
-  source: string;
-  lines: string[];
-  explanation: string[];
-};
-
 export type SkillStory = {
   title: string;
   blocks: TextBlock[];
   illustration?: SkillIllustration;
-  diagram?: SkillDiagram;
-  codeExcerpts?: SkillCodeExcerpt[];
+  diagram?: Diagram;
+  codeExcerpts?: CodeSample[];
   resultImages?: SkillIllustration[];
   resultCarousel?: {
     title: string;

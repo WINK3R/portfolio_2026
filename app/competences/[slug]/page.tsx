@@ -4,21 +4,17 @@ import { notFound } from "next/navigation";
 import {
   DetailSection,
   getNeighbours,
-  Paragraphs,
   PreviousNext,
   RelatedCards,
   TextBlocks,
   type RelatedCard,
 } from "@/components/detail-page";
+import { CodeExcerpt, StepsDiagram } from "@/components/evidence";
 import { experiences } from "@/components/experiences-section";
 import { NavigationBar } from "@/components/navigation-bar";
 import { PageSummary } from "@/components/page-summary";
-import {
-  CodeExcerpt,
-  NewsCard,
-  ProgressPlan,
-  StepsDiagram,
-} from "@/components/skill-evidence";
+import { Paragraphs } from "@/components/paragraphs";
+import { NewsCard, ProgressPlan } from "@/components/skill-evidence";
 import { SkillIcon } from "@/components/skill-icon";
 import { SkillRating } from "@/components/skill-rating";
 import { SkillScreenshotsCarousel } from "@/components/skill-screenshots-carousel";

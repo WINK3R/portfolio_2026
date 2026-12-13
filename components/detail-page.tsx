@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { CodeExcerpt, StepsDiagram } from "@/components/evidence";
+import { Paragraphs } from "@/components/paragraphs";
 import type { TextBlock } from "@/lib/content";
 
 export function DetailSection({
@@ -26,11 +28,14 @@ export function DetailSection({
   );
 }
 
-export function Paragraphs({ items }: Readonly<{ items: string[] }>) {
+/** Les paragraphes d'un bloc, suivis de ses preuves éventuelles. */
+function BlockContent({ block }: Readonly<{ block: TextBlock }>) {
   return (
-    <div className="max-w-[68ch] space-y-4 text-pretty text-base leading-7 text-black/75 sm:text-[1.0625rem] sm:leading-8">
-      {items.map((paragraph, index) => (
-        <p key={index}>{paragraph}</p>
+    <div className="space-y-7">
+      <Paragraphs items={block.paragraphs} />
+      {block.diagram ? <StepsDiagram diagram={block.diagram} /> : null}
+      {block.codeExcerpts?.map((excerpt) => (
+        <CodeExcerpt key={excerpt.title} excerpt={excerpt} />
       ))}
     </div>
   );
@@ -53,7 +58,7 @@ export function TextBlocks({
               {block.title}
             </Heading>
           ) : null}
-          <Paragraphs items={block.paragraphs} />
+          <BlockContent block={block} />
         </div>
       ))}
     </div>
@@ -80,7 +85,7 @@ export function StepBlocks({ blocks }: Readonly<{ blocks: TextBlock[] }>) {
           <h3 className="mb-3 text-balance pt-0.5 text-xl font-semibold tracking-[-0.02em] text-black sm:pt-1.5">
             {block.title}
           </h3>
-          <Paragraphs items={block.paragraphs} />
+          <BlockContent block={block} />
         </li>
       ))}
     </ol>
