@@ -252,7 +252,7 @@
             {
               "title": "Le problème rencontré",
               "paragraphs": [
-                "Chez Cikaba, je suis intervenu sur un problème de lenteur lors du chargement d'une liste d'entreprises. L'utilisateur devait pouvoir parcourir cette liste, mais l'attente avant son affichage dégradait l'utilisation de l'interface. Même si le problème était visible dans le front-end, sa résolution nécessitait une intervention sur les données préparées par le serveur."
+                "Chez Cikaba, je suis intervenu sur un problème de lenteur lors du chargement d'une liste d'entreprises. L'utilisateur devait pouvoir parcourir cette liste, mais il devait attendre plus de 20 secondes avant son affichage, ce qui dégradait fortement l'utilisation de l'interface. Même si le problème était visible dans le front-end, sa résolution nécessitait une intervention sur les données préparées par le serveur."
               ]
             },
             {
@@ -272,7 +272,7 @@
             {
               "title": "Le gain observé",
               "paragraphs": [
-                "Après cette intervention, le traitement de la requête était sensiblement plus rapide et la liste s'affichait plus rapidement dans le front-end. Le gain observé portait donc à la fois sur la réponse du serveur et sur la réactivité du parcours utilisateur."
+                "Avant mon intervention, la liste mettait plus de 20 secondes à s'afficher. Avec la nouvelle route, son affichage est devenu presque instantané. Le gain portait donc à la fois sur la réponse du serveur et sur la réactivité du parcours utilisateur."
               ]
             },
             {
@@ -284,13 +284,13 @@
           ],
           "illustration": {
             "src": "/images/competences/back-end/company-list-optimization.png",
-            "alt": "Comparaison illustrative : GET /companies charge les images et les entités liées, tandis que GET /companies/lite renvoie uniquement les informations de la ligne. Les durées fictives de 3 200 ms et 400 ms illustrent le principe d'allègement.",
+            "alt": "Comparaison illustrative : GET /companies charge les images et les entités liées, et la liste s'affiche en plus de 20 secondes. GET /companies/lite renvoie uniquement les informations de la ligne, et l'affichage est presque instantané.",
             "width": 2560,
             "height": 2356,
-            "caption": "Les informations réelles appartiennent à Cikaba. Les routes, payloads et durées sont donc fictifs et illustrent simplement le principe. Cliquez sur l'image pour l'agrandir."
+            "caption": "Les informations réelles appartiennent à Cikaba. Les routes et les payloads sont donc fictifs. Les durées correspondent à l'ordre de grandeur que j'ai constaté. Cliquez sur l'image pour l'agrandir."
           },
           "result": [
-            "La nouvelle route renvoie des objets allégés, limités aux informations nécessaires à chaque ligne de la liste d'entreprises. La suppression des données inutiles à cet affichage a réduit la lenteur du traitement de la requête et accéléré l'apparition de la liste dans l'interface. Le résultat est une amélioration observable des performances sur ce parcours."
+            "Le chargement de la liste d'entreprises est passé de plus de 20 secondes à un affichage presque instantané. La nouvelle route renvoie des objets allégés, limités aux informations nécessaires à chaque ligne, au lieu d'entités complètes avec leurs images et leurs données liées."
           ],
           "valueAdded": [
             "Ma contribution a consisté à relier un problème rencontré dans l'interface à la conception de la réponse d'API, puis à définir et mettre en place une route adaptée au besoin. Cette intervention illustre ma capacité à dépasser le périmètre du front-end pour faire évoluer les échanges avec le serveur et améliorer les performances d'une fonctionnalité existante."
