@@ -105,7 +105,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -183,7 +183,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Gliint",
@@ -204,6 +204,10 @@
       {
         "label": "SFHelper",
         "href": "/projects/sfhelper"
+      },
+      {
+        "label": "INRAE",
+        "href": "/parcours#inrae"
       }
     ]
   },
@@ -321,7 +325,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           }
@@ -351,7 +355,19 @@
       },
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
+      },
+      {
+        "label": "JustMusic",
+        "href": "/projects/justmusic"
+      },
+      {
+        "label": "Canap",
+        "href": "/projects/canap"
+      },
+      {
+        "label": "Squad",
+        "href": "/projects/squad"
       }
     ]
   },
@@ -427,7 +443,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -458,7 +474,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -539,7 +555,7 @@
       },
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Gliint",
@@ -552,6 +568,14 @@
       {
         "label": "Portfolio personnel",
         "href": "/"
+      },
+      {
+        "label": "Canap",
+        "href": "/projects/canap"
+      },
+      {
+        "label": "INRAE",
+        "href": "/parcours#inrae"
       }
     ]
   },
@@ -602,7 +626,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -689,7 +713,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Squad",
@@ -772,7 +796,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -842,7 +866,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Gliint",
@@ -858,6 +882,14 @@
       },
       {
         "label": "Exercice Kanban"
+      },
+      {
+        "label": "JustMusic",
+        "href": "/projects/justmusic"
+      },
+      {
+        "label": "Canap",
+        "href": "/projects/canap"
       }
     ]
   },
@@ -944,7 +976,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           }
@@ -979,7 +1011,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Projets IUT"
@@ -1046,7 +1078,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -1075,7 +1107,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           }
@@ -1107,7 +1139,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Gliint",
@@ -1122,6 +1154,10 @@
       },
       {
         "label": "Exercice Kanban"
+      },
+      {
+        "label": "Squad",
+        "href": "/projects/squad"
       }
     ]
   },
@@ -1188,7 +1224,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -1268,7 +1304,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "SFHelper",
@@ -1365,7 +1401,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -1432,7 +1468,7 @@
       },
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       }
     ]
   },
@@ -1484,7 +1520,7 @@
             "relatedItems": [
               {
                 "label": "Expériences Cikaba",
-                "href": "/#experiences"
+                "href": "/parcours#cikaba"
               }
             ]
           },
@@ -1542,7 +1578,7 @@
     "relatedProjects": [
       {
         "label": "Expériences Cikaba",
-        "href": "/#experiences"
+        "href": "/parcours#cikaba"
       },
       {
         "label": "Gliint",
@@ -1559,6 +1595,10 @@
       {
         "label": "Squad",
         "href": "/projects/squad"
+      },
+      {
+        "label": "INRAE",
+        "href": "/parcours#inrae"
       }
     ]
   }

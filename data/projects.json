@@ -65,12 +65,41 @@
         "Enfin, l'application doit encore être éprouvée dans des conditions réelles. Les tests automatisés sécurisent des comportements connus, mais ils ne remplacent ni la diversité des contenus publiés ni les retours d'un nombre significatif d'utilisateurs. Mon niveau de confiance est donc élevé sur la structure actuelle et plus mesuré sur l'adéquation commerciale, qui reste à démontrer."
       ]
     },
-    "stack": ["Next.js", "Supabase", "Vercel", "Stripe"],
+    "stack": [
+      "Next.js",
+      "Supabase",
+      "Vercel",
+      "Stripe"
+    ],
     "skills": [
-      { "label": "Front-end", "href": "/competences/front-end" },
-      { "label": "Design UI/UX", "href": "/competences/design-ui-ux" },
-      { "label": "Architecture logicielle", "href": "/competences/architecture-logicielle" },
-      { "label": "Déploiement & DevOps", "href": "/competences/deploiement-devops" }
+      {
+        "label": "Front-end",
+        "href": "/competences/front-end"
+      },
+      {
+        "label": "Design UI/UX",
+        "href": "/competences/design-ui-ux"
+      },
+      {
+        "label": "Architecture logicielle",
+        "href": "/competences/architecture-logicielle"
+      },
+      {
+        "label": "Déploiement & DevOps",
+        "href": "/competences/deploiement-devops"
+      },
+      {
+        "label": "Adaptabilité",
+        "href": "/competences/adaptabilite"
+      },
+      {
+        "label": "Autonomie",
+        "href": "/competences/autonomie"
+      },
+      {
+        "label": "Résolution de problèmes",
+        "href": "/competences/resolution-de-problemes"
+      }
     ]
   },
   {
@@ -137,14 +166,42 @@
         "Je porterais aussi plus tôt les sujets de modération et de confidentialité. Ils sont moins visibles qu'un écran ou qu'une intégration Spotify, mais ils font partie du produit dès la première publication créée par un utilisateur. Cette prise de recul ne diminue pas la valeur de la version réalisée. Elle montre plutôt le passage entre un projet mobile fonctionnel et un service social suffisamment robuste pour être maintenu dans la durée."
       ]
     },
-    "stack": ["Flutter", "Firebase", "Figma", "Google Auth", "Spotify API"],
+    "stack": [
+      "Flutter",
+      "Firebase",
+      "Figma",
+      "Google Auth",
+      "Spotify API"
+    ],
     "skills": [
-      { "label": "Front-end", "href": "/competences/front-end" },
-      { "label": "Back-end", "href": "/competences/back-end" },
-      { "label": "Design UI/UX", "href": "/competences/design-ui-ux" },
-      { "label": "Architecture logicielle", "href": "/competences/architecture-logicielle" },
-      { "label": "Méthodes agiles", "href": "/competences/methodes-agiles" },
-      { "label": "Travail en équipe", "href": "/competences/travail-en-equipe" }
+      {
+        "label": "Front-end",
+        "href": "/competences/front-end"
+      },
+      {
+        "label": "Back-end",
+        "href": "/competences/back-end"
+      },
+      {
+        "label": "Design UI/UX",
+        "href": "/competences/design-ui-ux"
+      },
+      {
+        "label": "Architecture logicielle",
+        "href": "/competences/architecture-logicielle"
+      },
+      {
+        "label": "Méthodes agiles",
+        "href": "/competences/methodes-agiles"
+      },
+      {
+        "label": "Travail en équipe",
+        "href": "/competences/travail-en-equipe"
+      },
+      {
+        "label": "Déploiement & DevOps",
+        "href": "/competences/deploiement-devops"
+      }
     ]
   },
   {
@@ -210,13 +267,32 @@
         "Enfin, le choix d'une application iOS native offre une bonne maîtrise de l'expérience, mais limite naturellement la disponibilité à une plateforme. Ce choix était pertinent pour approfondir Swift et les usages iOS. Dans une perspective produit, il faudrait toutefois comparer le coût d'une version Android séparée avec celui d'une base multiplateforme avant de poursuivre le développement."
       ]
     },
-    "stack": ["Swift", "Firebase", "TMDB API"],
+    "stack": [
+      "Swift",
+      "Firebase",
+      "TMDB API"
+    ],
     "skills": [
-      { "label": "Front-end", "href": "/competences/front-end" },
-      { "label": "Back-end", "href": "/competences/back-end" },
-      { "label": "Design UI/UX", "href": "/competences/design-ui-ux" },
-      { "label": "Architecture logicielle", "href": "/competences/architecture-logicielle" },
-      { "label": "Résolution de problèmes", "href": "/competences/resolution-de-problemes" }
+      {
+        "label": "Front-end",
+        "href": "/competences/front-end"
+      },
+      {
+        "label": "Back-end",
+        "href": "/competences/back-end"
+      },
+      {
+        "label": "Design UI/UX",
+        "href": "/competences/design-ui-ux"
+      },
+      {
+        "label": "Architecture logicielle",
+        "href": "/competences/architecture-logicielle"
+      },
+      {
+        "label": "Résolution de problèmes",
+        "href": "/competences/resolution-de-problemes"
+      }
     ]
   },
   {
@@ -287,13 +363,37 @@
         "Je renforcerais enfin l'observabilité avant d'ajouter des fonctions communautaires. Lorsqu'une action traverse trois technologies, un simple message d'erreur côté mobile ne suffit pas pour comprendre son origine. Des identifiants de corrélation, des journaux structurés et des métriques sur les créations de salons rendraient le système plus facile à maintenir et à fiabiliser."
       ]
     },
-    "stack": ["React Native", "Spring Boot", "Python", "Discord Bot"],
+    "stack": [
+      "React Native",
+      "Spring Boot",
+      "Python",
+      "Discord Bot"
+    ],
     "skills": [
-      { "label": "Front-end", "href": "/competences/front-end" },
-      { "label": "Back-end", "href": "/competences/back-end" },
-      { "label": "Architecture logicielle", "href": "/competences/architecture-logicielle" },
-      { "label": "Résolution de problèmes", "href": "/competences/resolution-de-problemes" },
-      { "label": "Adaptabilité", "href": "/competences/adaptabilite" }
+      {
+        "label": "Front-end",
+        "href": "/competences/front-end"
+      },
+      {
+        "label": "Back-end",
+        "href": "/competences/back-end"
+      },
+      {
+        "label": "Architecture logicielle",
+        "href": "/competences/architecture-logicielle"
+      },
+      {
+        "label": "Résolution de problèmes",
+        "href": "/competences/resolution-de-problemes"
+      },
+      {
+        "label": "Adaptabilité",
+        "href": "/competences/adaptabilite"
+      },
+      {
+        "label": "Déploiement & DevOps",
+        "href": "/competences/deploiement-devops"
+      }
     ]
   },
   {
@@ -358,13 +458,35 @@
         "Enfin, les visites hebdomadaires ne suffisent pas à prouver que les utilisateurs terminent leur planification ou comprennent tous les résultats. La prochaine étape de recul serait donc d'observer les parcours de manière respectueuse, de recueillir quelques retours directs et de mesurer les endroits où une personne abandonne ou corrige plusieurs fois la même donnée."
       ]
     },
-    "stack": ["Next.js", "Vercel"],
+    "stack": [
+      "Next.js",
+      "Vercel"
+    ],
     "skills": [
-      { "label": "Front-end", "href": "/competences/front-end" },
-      { "label": "Architecture logicielle", "href": "/competences/architecture-logicielle" },
-      { "label": "Résolution de problèmes", "href": "/competences/resolution-de-problemes" },
-      { "label": "Déploiement & DevOps", "href": "/competences/deploiement-devops" },
-      { "label": "Autonomie", "href": "/competences/autonomie" }
+      {
+        "label": "Front-end",
+        "href": "/competences/front-end"
+      },
+      {
+        "label": "Architecture logicielle",
+        "href": "/competences/architecture-logicielle"
+      },
+      {
+        "label": "Résolution de problèmes",
+        "href": "/competences/resolution-de-problemes"
+      },
+      {
+        "label": "Déploiement & DevOps",
+        "href": "/competences/deploiement-devops"
+      },
+      {
+        "label": "Autonomie",
+        "href": "/competences/autonomie"
+      },
+      {
+        "label": "Adaptabilité",
+        "href": "/competences/adaptabilite"
+      }
     ]
   }
 ]
