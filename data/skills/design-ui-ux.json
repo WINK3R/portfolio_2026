@@ -3,7 +3,7 @@
   "category": "technique",
   "title": "Design UI/UX",
   "description": "Conception d'interfaces modernes, cohérentes et adaptées aux besoins des utilisateurs, de l'analyse du besoin jusqu'à leur intégration, avec une maîtrise avancée de Figma.",
-  "level": 5,
+  "level": 4,
   "accentColor": "#FF7A90",
   "icon": "PaintBrushIcon",
   "heroImage": "/images/illustration-3.png",
@@ -36,6 +36,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "Figma ouvre son espace de travail aux agents d'IA",
+      "date": "24 mars 2026",
+      "source": {
+        "label": "Figma, Agents, meet the Figma canvas",
+        "href": "https://www.figma.com/blog/the-figma-canvas-is-now-open-to-agents/"
+      },
+      "summary": [
+        "Figma a annoncé que des agents d'IA peuvent désormais créer et modifier directement des éléments dans un fichier, grâce à son serveur MCP. Jusqu'ici, ces agents servaient surtout à lire une maquette pour produire du code.",
+        "Les agents s'appuient sur les composants et les variables du design system. Les équipes peuvent aussi leur fournir des consignes écrites qui décrivent leurs règles de conception."
+      ],
+      "link": [
+        "J'utilise déjà le MCP de Figma pour transmettre mes maquettes à des agents de développement. Cette annonce prolonge donc une pratique que je connais.",
+        "Elle renforce surtout l'intérêt d'un design system bien construit. Un agent reproduit les règles qu'on lui donne : si les variables et les variantes sont incohérentes, il multiplie les incohérences. Le travail du designer se déplace vers la définition de ces règles et la validation auprès des utilisateurs."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -290,6 +306,24 @@
         "paragraphs": [
           "Je considère donc que mon principal axe de progression ne concerne plus uniquement la maîtrise des outils, mais davantage la validation de mes choix auprès de véritables utilisateurs."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Le design UI/UX est la compétence qui distingue le plus mon profil de celui d'un développeur front-end classique. Elle me permet d'intervenir avant le développement, de proposer une solution à mon Product Owner, puis de la réaliser moi-même."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai appris Figma progressivement, par la pratique. Ma première version du dashboard de Cikaba était surtout visuelle. La refonte réalisée environ trois ans plus tard repose sur des variables, des modes et des composants. La maîtrise de l'outil a été plus rapide que celle des méthodes UX, que je n'ai pas encore pratiquées de façon structurée."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de construire les règles avant les écrans. Quelques variables de couleurs et d'espacements, ainsi que des composants bien nommés, font gagner plus de temps qu'une première maquette très aboutie. Et il faut montrer tôt son travail, car une interface évidente pour son auteur ne l'est pas toujours pour les autres."
+        ]
       }
     ],
     "growth": [
@@ -321,7 +355,33 @@
           "Mon objectif est de continuer à développer un profil associant la réflexion UI/UX, la maîtrise avancée des outils de conception et les compétences techniques nécessaires pour transformer ces maquettes en applications fonctionnelles."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Suivre les modules de recherche utilisateur et de tests d'utilisabilité du certificat UX de Google.",
+          "resource": {
+            "label": "Google UX Design, Coursera",
+            "href": "https://www.coursera.org/professional-certificates/google-ux-design"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Organiser un premier test sur Gliint avec cinq personnes : créer une page, ajouter un contenu et retrouver une statistique, sans aide de ma part."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, proposer au Product Owner un court test utilisateur avant le développement d'une fonctionnalité importante, puis en présenter les résultats à l'équipe."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre le taux de réussite de chaque tâche et le nombre de blocages observés, puis comparer ces résultats avant et après correction."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {

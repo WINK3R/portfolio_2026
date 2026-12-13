@@ -3,7 +3,7 @@
   "category": "technique",
   "title": "Architecture logicielle",
   "description": "Conception et organisation d'applications maintenables, modulaires et évolutives, en m'appuyant sur les principes SOLID, les design patterns et la séparation des responsabilités.",
-  "level": 4,
+  "level": 3.5,
   "accentColor": "#7C5CFF",
   "icon": "Square3Stack3DIcon",
   "heroImage": "/images/illustration-1.png",
@@ -33,6 +33,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "Cloudflare cloisonne ses services pour limiter l'effet d'une panne",
+      "date": "1er mai 2026",
+      "source": {
+        "label": "Cloudflare, Code Orange: Fail Small is complete",
+        "href": "https://blog.cloudflare.com/code-orange-fail-small-complete/"
+      },
+      "summary": [
+        "Après deux pannes mondiales en novembre et décembre 2025, Cloudflare a mené un programme d'architecture nommé « Fail Small ». L'entreprise a annoncé son achèvement le 1er mai 2026.",
+        "Les équipes ont supprimé des dépendances inutiles à l'exécution, prévu un comportement de secours avec la dernière configuration valide et commencé à séparer certains services en copies indépendantes. Les changements sont désormais déployés progressivement, avec un retour arrière automatique."
+      ],
+      "link": [
+        "L'échelle n'est pas la mienne, mais la question est la même : lorsqu'un élément change ou tombe en panne, quelles autres parties sont touchées ?",
+        "C'est l'envers du package partagé que j'ai conçu chez Cikaba. Mutualiser évite la duplication, mais une erreur peut atteindre toutes les applications qui l'utilisent. Je dois donc associer la mutualisation à des versions, à une compatibilité vérifiée et à une mise à jour progressive des applications."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -118,6 +134,28 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Avant et après la mutualisation",
+            "steps": [
+              {
+                "title": "Avant",
+                "text": "Deux applications possèdent chacune leur composant de formulaire. Une correction doit être faite deux fois."
+              },
+              {
+                "title": "Package privé",
+                "text": "Un composant d'affichage et un service chargé des interactions et des appels aux API sont regroupés dans une seule base de code."
+              },
+              {
+                "title": "GitLab Package Registry",
+                "text": "Le package est publié dans un registre privé, accessible avec un token."
+              },
+              {
+                "title": "Après",
+                "text": "Chaque application installe le package. La logique commune n'est plus maintenue qu'à un seul endroit."
+              }
+            ],
+            "caption": "Schéma simplifié, sans détail interne à l'entreprise."
+          },
           "result": [
             "Cette réalisation a permis de concevoir un composant de formulaire mutualisé au sein d'un package privé, destiné à être utilisé par plusieurs applications de Cikaba. La logique commune d'affichage et d'interaction a ainsi été regroupée dans une base partagée, avec une organisation séparant davantage les composants d'interface des services chargés des traitements et des appels API.",
             "La gestion de l'accès au package via GitLab a également fait partie du travail, avec une attention particulière portée aux autorisations nécessaires pour les applications consommatrices."
@@ -188,6 +226,32 @@
             "height": 1684,
             "caption": "Schéma simplifié de Gliint. Les services utilisent une interface commune : l'adaptateur de scraping a été remplacé par celui de l'API officielle sans changer ce contrat. Cliquer sur le schéma pour l'agrandir."
           },
+          "codeExcerpts": [
+            {
+              "title": "Extrait de code : le contrat que chaque fournisseur doit respecter",
+              "source": "Gliint, provider.types.ts et provider-registry.tsx. Extraits raccourcis, commentaires ajoutés pour le portfolio.",
+              "lines": [
+                "// Le contrat : une clé, une définition et un état de départ.",
+                "export interface ManagedProviderModule<",
+                "  TKey extends ManagedFlowProviderKey = ManagedFlowProviderKey,",
+                "> {",
+                "  key: TKey;",
+                "  definition: ManagedProviderDefinition<TKey>;",
+                "  createInitialState: () => FlowStateByProviderKey[TKey];",
+                "}",
+                "",
+                "// Le registre parcourt les modules sans connaître leurs particularités.",
+                "export const flowProviderDefinitions: FlowProviderDefinition[] = [",
+                "  ...managedProviderModules.map((module) => module.definition),",
+                "  ...unmanagedProviderDefinitions,",
+                "];"
+              ],
+              "explanation": [
+                "Le même principe s'applique à l'ajout de contenus dans Gliint. Dix modules respectent ce contrat, dont YouTube, Spotify, Deezer, Instagram et TikTok. L'interface qui affiche le catalogue travaille avec le registre, pas avec chaque service.",
+                "Pour ajouter un fournisseur, je crée son module puis je l'inscris dans la liste. TypeScript signale les éléments manquants avant l'exécution. Le coût est réel : il faut comprendre le contrat avant d'écrire un premier fournisseur. Il se justifie ici par leur nombre, il serait excessif pour un seul."
+              ]
+            }
+          ],
           "result": [
             "J'ai structuré Gliint autour d'une séparation entre le front-end et le back-end, en organisant les responsabilités côté serveur entre les contrôleurs, les services et les repositories.",
             "J'ai également utilisé des interfaces pour définir des contrats communs et limiter les dépendances directes aux implémentations des fournisseurs de données. Cette organisation fournit une base modulaire dans laquelle les différentes parties de l'application possèdent des responsabilités identifiées."
@@ -228,6 +292,24 @@
         "paragraphs": [
           "Je considère également que je manque encore d'expérience sur les décisions d'architecture à grande échelle, notamment lorsque plusieurs services, applications ou équipes doivent évoluer ensemble sur une longue période. Je suis à l'aise avec les principes fondamentaux, mais je souhaite encore gagner en recul sur les conséquences à long terme de certains choix techniques."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "L'architecture est une compétence transversale dans mon profil. Elle relie mon travail sur les composants front-end, mes projets back-end et les décisions que je prends seul sur Gliint. Elle prend davantage d'importance à mesure que j'interviens sur des sujets qui dépassent un seul écran."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai appris les principes assez vite en formation, mais il m'a fallu des cas réels pour savoir quand les utiliser. Le package partagé de Cikaba et le changement de fournisseur dans Gliint m'ont davantage fait progresser que l'étude des design patterns seule."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille d'attendre un deuxième cas d'usage avant de créer une abstraction. Une petite duplication est facile à corriger, alors qu'un mauvais contrat utilisé partout coûte cher à modifier. Avant d'ajouter une couche, il faut pouvoir expliquer quel changement elle rend plus simple."
+        ]
       }
     ],
     "growth": [
@@ -259,7 +341,33 @@
           "Je souhaite surtout développer une approche plus pragmatique : ne pas chercher à construire l'architecture la plus élaborée possible, mais choisir celle qui répond le mieux aux besoins du projet et qui reste compréhensible pour les développeurs amenés à travailler dessus."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Étudier les compromis d'architecture avec le livre Fundamentals of Software Architecture, de Mark Richards et Neal Ford, et revoir les design patterns à partir de cas concrets.",
+          "resource": {
+            "label": "Patrons de conception, Refactoring.Guru",
+            "href": "https://refactoring.guru/fr/design-patterns"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Rédiger une courte fiche de décision pour chaque choix structurant de Gliint et de Squad : le besoin, les options comparées, le choix et ses inconvénients."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, suivre les évolutions du package partagé, puis préparer et présenter à l'équipe une décision d'architecture qui concerne plusieurs applications."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Compter le nombre de fichiers à modifier pour ajouter un fournisseur ou un type de champ, et relire chaque décision six mois plus tard pour vérifier si elle reste justifiée."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {
@@ -279,7 +387,8 @@
       "href": "/projects/sfhelper"
     },
     {
-      "label": "Exercice Kanban"
+      "label": "PMT Project (Kanban)",
+      "href": "/competences/back-end#anecdote-1"
     },
     {
       "label": "JustMusic",

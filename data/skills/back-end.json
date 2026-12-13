@@ -3,7 +3,7 @@
   "category": "technique",
   "title": "Développement back-end",
   "description": "Conception d'API, gestion des données et développement de logiques métier pour assurer le bon fonctionnement d'une application.",
-  "level": 3.5,
+  "level": 3,
   "accentColor": "#22A06B",
   "icon": "ServerStackIcon",
   "heroImage": "/images/illustration-2.png",
@@ -37,6 +37,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "Le contrôle d'accès reste le premier risque des applications web",
+      "date": "11 novembre 2025",
+      "source": {
+        "label": "The Register, OWASP Top 10: Broken access control still tops app security list",
+        "href": "https://www.theregister.com/2025/11/11/new_owasp_top_ten_broken/"
+      },
+      "summary": [
+        "L'OWASP, la fondation de référence sur la sécurité des applications, a publié l'édition 2025 de son classement des dix principaux risques, la première depuis 2021. Le contrôle d'accès défaillant conserve la première place.",
+        "Cette catégorie regroupe par exemple les API qui oublient de vérifier les droits ou les pages privilégiées accessibles en devinant leur adresse. Le conseil principal de l'OWASP est de tout refuser par défaut, sauf pour les ressources publiques."
+      ],
+      "link": [
+        "Cette actualité rejoint la principale difficulté de mon projet PMT : être connecté ne suffit pas pour avoir le droit d'agir sur une ressource. La vérification doit se faire côté serveur, en fonction de l'appartenance à l'espace et du rôle.",
+        "Je retrouve le même besoin chez Cikaba, où certaines ressources envoyées au front-end dépendent des autorisations de l'utilisateur. C'est pour cette raison que la sécurité des accès figure en tête de mon plan de progression."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -100,6 +116,74 @@
               ]
             }
           ],
+          "codeExcerpts": [
+            {
+              "title": "Extrait de code : vérifier les droits avant de supprimer un ticket",
+              "source": "PMT Project, TaskService.java. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+              "lines": [
+                "@Transactional",
+                "public TaskResponse delete(UUID id, Authentication auth) {",
+                "  Task task = taskRepository.findById(id)",
+                "      .orElseThrow(() -> new IllegalArgumentException(\"Task not found\"));",
+                "",
+                "  // L'utilisateur vient du token, pas des données de l'interface.",
+                "  User user = userRepository.findByEmail(auth.getName())",
+                "      .orElseThrow(() -> new IllegalArgumentException(\"User not found\"));",
+                "",
+                "  // 1. Est-il membre de l'espace auquel appartient le ticket ?",
+                "  UUID projectId = task.getProject().getId();",
+                "  ProjectMembership membership = projectMembershipRepository",
+                "      .findByProjectIdWithUser(projectId).stream()",
+                "      .filter(pm -> pm.getUser().getId().equals(user.getId()))",
+                "      .findFirst()",
+                "      .orElseThrow(() -> new SecurityException(",
+                "          \"You are not a member of this project\"));",
+                "",
+                "  // 2. Son rôle autorise-t-il la suppression ?",
+                "  ProjectMembership.Role role = membership.getRole();",
+                "  if (role != ProjectMembership.Role.OWNER",
+                "      && role != ProjectMembership.Role.ADMIN) {",
+                "    throw new SecurityException(",
+                "        \"Only OWNER or ADMINISTRATOR can delete tasks\");",
+                "  }",
+                "",
+                "  taskRepository.delete(task);",
+                "  return new TaskResponse(task);",
+                "}"
+              ],
+              "explanation": [
+                "La suppression demande deux contrôles successifs : l'appartenance à l'espace, puis le rôle. Un bouton masqué dans l'interface ne suffit pas, car une requête peut être envoyée sans passer par l'écran.",
+                "Les cas de refus sont couverts par des tests : utilisateur extérieur à l'espace, rôle insuffisant, ticket introuvable. Au total, le back-end de PMT Project compte 110 méthodes de test."
+              ]
+            },
+            {
+              "title": "Extrait de code : une seule responsabilité pour l'envoi d'e-mail",
+              "source": "PMT Project, TaskAssigneeChangedListener.java. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+              "lines": [
+                "@Component",
+                "public class TaskAssigneeChangedListener {",
+                "",
+                "  private final MailService mailService;",
+                "",
+                "  // L'e-mail part seulement si la modification est bien enregistrée.",
+                "  @TransactionalEventListener(phase = TransactionPhase.AFTER_COMMIT)",
+                "  public void handle(TaskAssigneeChangedEvent event) {",
+                "    try {",
+                "      mailService.sendAssigneeChangedEmail(event);",
+                "    } catch (MailException ex) {",
+                "      // Une panne d'e-mail ne doit pas annuler la mise à jour du ticket.",
+                "      log.error(\"Failed to send assignee email for task {}\",",
+                "          event.taskId(), ex);",
+                "    }",
+                "  }",
+                "}"
+              ],
+              "explanation": [
+                "Quand un ticket change de responsable, le service publie un événement et ne s'occupe pas de l'e-mail. C'est cette classe, dont c'est le seul rôle, qui prévient la personne concernée.",
+                "Cette séparation apporte deux bénéfices concrets : la règle métier se teste sans serveur de messagerie, et une erreur d'envoi ne bloque pas l'utilisateur."
+              ]
+            }
+          ],
           "result": [
             "Au terme du projet, j'ai obtenu une application de gestion de tickets disposant d'un back-end permettant de gérer les espaces de travail, les invitations par e-mail, les tickets, leur organisation dans un tableau Kanban et les autorisations des utilisateurs.",
             "Ce projet m'a permis de mettre en pratique plusieurs compétences techniques dans une même réalisation : le développement d'API avec Spring Boot, l'utilisation de PostgreSQL, la gestion de l'authentification par tokens et la prise en compte des permissions dans les traitements côté serveur. Il m'a également permis de comprendre comment différentes fonctionnalités qui semblent indépendantes doivent finalement fonctionner ensemble pour constituer une application cohérente."
@@ -157,7 +241,8 @@
           ],
           "relatedItems": [
             {
-              "label": "Exercice Kanban"
+              "label": "PMT Project (Kanban)",
+              "href": "/competences/back-end#anecdote-1"
             }
           ]
         },
@@ -232,7 +317,9 @@
         "title": "Mieux séparer les responsabilités",
         "paragraphs": [
           "Avec le recul, l'un de mes principaux axes d'amélioration concerne la séparation des responsabilités dans le code. Lorsque je développe seul une application, j'ai parfois tendance à me concentrer d'abord sur le fait que la fonctionnalité fonctionne correctement.",
-          "Pourtant, je sais qu'une bonne organisation du code est essentielle pour éviter de mélanger les différentes responsabilités et pour simplifier la maintenance. Je souhaite notamment mieux appliquer les principes SOLID, en particulier le principe de responsabilité unique, afin de construire des services et des composants plus ciblés, plus faciles à tester et moins risqués à faire évoluer."
+          "Pourtant, je sais qu'une bonne organisation du code est essentielle pour éviter de mélanger les différentes responsabilités et pour simplifier la maintenance. Je souhaite notamment mieux appliquer les principes SOLID, en particulier le principe de responsabilité unique, afin de construire des services et des composants plus ciblés, plus faciles à tester et moins risqués à faire évoluer.",
+          "PMT Project en donne un exemple précis. La méthode qui modifie un ticket charge les données, applique les changements, prépare l'historique champ par champ, puis déclenche la notification. L'envoi de l'e-mail est bien isolé, mais la méthode doit encore connaître chaque champ à historiser.",
+          "Si je la reprenais aujourd'hui, je garderais dans cette méthode l'enchaînement des étapes. Je transmettrais au service d'historique l'ancien et le nouvel état du ticket, et c'est lui qui déterminerait les changements à enregistrer. Cette règle pourrait alors être testée séparément, et l'ajout d'un champ ne demanderait plus de modifier un long traitement."
         ]
       },
       {
@@ -252,6 +339,24 @@
         "title": "Mon bilan",
         "paragraphs": [
           "Je considère donc cette compétence comme acquise sur les fondamentaux, mais encore en développement sur les architectures plus complexes et les bonnes pratiques nécessaires aux projets professionnels de plus grande envergure."
+        ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Le back-end est une compétence complémentaire dans mon profil. Elle me permet de comprendre une fonctionnalité de bout en bout et de dialoguer plus facilement avec les développeurs spécialisés. Elle est aussi indispensable pour atteindre mon objectif de développeur full-stack."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai acquis les fondamentaux assez vite, grâce à mes formations et à PMT Project, que j'ai développé seul. En revanche, ma progression est moins régulière que sur le front-end, car je pratique moins souvent. Je dois parfois reprendre mes repères après une période sans projet côté serveur."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille d'écrire les cas de refus avant les cas qui fonctionnent : qui ne doit pas pouvoir faire cette action, et que répond le serveur ? Cette question fait apparaître les règles métier et les failles bien plus tôt qu'une démonstration réussie."
         ]
       }
     ],
@@ -277,11 +382,38 @@
           "Cette polyvalence représente pour moi une évolution logique de mon parcours et un moyen de gagner en autonomie dans la réalisation de projets numériques."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Suivre les parcours de PortSwigger consacrés au contrôle d'accès et à l'authentification, et approfondir Spring Boot et Spring Security.",
+          "resource": {
+            "label": "Web Security Academy, PortSwigger",
+            "href": "https://portswigger.net/web-security"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Reprendre PMT Project pour mieux séparer la modification d'un ticket de la préparation de son historique, puis appliquer la même organisation à l'API de Squad."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, passer de corrections ponctuelles à la réalisation complète de petites fonctionnalités, de l'API à l'interface, avec une revue par un développeur back-end."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Livrer au moins une fonctionnalité full-stack par trimestre et couvrir chaque règle d'accès par un test d'autorisation et un test de refus."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {
-      "label": "Exercice Kanban"
+      "label": "PMT Project (Kanban)",
+      "href": "/competences/back-end#anecdote-1"
     },
     {
       "label": "Expériences Cikaba",

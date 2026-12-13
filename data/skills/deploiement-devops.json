@@ -3,7 +3,7 @@
   "category": "technique",
   "title": "Déploiement & DevOps",
   "description": "Mise en production d'applications, gestion des environnements, automatisation des déploiements et intégration d'outils de qualité pour garantir la fiabilité des projets.",
-  "level": 3.5,
+  "level": 3,
   "accentColor": "#F59E0B",
   "icon": "RocketLaunchIcon",
   "heroImage": "/images/illustration-2.png",
@@ -37,6 +37,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "L'IA accélère le développement, mais amplifie aussi les faiblesses de la livraison",
+      "date": "17 mars 2026",
+      "source": {
+        "label": "InfoQ, AI Is Amplifying Software Engineering Performance, Says the 2025 DORA Report",
+        "href": "https://www.infoq.com/news/2026/03/ai-dora-report/"
+      },
+      "summary": [
+        "InfoQ revient sur le rapport DORA 2025, réalisé auprès de près de 5 000 professionnels. Environ 90 % des développeurs interrogés utilisent une forme d'assistance par IA.",
+        "Selon le rapport, l'IA n'améliore pas automatiquement la livraison. Elle amplifie ce qui existe déjà : les équipes dotées de bonnes pratiques DevOps en profitent, tandis que des processus fragiles peuvent devenir plus instables. Il recommande notamment de travailler par petits lots."
+      ],
+      "link": [
+        "Cette conclusion correspond à ce que j'observe dans mes projets : produire du code plus vite n'a d'intérêt que si les vérifications suivent. C'est le rôle du seuil de couverture que j'ai mis en place dans le pipeline de PMT Project.",
+        "Chez Cikaba, la préparation des mises en production et le passage par un environnement de test jouent ce même rôle de garde-fou."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -100,6 +116,28 @@
               ]
             }
           ],
+          "diagram": {
+            "title": "Le parcours d'une livraison chez Cikaba",
+            "steps": [
+              {
+                "title": "Préparation",
+                "text": "Une feuille de route liste les opérations à réaliser et leur ordre."
+              },
+              {
+                "title": "Pipeline existant",
+                "text": "Les étapes automatisées de la CI/CD préparent la livraison. J'interviens si une exécution pose problème."
+              },
+              {
+                "title": "Environnement de test",
+                "text": "La nouvelle version est déployée, puis son comportement est vérifié avec sa configuration."
+              },
+              {
+                "title": "Production",
+                "text": "La version est mise à disposition des utilisateurs en suivant la feuille de route."
+              }
+            ],
+            "caption": "Schéma simplifié. Je participe à ces étapes, mais je n'ai pas conçu les pipelines de l'entreprise. Les détails d'infrastructure ne sont pas présentés pour des raisons de confidentialité."
+          },
           "result": [
             "Ma participation aux préparations et aux mises en production chez Cikaba m'a permis d'acquérir une expérience concrète du déploiement d'une application dans un environnement professionnel.",
             "J'ai pu intervenir sur les environnements de test et de production, participer aux opérations de livraison, travailler avec des variables d'environnement et mieux comprendre l'utilisation des pipelines CI/CD existants. Ces expériences m'ont également permis de prendre conscience de l'importance des procédures et de la coordination dans la réussite d'une mise en production."
@@ -148,6 +186,33 @@
               ]
             }
           ],
+          "codeExcerpts": [
+            {
+              "title": "Extrait de code : une image Docker en deux étapes",
+              "source": "PMT Project, Dockerfile du back-end. Commentaires ajoutés pour le portfolio.",
+              "lines": [
+                "# Étape 1 : compiler l'application avec Maven.",
+                "FROM maven:3.9.6-eclipse-temurin-21 AS build",
+                "WORKDIR /app",
+                "COPY pom.xml .",
+                "# Dépendances téléchargées à part pour profiter du cache Docker.",
+                "RUN mvn dependency:go-offline -B",
+                "COPY . .",
+                "RUN mvn clean package -DskipTests",
+                "",
+                "# Étape 2 : ne garder que le fichier à exécuter.",
+                "FROM eclipse-temurin:21-jdk",
+                "WORKDIR /app",
+                "COPY --from=build /app/target/*.jar app.jar",
+                "EXPOSE 8080",
+                "ENTRYPOINT [\"java\", \"-jar\", \"app.jar\"]"
+              ],
+              "explanation": [
+                "La première étape contient les outils de compilation, la seconde uniquement ce qui sert à lancer l'application. L'image finale n'embarque donc ni le code source ni Maven.",
+                "Un fichier Docker Compose démarre ensuite ce back-end avec sa base PostgreSQL et un volume pour conserver les données. Avec le recul, je remplacerais le JDK de la seconde étape par un JRE, plus léger, et je ferais tourner l'application avec un utilisateur non administrateur."
+              ]
+            }
+          ],
           "result": [
             "Ces expériences m'ont permis d'acquérir une pratique concrète de Docker, de la création d'images et de l'organisation de plusieurs services avec Docker Compose.",
             "J'ai également développé des connaissances sur Kubernetes et les principaux mécanismes d'orchestration, grâce aux travaux pratiques réalisés pendant ma formation. L'utilisation de Docker dans mes projets personnels m'a permis de réinvestir ces connaissances en dehors du cadre purement pédagogique."
@@ -193,10 +258,67 @@
               ]
             },
             {
+              "title": "Bloquer une livraison insuffisamment testée",
+              "paragraphs": [
+                "Pour PMT Project, j'ai configuré un pipeline GitHub Actions pour le back-end et un autre pour le front-end. À chaque pull request, celui du back-end lance les tests, mesure la couverture avec JaCoCo et construit l'image Docker. L'image n'est publiée sur Docker Hub qu'après une intégration sur la branche principale.",
+                "J'ai fixé un seuil de 60 % de couverture sur les branches et sur les instructions. En dessous, le pipeline est configuré pour échouer et l'image n'est pas construite."
+              ]
+            },
+            {
               "title": "Mettre des projets en ligne",
               "paragraphs": [
                 "J'ai également mis en ligne des projets web comme Gliint et SFHelper, et participé à la publication de JustMusic sur le Google Play Store. J'ai aussi travaillé avec différentes solutions d'hébergement telles que Vercel, OVHcloud et AWS.",
                 "Ces expériences m'ont permis d'aborder différentes manières de rendre un projet accessible en dehors de mon environnement local. Canap reste un projet de développement iOS qui n'a pas été déployé ni publié sur l'App Store."
+              ]
+            }
+          ],
+          "diagram": {
+            "title": "Le pipeline du back-end de PMT Project",
+            "steps": [
+              {
+                "title": "Pull request",
+                "text": "Une modification est proposée pour la branche principale."
+              },
+              {
+                "title": "Tests",
+                "text": "Maven exécute les tests et JaCoCo produit le rapport de couverture."
+              },
+              {
+                "title": "Contrôle du seuil",
+                "text": "Moins de 60 % de branches ou d'instructions couvertes : le pipeline s'arrête."
+              },
+              {
+                "title": "Image Docker",
+                "text": "L'image est construite et identifiée par le numéro du commit."
+              },
+              {
+                "title": "Publication",
+                "text": "Après l'intégration sur la branche principale, l'image est envoyée sur Docker Hub."
+              }
+            ]
+          },
+          "codeExcerpts": [
+            {
+              "title": "Extrait de code : le seuil de couverture",
+              "source": "PMT Project, ci-cd.yml (GitHub Actions). Extrait raccourci, commentaires ajoutés pour le portfolio.",
+              "lines": [
+                "- name: Tests + JaCoCo",
+                "  run: >",
+                "    ./mvnw -B -Dspring.profiles.active=test",
+                "    clean verify jacoco:report",
+                "",
+                "- name: Coverage Summary - Branches & Instructions",
+                "  run: |",
+                "    # BR_PCT et IN_PCT sont calculés à partir du rapport JaCoCo.",
+                "    FAIL=0",
+                "    [ \"$BR_PCT\" -lt 60 ] && echo \"Branches < 60%\" && FAIL=1",
+                "    [ \"$IN_PCT\" -lt 60 ] && echo \"Instructions < 60%\" && FAIL=1",
+                "    # Un code de sortie différent de 0 arrête le pipeline.",
+                "    [ \"$FAIL\" -eq 0 ] || exit 1"
+              ],
+              "explanation": [
+                "Je suis les branches en plus des instructions, car elles montrent si les conditions ont été testées dans les deux sens, par exemple un accès autorisé et un accès refusé.",
+                "Ce seuil a une limite : il indique qu'un code a été exécuté, pas que le test vérifie le bon résultat. Il complète donc la relecture, sans la remplacer."
               ]
             }
           ],
@@ -246,6 +368,24 @@
           "Je souhaite également approfondir ma compréhension des aspects liés à la supervision et à la maintenance des applications après leur déploiement. J'ai appris à construire, tester et livrer des applications, mais je considère qu'il me reste encore à progresser sur le suivi de leur fonctionnement dans la durée et sur la gestion d'incidents plus complexes.",
           "Enfin, même si j'essaie de maintenir de bons indicateurs dans SonarQube, je suis conscient que la qualité d'un projet ne se résume pas à l'absence de code smells ou à un faible niveau de dette technique. Elle dépend également de la pertinence des tests, de la conception du code et de sa capacité à évoluer."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Le DevOps est une compétence de soutien dans mon profil. Je ne cherche pas à en faire mon métier principal, mais elle me permet de livrer ce que je développe et de comprendre un problème qui dépend de l'environnement plutôt que du code."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai compris rapidement l'usage de Docker et des pipelines grâce aux projets de formation. L'expérience de la production s'acquiert plus lentement, car elle dépend des occasions rencontrées en entreprise. Sur Kubernetes, je suis encore au stade des travaux pratiques."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille d'automatiser les vérifications dès le début du projet, même avec un pipeline très simple. Ajouter un test à une chaîne qui existe est facile, alors que la mettre en place la veille d'un rendu ajoute du risque au pire moment."
+        ]
       }
     ],
     "growth": [
@@ -271,7 +411,33 @@
           "Cette polyvalence me paraît importante dans mon évolution vers un profil de développeur plus complet, capable de participer aussi bien à la conception d'une fonctionnalité qu'aux différentes étapes nécessaires à sa livraison."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Suivre les tutoriels officiels de Kubernetes, puis préparer la certification CKAD, destinée aux développeurs d'applications.",
+          "resource": {
+            "label": "Certification CKAD, Linux Foundation",
+            "href": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/"
+          }
+        },
+        {
+          "label": "Expérimenter",
+          "text": "Sur un projet personnel, déployer l'API de Squad sur un petit cluster, avec une sonde de santé, des journaux centralisés et une alerte en cas d'arrêt."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, commencer par améliorer une étape d'un pipeline existant, puis prendre en charge la préparation complète d'une mise en production avec l'accompagnement de l'équipe."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre la durée du pipeline, la part des déploiements qui demandent une correction et le temps nécessaire pour revenir à une version stable."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {

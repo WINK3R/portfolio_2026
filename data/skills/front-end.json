@@ -3,7 +3,7 @@
   "category": "technique",
   "title": "Développement front-end",
   "description": "Conception d'interfaces modernes, intégration responsive et attention portée aux détails visuels.",
-  "level": 5,
+  "level": 4,
   "accentColor": "#5B8DEF",
   "icon": "CodeBracketIcon",
   "heroImage": "/images/illustration-1.png",
@@ -56,6 +56,22 @@
         ]
       }
     ],
+    "news": {
+      "title": "95,9 % des pages d'accueil analysées ont des défauts d'accessibilité",
+      "date": "Février 2026",
+      "source": {
+        "label": "WebAIM, The WebAIM Million 2026",
+        "href": "https://webaim.org/projects/million/"
+      },
+      "summary": [
+        "Chaque année, l'organisation américaine WebAIM analyse automatiquement les pages d'accueil du million de sites les plus visités. En février 2026, 95,9 % d'entre elles présentaient au moins un défaut détectable par rapport aux règles d'accessibilité WCAG, contre 94,8 % en 2025. C'est la première hausse après six années de légère amélioration.",
+        "Les erreurs les plus fréquentes sont simples : un texte trop peu contrasté sur 83,9 % des pages, des images sans texte alternatif sur 53,1 % et des champs de formulaire sans libellé sur 51 %."
+      ],
+      "link": [
+        "Cette étude concerne directement mon métier, car ces défauts se créent ou s'évitent au moment de l'intégration. En Europe, l'enjeu est aussi légal depuis l'application de l'European Accessibility Act, le 28 juin 2025.",
+        "Elle confirme l'axe de progression que je décris dans mon autocritique. J'en retiens aussi une idée pratique : si un champ ou un bouton partagé est correct, tous les écrans qui l'utilisent en profitent. Les composants réutilisables sont donc le bon endroit pour commencer."
+      ]
+    },
     "proof": {
       "intro": [
         {
@@ -253,9 +269,34 @@
             {
               "title": "Maintenir une cohérence visuelle",
               "paragraphs": [
-                "Un autre enjeu important du développement front-end concerne l'homogénéité de l'interface. Dans un produit composé de plusieurs écrans, les différents éléments doivent conserver une logique commune. Cela concerne notamment les couleurs, les typographies et les espacements."
+                "Un autre enjeu important du développement front-end concerne l'homogénéité de l'interface. Dans un produit composé de plusieurs écrans, les différents éléments doivent conserver une logique commune. Cela concerne notamment les couleurs, les typographies et les espacements.",
+                "Sur Gliint et SFHelper, par exemple, je pars dans les deux cas de panneaux, de cartes et d'indicateurs réutilisés d'un écran à l'autre. L'un présente des statistiques sur un fond clair, l'autre un schéma d'usine sur un fond sombre : la logique de composants est la même, mais l'identité et la densité d'information changent avec l'usage."
               ]
             }
+          ],
+          "result": [
+            "Ces projets ont abouti à cinq interfaces aux usages différents. Gliint et SFHelper sont accessibles en ligne, JustMusic a été publiée sur le Google Play Store, Canap fonctionne comme application iOS et Squad est encore en développement.",
+            "Les deux captures ci-dessous montrent ce que change le contexte : Gliint organise des indicateurs en grille pour une lecture rapide, tandis que SFHelper laisse presque tout l'écran au schéma de production et regroupe les totaux dans un panneau."
+          ],
+          "resultImages": [
+            {
+              "src": "/images/projects/gliint/image-1.png",
+              "alt": "Page d'analyse de Gliint : quatre indicateurs en haut, une courbe du nombre de vues, un classement des tuiles et des graphiques complémentaires à droite.",
+              "width": 1512,
+              "height": 982,
+              "caption": "Gliint : les chiffres clés sont lisibles en premier, les graphiques et le détail des tuiles viennent ensuite."
+            },
+            {
+              "src": "/images/projects/sfhelper/image-2.png",
+              "alt": "Planificateur de SFHelper : un schéma relie les ressources brutes aux produits fabriqués, avec un panneau récapitulatif des ressources et des machines.",
+              "width": 1512,
+              "height": 982,
+              "caption": "SFHelper : le schéma occupe l'espace principal et un panneau résume les ressources et les bâtiments nécessaires."
+            }
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée est d'avoir conçu puis développé ces interfaces en partant de l'usage, et non d'un modèle d'écran unique. J'ai pu passer d'une application mobile sociale à un outil de calcul ou à un tableau de bord en conservant les mêmes exigences de lisibilité et de cohérence.",
+            "Ces projets m'ont aussi fait travailler avec Flutter, Swift, React Native et Next.js. Je peux donc choisir une approche en fonction du support, plutôt que de reproduire uniquement ce que je connais dans Vue.js."
           ],
           "relatedItems": [
             {
@@ -303,6 +344,25 @@
         "paragraphs": [
           "Je sais également remettre en question mes décisions lorsque des retours ou les contraintes du projet montrent qu'un choix n'est pas suffisamment pertinent. Cette capacité à revenir sur une maquette ou sur une solution technique me paraît essentielle : être autonome dans ses choix ne signifie pas les considérer comme définitifs, mais savoir les faire évoluer pour obtenir une interface plus claire et plus efficace."
         ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Le front-end est le centre de mon profil. C'est le domaine dans lequel j'ai le plus d'expérience professionnelle et celui pour lequel je suis principalement sollicité chez Cikaba. Mes compétences en design UI/UX, en architecture et en back-end viennent le compléter."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai progressé rapidement sur cette compétence, parce que je l'ai pratiquée en continu. Je ne connaissais pas Vue.js à mon arrivée chez Cikaba, et il est devenu ma technologie principale. Les notions déjà vues avec React Native m'ont aidé à comprendre plus vite la gestion d'un état partagé.",
+          "L'apprentissage est plus lent sur le responsive, que je traitais auparavant en fin de développement, et sur l'accessibilité, que je dois encore approfondir."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de traiter le responsive et l'accessibilité dès le premier composant, et non à la fin du projet. Corriger un champ ou un bouton partagé prend peu de temps, alors que reprendre chaque écran en demande beaucoup."
+        ]
       }
     ],
     "growth": [
@@ -325,7 +385,33 @@
           "Je souhaite être capable de rester une référence sur les sujets liés aux interfaces, sans être limité à cette seule partie du produit, afin de pouvoir contribuer plus largement à la conception et au développement complet des fonctionnalités."
         ]
       }
-    ]
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Suivre le cours gratuit du W3C sur les bases de l'accessibilité numérique, puis appliquer les règles WCAG aux composants que je développe.",
+          "resource": {
+            "label": "Digital Accessibility Foundations, W3C",
+            "href": "https://www.w3.org/WAI/courses/foundations-course/"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Corriger l'accessibilité de Gliint : contrastes, libellés de formulaires, navigation au clavier. Concevoir les prochains écrans en commençant par le format mobile."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, devenir le référent sur la qualité des composants partagés et proposer une liste de vérifications d'accessibilité pour les revues de code."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Obtenir zéro erreur automatique WAVE sur les pages principales de Gliint et pouvoir réaliser chaque parcours important uniquement au clavier."
+        }
+      ]
+    }
   },
   "relatedProjects": [
     {
