@@ -71,6 +71,7 @@
           "title": "En formation et dans mes projets",
           "paragraphs": [
             "En parallèle, mes formations m'ont permis d'expérimenter des outils d'infrastructure comme Docker et Kubernetes, tandis que mes projets personnels m'ont donné l'occasion de mettre en place mes propres déploiements et automatisations.",
+            "Sur Plyo, une application que je publie seul, j'ai mis en place toute la chaîne de livraison : vérifications automatiques, déploiement de l'API et publication sur les stores.",
             "Ces expériences m'ont progressivement appris à considérer le déploiement comme une étape à part entière du développement logiciel, qui nécessite autant de rigueur et d'organisation que la conception du code."
           ]
         }
@@ -338,6 +339,94 @@
             {
               "label": "SFHelper",
               "href": "/projects/sfhelper"
+            }
+          ]
+        },
+        {
+          "title": "Automatiser les livraisons de Plyo, de la pull request à l'App Store",
+          "blocks": [
+            {
+              "title": "Le contexte",
+              "paragraphs": [
+                "Plyo est une application que je développe et publie seul, et que de vrais utilisateurs utilisent au quotidien. Je devais pouvoir livrer souvent sans casser l'existant, sans équipe pour relire ou tester à ma place.",
+                "Le projet est organisé en monorepo avec pnpm et Turborepo. Il réunit l'application mobile, l'API, le site vitrine, le back-office et un package partagé qui contient les types et les schémas communs."
+              ]
+            },
+            {
+              "title": "Vérifier chaque pull request",
+              "paragraphs": [
+                "Chaque pull request déclenche sur GitHub Actions le lint, la vérification TypeScript et les tests unitaires. Lorsque l'API change, les migrations et les tests de bout en bout sont aussi joués sur une base PostgreSQL jetable. La CI échoue aussi si le schéma de la base a changé sans que la migration correspondante ait été générée et commitée.",
+                "Une pull request qui ne touche que l'application mobile saute ces étapes, ce qui la rend plus rapide. L'API est déployée sur Railway, et les migrations de production ne sont jamais lancées depuis mon poste."
+              ]
+            },
+            {
+              "title": "Livrer l'application mobile",
+              "paragraphs": [
+                "Côté mobile, un tag Git suffit à lancer le build de production sur EAS et son envoi sur TestFlight. La publication sur l'App Store reste une étape manuelle, que je déclenche seulement après avoir vérifié la version."
+              ]
+            },
+            {
+              "title": "Corriger sans attendre la vérification d'Apple",
+              "paragraphs": [
+                "Une fois l'application publiée, chaque correctif, même minime, demandait une nouvelle version et une nouvelle attente avant d'arriver chez les utilisateurs. J'ai donc mis en place les mises à jour OTA avec EAS Update : la partie JavaScript peut être mise à jour sans repasser par les stores.",
+                "Chaque mise à jour est liée à la version de l'application installée, pour ne jamais envoyer du code incompatible avec un ancien binaire. Un changement du code natif impose toujours une nouvelle version sur les stores."
+              ],
+              "diagram": {
+                "title": "Deux chemins pour livrer une évolution",
+                "parallel": true,
+                "steps": [
+                  {
+                    "title": "Changement natif",
+                    "text": "Nouvelle bibliothèque native, permission, icône : build sur EAS, envoi sur TestFlight puis vérification par Apple avant publication."
+                  },
+                  {
+                    "title": "Changement JavaScript",
+                    "text": "Correctif d'écran ou de logique : publication par EAS Update. L'application télécharge la mise à jour au lancement et l'applique au démarrage suivant."
+                  }
+                ],
+                "caption": "La version de l'application sert de frontière : une mise à jour OTA ne vise que les installations qui ont le même code natif."
+              },
+              "codeExcerpts": [
+                {
+                  "title": "Extrait de code : lier les mises à jour OTA à la version installée",
+                  "source": "Plyo, apps/mobile/app.config.ts. Extrait raccourci.",
+                  "lines": [
+                    "// Mises à jour OTA (EAS Update) : liées à la version d'app.json (ex. 1.5.1)",
+                    "// pour ne jamais livrer de JS incompatible à un ancien binaire natif.",
+                    "runtimeVersion: { policy: 'appVersion' },",
+                    "updates: {",
+                    "  url: `https://u.expo.dev/${projectId}`,",
+                    "  // Vérifie s'il existe une mise à jour à chaque lancement.",
+                    "  checkAutomatically: 'ON_LOAD',",
+                    "  // N'attend pas le réseau : l'app s'ouvre avec la version en cache.",
+                    "  fallbackToCacheTimeout: 0,",
+                    "},"
+                  ],
+                  "explanation": [
+                    "La règle appVersion garantit qu'une mise à jour publiée pour la version 1.5.1 ne sera jamais appliquée à une installation plus ancienne, dont le code natif pourrait ne pas la supporter.",
+                    "Le démarrage n'attend pas le réseau : l'utilisateur ne paie pas la vérification par un écran de chargement, au prix d'une mise à jour appliquée seulement au lancement suivant."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ne pas dépendre d'un seul fournisseur",
+              "paragraphs": [
+                "Les appels aux modèles d'IA passent par la passerelle IA de Neon. Si elle ne répond pas, l'API bascule automatiquement vers les API directes d'OpenAI ou de Google, sans que l'utilisateur s'en aperçoive."
+              ]
+            }
+          ],
+          "result": [
+            "Publier une version iOS se résume à poser un tag, une modification de l'API est vérifiée sur une vraie base avant d'être intégrée, et un correctif JavaScript arrive chez les utilisateurs sans nouvelle vérification par Apple. Ces automatisations me permettent de publier souvent sans casser l'existant."
+          ],
+          "valueAdded": [
+            "Chez Cikaba, j'interviens sur des pipelines déjà en place. Sur Plyo, j'ai conçu toute la chaîne moi-même, des vérifications de chaque pull request jusqu'à la livraison sur les stores.",
+            "Avec du recul, j'ai gardé volontairement une étape manuelle : la publication sur l'App Store. Les mises à jour OTA demandent aussi de la discipline, car il faut savoir distinguer un changement JavaScript d'un changement natif avant de choisir le chemin de livraison."
+          ],
+          "relatedItems": [
+            {
+              "label": "Plyo",
+              "href": "/projects/plyo"
             }
           ]
         }

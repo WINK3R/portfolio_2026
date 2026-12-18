@@ -73,6 +73,12 @@
           "paragraphs": [
             "L'un des projets les plus représentatifs de cette compétence est un outil de gestion de tickets sous forme de tableau Kanban, que j'ai entièrement développé seul pendant mon mastère. Ce projet m'a demandé de prendre en charge plusieurs aspects du développement back-end, de la gestion des données jusqu'aux droits d'accès des utilisateurs."
           ]
+        },
+        {
+          "title": "Un projet en production",
+          "paragraphs": [
+            "Plus récemment, j'ai conçu seul l'API de Plyo, une application mobile publiée sur l'App Store. Ce projet m'a obligé à assumer en production les choix de modélisation, d'accès aux données et de sécurité."
+          ]
         }
       ],
       "stories": [
@@ -299,6 +305,109 @@
             {
               "label": "Expérience Cikaba",
               "href": "/parcours/cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Concevoir et exploiter l'API de Plyo, une application publiée",
+          "blocks": [
+            {
+              "title": "Le contexte",
+              "paragraphs": [
+                "Plyo est une application mobile de suivi de jeux de société que j'ai conçue et développée seul. Elle est publiée sur l'App Store et utilisée par de vrais joueurs. J'en ai écrit l'API, qui sert à la fois l'application mobile et le back-office que j'utilise pour exploiter le produit.",
+                "C'est le projet sur lequel j'ai poussé le back-end le plus loin, car je devais assumer seul toutes ses conséquences en production : performances, sécurité, coûts et disponibilité."
+              ]
+            },
+            {
+              "title": "Une API organisée en modules",
+              "paragraphs": [
+                "J'ai écrit l'API avec NestJS et je l'ai organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth.",
+                "Les droits sont toujours vérifiés par l'API, et pas seulement dans l'interface. Un joueur ne peut suivre que les parties dont il est l'hôte ou un membre, les fonctions de l'abonnement Plyo+ sont contrôlées côté serveur, et chaque route d'administration vérifie que le compte figure dans une liste autorisée et que son adresse e-mail est vérifiée."
+              ]
+            },
+            {
+              "title": "Respecter les limites d'un service externe",
+              "paragraphs": [
+                "Tout le catalogue de jeux vient de BoardGameGeek, dont l'API accepte au plus 20 jeux par requête et environ une requête toutes les cinq secondes. L'appeler à chaque recherche aurait rendu l'application lente et m'aurait exposé à un blocage.",
+                "J'ai donc préchargé le catalogue dans ma base PostgreSQL pour que la recherche se fasse localement. Les fiches complètes ne sont demandées à BoardGameGeek que lorsqu'un utilisateur ouvre réellement un jeu, puis gardées en base. Toutes les requêtes passent par une file unique qui les espace et les regroupe, et les demandes d'un utilisateur passent avant le préchargement."
+              ],
+              "codeExcerpts": [
+                {
+                  "title": "Extrait de code : afficher tout de suite, rafraîchir ensuite",
+                  "source": "Plyo, apps/api/src/games/games.service.ts. Extrait raccourci, commentaires adaptés pour le portfolio.",
+                  "lines": [
+                    "async getByBggId(bggId: number, signal?: AbortSignal) {",
+                    "  const [cached] = await this.db",
+                    "    .select().from(games)",
+                    "    .where(eq(games.bggId, bggId)).limit(1);",
+                    "",
+                    "  if (cached?.bggSyncedAt) {",
+                    "    // Une fiche complète reste utilisable même périmée :",
+                    "    // elle est rafraîchie en arrière-plan, sans retarder l'écran.",
+                    "    if (!isFresh(cached)) this.refreshInBackground(cached);",
+                    "    return this.details(cached.id);",
+                    "  }",
+                    "",
+                    "  // Jeu seulement préchargé : on demande la fiche complète",
+                    "  // à BoardGameGeek, via la file qui espace les requêtes.",
+                    "  const row = await this.refresh(bggId, cached, { signal });",
+                    "  return this.details(row.id);",
+                    "}"
+                  ],
+                  "explanation": [
+                    "Un jeu déjà consulté par un utilisateur s'ouvre immédiatement pour tous les suivants. Une seule requête vers BoardGameGeek sert donc l'ensemble des utilisateurs.",
+                    "La contrepartie est qu'une fiche peut afficher pendant quelques instants des informations datant de plus d'une semaine. Pour un catalogue de jeux, ce compromis est acceptable."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prévenir les joueurs pendant une partie en direct",
+              "paragraphs": [
+                "Pendant une partie en direct, chaque joueur note ses scores depuis son téléphone. La première version interrogeait l'API toutes les 3 secondes : cela fonctionnait, mais générait des requêtes en continu, même quand rien ne changeait.",
+                "J'ai ajouté une connexion WebSocket avec Socket.IO. L'API vérifie la session avec le même cookie que pour les appels REST, puis place le téléphone dans la salle de la table s'il en est l'hôte ou un membre. Après chaque écriture, elle envoie seulement un signal, et les téléphones relisent l'état par l'API. Les écritures restent en REST, et les requêtes répétées restent en secours si la connexion tombe."
+              ],
+              "diagram": {
+                "title": "Un score saisi pendant une partie en direct",
+                "steps": [
+                  {
+                    "title": "Connexion",
+                    "text": "Le téléphone ouvre un WebSocket. L'API vérifie la session avec le cookie de connexion, puis l'appareil suit la table s'il en est l'hôte ou un membre."
+                  },
+                  {
+                    "title": "Saisie",
+                    "text": "Un joueur ajoute des points. L'écriture part en REST et l'API l'enregistre en base."
+                  },
+                  {
+                    "title": "Signal",
+                    "text": "L'API envoie « table:changed » à la salle de la table, en précisant ce qui a changé."
+                  },
+                  {
+                    "title": "Mise à jour",
+                    "text": "Chaque téléphone de la table relit l'état par l'API et affiche le nouveau score."
+                  }
+                ],
+                "caption": "Schéma simplifié. Le WebSocket prévient, l'API reste la seule source de vérité."
+              }
+            },
+            {
+              "title": "Tester sur une vraie base de données",
+              "paragraphs": [
+                "Les tests de l'API sont écrits avec Vitest. Les tests de bout en bout s'exécutent sur une base PostgreSQL jetable, créée pour l'occasion dans la CI. Ils vérifient donc aussi les migrations, et les règles d'accès, comme celles du back-office, sont couvertes par des tests automatisés."
+              ]
+            }
+          ],
+          "result": [
+            "L'API sert l'application en production. Le 18 décembre 2026, le back-office comptait 486 utilisateurs inscrits et 11 472 parties enregistrées. Seuls les jeux réellement consultés coûtent une requête à BoardGameGeek, et un score saisi apparaît chez les autres joueurs sans attendre une interrogation périodique."
+          ],
+          "valueAdded": [
+            "Ce projet montre que je sais concevoir un back-end complet, de la modélisation des données aux contrôles d'accès, et l'exploiter auprès de vrais utilisateurs.",
+            "Avec du recul, j'ai volontairement choisi des solutions simples : le WebSocket ne transporte aucune donnée et l'API reste la seule source de vérité. Cela coûte une requête de plus après chaque signal, mais il n'y a qu'un seul chemin à sécuriser, et l'application reste correcte si un signal se perd."
+          ],
+          "relatedItems": [
+            {
+              "label": "Plyo",
+              "href": "/projects/plyo"
             }
           ]
         }
