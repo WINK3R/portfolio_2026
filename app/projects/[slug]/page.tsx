@@ -186,6 +186,45 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             placeholderCount={project.screenPlaceholders}
           />
 
+          {project.videos?.length ? (
+            <section className="px-5 pt-7 sm:px-8 sm:pt-10 lg:px-12 lg:pt-12">
+              <div className="rounded-[22px] bg-neutral-50 p-4 sm:rounded-[28px] sm:p-6">
+                <h2 className="text-base font-semibold text-black">
+                  Démonstration en vidéo
+                </h2>
+                <div className="mt-5 flex flex-col items-center gap-8 sm:flex-row sm:items-start sm:justify-center sm:gap-10">
+                  {project.videos.map((video) => (
+                    <figure
+                      key={video.src}
+                      className="flex w-full max-w-[280px] flex-col"
+                    >
+                      <video
+                        src={video.src}
+                        poster={video.poster}
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        controls
+                        preload="metadata"
+                        aria-label={video.title}
+                        className="aspect-[9/16] w-full rounded-[22px] bg-neutral-200 object-cover ring-1 ring-black/8 sm:rounded-[28px]"
+                      />
+                      <figcaption className="mt-4">
+                        <p className="font-semibold leading-6 text-black">
+                          {video.title}
+                        </p>
+                        <p className="mt-1 text-sm leading-6 text-black/62">
+                          {video.caption}
+                        </p>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            </section>
+          ) : null}
+
           <div className="px-5 py-7 sm:px-8 sm:py-10 lg:px-12 lg:py-12">
             <section className="mb-4 rounded-[22px] bg-neutral-50 p-4 sm:rounded-[28px] sm:p-6">
               <h2 className="text-base font-semibold text-black">

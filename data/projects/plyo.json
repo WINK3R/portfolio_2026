@@ -18,6 +18,20 @@
     "/images/projects/plyo/image-7.png",
     "/images/projects/plyo/image-8.png"
   ],
+  "videos": [
+    {
+      "src": "/videos/plyo/plyo-scan.mp4",
+      "poster": "/videos/plyo/plyo-scan-poster.jpg",
+      "title": "Ajouter un jeu en le prenant en photo",
+      "caption": "L'utilisateur photographie la boîte : le jeu est reconnu et ajouté à sa bibliothèque."
+    },
+    {
+      "src": "/videos/plyo/plyo-fiche-jeu.mp4",
+      "poster": "/videos/plyo/plyo-fiche-jeu-poster.jpg",
+      "title": "Consulter la fiche d'un jeu",
+      "caption": "Jaquette, vidéos de règles, commentaires des joueurs et questions posées à l'assistant Plyo IA."
+    }
+  ],
   "primaryResource": {
     "label": "Voir sur l'App Store",
     "href": "https://apps.apple.com/app/id6832363724"

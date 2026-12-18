@@ -30,6 +30,7 @@ export type Project = {
   icon: string;
   screenshotDisplay?: "desktop" | "phone";
   screenshots?: string[];
+  videos?: { src: string; poster?: string; title: string; caption: string }[];
   primaryResource?: {
     label: string;
     href: string;
