@@ -187,11 +187,43 @@
         ]
       },
       {
-        "title": "Développer l'API et le back-office",
+        "title": "Développer l'API",
         "paragraphs": [
-          "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth. Les parties en direct utilisent des WebSockets avec Socket.IO.",
-          "Le back-office, développé avec Next.js, me permet de suivre l'activité, de modérer les commentaires et les signalements, de corriger le catalogue et de répondre par e-mail aux retours des utilisateurs."
+          "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth.",
+          "Les parties en direct utilisent des WebSockets avec Socket.IO : chaque joueur qui rejoint la table suit les scores de l'hôte en temps réel."
         ]
+      },
+      {
+        "title": "Construire un back-office pour exploiter le produit",
+        "paragraphs": [
+          "Dès que de vrais utilisateurs ont rejoint l'application, j'ai eu besoin d'un outil pour l'exploiter au quotidien sans intervenir directement dans la base de données. J'ai donc développé un back-office web avec Next.js, qui s'appuie sur des routes dédiées de l'API.",
+          "Il me sert d'abord à piloter le catalogue : importer le classement de BoardGameGeek au format CSV, suivre le préchargement des fiches avec un journal en direct, corriger un jeu, remplacer sa jaquette et traiter les demandes d'ajout et les signalements d'erreur envoyés depuis l'application.",
+          "Il couvre aussi la modération et la relation avec les utilisateurs : file des signalements, commentaires, filtre lexical, gestion des comptes, et réponse par e-mail aux retours reçus dans l'application. Un tableau de bord affiche les personnes connectées et les dernières parties, et des journaux suivent l'usage des fonctions d'IA, dont le coût dépend du nombre d'appels.",
+          "L'accès est contrôlé côté serveur : chaque route d'administration vérifie que le compte figure dans une liste autorisée et que son adresse e-mail est vérifiée. Ces règles sont couvertes par des tests automatisés."
+        ],
+        "diagram": {
+          "title": "Ce que le back-office me permet de gérer",
+          "parallel": true,
+          "steps": [
+            {
+              "title": "Catalogue",
+              "text": "Import du classement BoardGameGeek, préchargement suivi en direct, édition des fiches, demandes d'ajout et signalements d'erreur."
+            },
+            {
+              "title": "Modération",
+              "text": "Signalements, commentaires, filtre lexical et gestion des comptes, pour garder un espace social sain."
+            },
+            {
+              "title": "Utilisateurs",
+              "text": "Retours reçus depuis l'application, avec réponse par e-mail, et suivi des foyers et des feuilles de score."
+            },
+            {
+              "title": "Supervision",
+              "text": "Personnes connectées, dernières parties, état du système et journaux d'usage de l'IA."
+            }
+          ],
+          "caption": "Le back-office est réservé aux administrateurs. Chaque action passe par l'API, qui vérifie les droits avant d'agir."
+        }
       },
       {
         "title": "Automatiser la qualité et les livraisons",
@@ -280,6 +312,7 @@
         "title": "Une base technique prête à grandir",
         "paragraphs": [
           "La stratégie de préchargement permet de servir un grand nombre d'utilisateurs en respectant les limites de BoardGameGeek. L'automatisation des tests et des livraisons me permet de publier souvent sans régression majeure.",
+          "Le back-office me permet d'exploiter le produit seul : je traite les retours, je modère les contenus et je corrige le catalogue sans toucher directement à la base de données.",
           "Je n'ai pas encore de revenus à présenter : l'abonnement est prêt, mais il dépend de la licence commerciale de BoardGameGeek."
         ]
       },
