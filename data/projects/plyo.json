@@ -258,6 +258,36 @@
         }
       },
       {
+        "title": "Maîtriser le coût de l'IA",
+        "paragraphs": [
+          "Plyo utilise l'IA pour le chat sur les règles, la traduction des fiches et la lecture des photos. Pour garder ces coûts sous contrôle, je choisis un modèle par tâche. Le chat et les tâches de texte passent par GPT-6 Luna, un modèle peu coûteux. Pour les photos, j'utilise Gemini 3.8 Flash : il est entraîné à renvoyer la position des objets sur une image, ce qui lui permet de situer chaque boîte bien plus précisément que le modèle GPT.",
+          "Tous les appels passent par la passerelle IA de Neon, qui offre 100 $ de crédit à l'inscription. Si elle ne répond pas, l'API bascule automatiquement vers les API directes d'OpenAI ou de Google, sans que l'utilisateur ne s'en aperçoive. Chaque appel compte aussi dans un quota quotidien par utilisateur, plus élevé avec Plyo+, et dans un plafond de dépense mensuel global : une fois ce plafond atteint, la fonction est suspendue jusqu'au mois suivant. Le back-office garde un journal de chaque demande, avec le modèle utilisé, les jetons consommés et le coût estimé.",
+          "L'objectif est que les abonnements Plyo+ couvrent à terme les coûts d'infrastructure et d'IA, pour que l'application puisse rester gratuite dans son usage de base."
+        ],
+        "diagram": {
+          "title": "Une requête IA",
+          "steps": [
+            {
+              "title": "Quota",
+              "text": "L'API vérifie le quota quotidien de l'utilisateur et le plafond de dépense du mois avant tout appel."
+            },
+            {
+              "title": "Choix du modèle",
+              "text": "GPT-6 Luna pour le texte, Gemini 3.8 Flash pour les photos, qui doivent renvoyer la position des boîtes."
+            },
+            {
+              "title": "Passerelle Neon",
+              "text": "L'appel passe par la passerelle IA de Neon, avec un repli automatique vers l'API directe si elle ne répond pas."
+            },
+            {
+              "title": "Journal",
+              "text": "La consommation réelle est enregistrée et visible dans le back-office, avec son coût estimé."
+            }
+          ],
+          "caption": "Schéma simplifié. Le coût de chaque fonction IA est borné avant même l'appel au modèle."
+        }
+      },
+      {
         "title": "Développer l'API",
         "paragraphs": [
           "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth."
@@ -463,7 +493,7 @@
       {
         "title": "Activer le modèle économique",
         "paragraphs": [
-          "La prochaine étape dépend de la réponse de BoardGameGeek à ma demande de licence commerciale. Une fois obtenue, j'activerai l'abonnement Plyo+ et je pourrai mesurer la conversion des utilisateurs gratuits."
+          "La prochaine étape dépend de la réponse de BoardGameGeek à ma demande de licence commerciale. Une fois obtenue, j'activerai l'abonnement Plyo+ et je pourrai mesurer la conversion des utilisateurs gratuits. L'objectif est que ces abonnements couvrent les coûts d'infrastructure et d'IA."
         ]
       },
       {
