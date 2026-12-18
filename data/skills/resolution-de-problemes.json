@@ -1,0 +1,378 @@
+{
+  "slug": "resolution-de-problemes",
+  "category": "non-technique",
+  "title": "Résolution de problèmes",
+  "description": "Analyse, diagnostic et recherche de solutions concrètes avec méthode et recul.",
+  "level": 3.5,
+  "accentColor": "#EF4444",
+  "icon": "LightBulbIcon",
+  "heroImage": "/images/illustration-2.png",
+  "galleryImage": "/images/photo-about-me-2.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Comprendre avant de corriger",
+        "paragraphs": [
+          "Pour moi, la résolution de problèmes correspond à la capacité de partir d'une situation insatisfaisante, d'en comprendre les causes et de construire une réponse adaptée au contexte.",
+          "Le problème peut être un bug, un comportement inattendu, une contrainte technique ou encore une interface devenue difficile à comprendre. Dans tous les cas, je cherche d'abord à distinguer les symptômes de la cause réelle avant de choisir une solution.",
+          "Cette compétence ne se résume donc pas au fait de trouver rapidement une correction. Elle demande d'observer, de reproduire le problème, de collecter des informations, de formuler des hypothèses puis de les vérifier.",
+          "Lorsqu'il s'agit d'un incident technique, mon premier réflexe est généralement de reproduire le comportement et de consulter les logs. Je ne me plonge dans le code qu'après avoir obtenu suffisamment d'indices pour orienter mes recherches."
+        ]
+      },
+      {
+        "title": "Choisir une solution proportionnée",
+        "paragraphs": [
+          "Avec l'expérience, j'ai appris qu'une solution techniquement possible n'est pas nécessairement la meilleure. Il est parfois tentant de concevoir un développement très complet qui répondrait à tous les cas imaginables.",
+          "Pourtant, cette approche peut ajouter beaucoup de complexité et de code à maintenir pour une valeur limitée. Résoudre un problème implique donc aussi d'arbitrer entre le coût de la solution, sa valeur ajoutée, son évolutivité et sa maintenance future."
+        ]
+      },
+      {
+        "title": "Une dimension fonctionnelle et visuelle",
+        "paragraphs": [
+          "Dans mon activité de développeur, la résolution de problèmes possède également une dimension fonctionnelle et visuelle. Les applications professionnelles manipulent parfois une quantité importante de données et des relations complexes entre plusieurs entités.",
+          "Le défi n'est alors pas uniquement de faire fonctionner la fonctionnalité, mais de présenter cette complexité de manière suffisamment claire pour que l'utilisateur puisse comprendre les informations et agir sans être perdu.",
+          "Cette capacité est particulièrement importante dans un produit en constante évolution. De nouveaux besoins apparaissent régulièrement et une interface trop spécifique peut rapidement devenir difficile à faire évoluer. Je cherche donc à proposer des solutions génériques et cohérentes avec le reste du produit, afin de pouvoir intégrer de nouveaux usages sans réinventer entièrement l'expérience à chaque modification."
+        ]
+      },
+      {
+        "title": "Une exigence actuelle",
+        "paragraphs": [
+          "Les pratiques actuelles de développement renforcent cette exigence. Les applications évoluent rapidement, s'appuient sur de nombreux services externes et doivent rester maintenables malgré l'augmentation de leur complexité.",
+          "Dans ce contexte, savoir diagnostiquer un incident, remettre en question une première idée et limiter le périmètre d'une solution constitue une compétence aussi importante que la connaissance d'un langage ou d'un framework."
+        ]
+      },
+      {
+        "title": "Valider la réponse",
+        "paragraphs": [
+          "Je considère enfin qu'un problème n'est réellement résolu que lorsque la réponse respecte les critères de validation définis. Les revues réalisées par d'autres collaborateurs, les tests et la vérification des risques de régression apportent un regard extérieur indispensable. Ils permettent de confirmer que la solution ne fonctionne pas uniquement dans le cas que j'ai testé, mais qu'elle répond bien au besoin collectif."
+        ]
+      }
+    ],
+    "news": {
+      "title": "Cloudflare explique publiquement l'origine de sa panne du 20 février",
+      "date": "21 février 2026",
+      "source": {
+        "label": "Cloudflare, Cloudflare outage on February 20, 2026",
+        "href": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026/"
+      },
+      "summary": [
+        "Le 20 février 2026, une partie des clients de Cloudflare est devenue inaccessible sur Internet. L'incident a duré 6 heures et 7 minutes. Il ne s'agissait pas d'une attaque, mais d'une modification interne qui a retiré par erreur environ 1 100 plages d'adresses.",
+        "Dès le lendemain, l'entreprise a publié une analyse détaillée : la chronologie, la cause, les effets et les actions prévues pour éviter que le problème se reproduise. Le déploiement progressif de la modification a permis de l'arrêter avant que tous les clients concernés soient touchés."
+      ],
+      "link": [
+        "Cet exemple montre que résoudre un incident comporte deux étapes : rétablir le service, puis comprendre pourquoi la situation a été possible. Revenir en arrière a arrêté la panne, mais c'est l'analyse qui permet d'améliorer le système.",
+        "Je retrouve cette logique dans les post-mortems réalisés chez Cikaba. Ils évitent de refaire la même recherche et rappellent de documenter les causes, et pas seulement la correction."
+      ]
+    },
+    "proof": {
+      "intro": [
+        {
+          "title": "Deux contextes complémentaires",
+          "paragraphs": [
+            "J'ai principalement développé cette compétence au cours de mon alternance chez Cikaba et dans mes projets personnels. Ces deux contextes m'ont confronté à des problèmes de nature différente : rendre compréhensible un produit métier riche en données, mais aussi composer avec les limites de services externes dont mon application dépendait."
+          ]
+        },
+        {
+          "title": "Une démarche structurée",
+          "paragraphs": [
+            "Chez Cikaba, j'ai appris à suivre une démarche plus structurée, fondée sur la reproduction du problème, la consultation des logs, les checklists, les tests automatisés et les critères de validation. Les revues par mes collègues ajoutent une vérification extérieure et réduisent le risque qu'une correction introduise une régression.",
+            "J'ai également découvert l'intérêt des post-mortems. Revenir sur les causes d'un incident et sur les solutions retenues permet de retrouver rapidement une réponse déjà mise en place, mais surtout de comprendre le contexte qui a conduit l'équipe à préférer une solution plutôt qu'une autre. Cette mémoire collective évite de traiter chaque difficulté comme si elle était entièrement nouvelle."
+          ]
+        },
+        {
+          "title": "Deux réalisations représentatives",
+          "paragraphs": [
+            "Deux réalisations illustrent particulièrement ma manière de résoudre les problèmes : la refonte d'une fonctionnalité de plan de prévention chez Cikaba et la conception d'une architecture indépendante des fournisseurs d'API dans Gliint."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Restructurer le plan de prévention de Cikaba pour rendre lisibles des données imbriquées",
+          "blocks": [
+            {
+              "title": "Le problème : des données difficiles à lire",
+              "paragraphs": [
+                "Chez Cikaba, l'un des problèmes majeurs auxquels j'ai été confronté concernait la représentation d'une grande quantité de données métier imbriquées. Une activité peut contenir plusieurs risques et chaque risque peut lui-même être associé à plusieurs mesures. Ces relations sont nécessaires au fonctionnement du plan de prévention, mais leur profondeur ne doit pas empêcher l'utilisateur de comprendre l'information.",
+                "La première version de la fonctionnalité présentait plusieurs listes sur un même écran. Les relations entre les activités, les risques et les mesures n'étaient pas suffisamment mises en avant. À mesure que les données s'accumulaient, il devenait difficile de savoir à quel niveau de l'arborescence on se trouvait et à quelle entité appartenait chaque information.",
+                "Ce manque de clarté a été confirmé par l'utilisation interne de la fonctionnalité et par les retours des clients. L'interface remplissait son rôle technique, mais elle demandait un effort de compréhension trop important. Cette situation m'a montré qu'une fonctionnalité peut fonctionner tout en répondant imparfaitement au problème réel de ses utilisateurs."
+              ]
+            },
+            {
+              "title": "La contrainte : un produit qui évolue",
+              "paragraphs": [
+                "La difficulté venait aussi du fait que le produit évolue constamment. La solution ne devait pas uniquement améliorer l'écran existant : elle devait pouvoir accueillir de nouveaux besoins sans obliger l'équipe à réinventer la présentation à chaque évolution. Je devais donc trouver une organisation à la fois plus claire, réutilisable et cohérente avec le reste de l'application."
+              ]
+            },
+            {
+              "title": "Ma démarche",
+              "paragraphs": [
+                "J'ai repris la conception de cette interface à la fin de mon alternance. J'ai réalisé seul la proposition, en échangeant avec mon Product Owner afin de confronter mes choix aux besoins fonctionnels et aux retours déjà recueillis. Ce travail m'a demandé de repartir de la structure des données et du parcours attendu plutôt que de simplement modifier l'apparence des listes existantes."
+              ]
+            },
+            {
+              "title": "La solution : des panneaux et des onglets",
+              "paragraphs": [
+                "J'ai choisi de conserver une vue principale plus synthétique et d'ouvrir les informations détaillées dans des drawers. Lorsqu'un utilisateur consulte une activité, il accède ainsi à un espace clairement rattaché à cette activité, sans surcharger l'écran initial avec toutes les informations disponibles.",
+                "À l'intérieur du drawer, j'ai réparti le contenu entre plusieurs onglets. Une première page regroupe les informations générales, tandis que les autres permettent de consulter les risques puis les mesures associées. Cette séparation transforme une accumulation de listes en plusieurs niveaux de lecture plus faciles à suivre.",
+                "Le choix des drawers n'était pas isolé du reste du produit. D'autres parties de l'application utilisaient déjà ce modèle pour afficher des détails. En reprenant cette convention, j'ai harmonisé le plan de prévention avec les habitudes de navigation existantes plutôt que d'introduire un fonctionnement supplémentaire que les utilisateurs auraient dû apprendre."
+              ]
+            },
+            {
+              "title": "Une organisation évolutive",
+              "paragraphs": [
+                "Cette solution répond également à l'enjeu d'évolutivité. Chaque catégorie d'information dispose d'un espace identifié, ce qui permet d'ajouter ou de faire évoluer un contenu sans remettre en cause toute la disposition de la page principale. La profondeur des relations métier reste présente, mais elle est révélée progressivement selon l'action de l'utilisateur."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette expérience représente bien ma manière d'aborder un problème qui n'est pas un bug au sens strict. J'ai dû analyser la source de l'incompréhension, prendre en compte les usages, identifier les conventions déjà présentes dans l'application puis proposer une organisation proportionnée au besoin.",
+                "Elle m'a aussi appris qu'une refonte pertinente ne consiste pas forcément à inventer une interface entièrement nouvelle. Dans ce cas, la meilleure réponse était de réutiliser un modèle déjà compris dans le produit et de l'appliquer de manière plus cohérente à une fonctionnalité devenue difficile à lire."
+              ]
+            }
+          ],
+          "diagram": {
+            "title": "Révéler l'information au bon moment",
+            "steps": [
+              {
+                "title": "Vue principale",
+                "text": "Une synthèse des activités, sans tous les détails imbriqués."
+              },
+              {
+                "title": "Drawer de l'activité",
+                "text": "Un panneau s'ouvre et reste rattaché à l'activité sélectionnée."
+              },
+              {
+                "title": "Onglets",
+                "text": "Les informations sont réparties par catégorie, dont les risques et leurs mesures."
+              }
+            ],
+            "caption": "Schéma de principe, sans données ni écran internes à Cikaba."
+          },
+          "result": [
+            "La nouvelle organisation a amélioré la compréhension de la fonctionnalité par les utilisateurs internes et externes. La vue principale est moins chargée, les relations entre les activités, les risques et les mesures sont présentées progressivement, et le parcours s'appuie désormais sur le même modèle de drawers que le reste de l'application."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée a été de ne pas traiter cette difficulté comme un simple problème esthétique. J'ai analysé la structure des données, les retours d'utilisation et les conventions du produit pour concevoir une interface plus lisible et plus évolutive. J'ai ensuite porté cette proposition en autonomie, tout en utilisant les retours de mon Product Owner pour valider sa cohérence fonctionnelle."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Rendre Gliint indépendant des contraintes d'un fournisseur d'API",
+          "blocks": [
+            {
+              "title": "Le problème : un accès bloqué",
+              "paragraphs": [
+                "Dans Gliint, je souhaitais connecter différents comptes de réseaux sociaux afin d'afficher les principales informations publiques associées à chaque compte. Cette fonctionnalité dépendait cependant d'API externes dont les conditions d'accès variaient selon les plateformes.",
+                "J'ai notamment rencontré des difficultés avec l'API de Facebook. Son utilisation nécessitait de nombreuses autorisations ainsi qu'une validation de l'application par le fournisseur. J'ai donc découvert qu'une API documentée ne pouvait pas nécessairement être utilisée immédiatement dans les conditions prévues par mon projet.",
+                "Cette dépendance risquait de bloquer le développement de la fonctionnalité pendant toute la durée du processus d'approbation. Une intégration directement liée à l'API officielle aurait aussi rendu un changement de fournisseur coûteux, car la logique spécifique à cette API aurait pu se retrouver dans plusieurs parties de l'application."
+              ]
+            },
+            {
+              "title": "Une solution temporaire",
+              "paragraphs": [
+                "Pour continuer à avancer, j'ai utilisé temporairement des API légales de scraping capables de récupérer les données publiques d'un compte à partir de son identifiant unique. Cette solution intermédiaire me permettait de construire et de tester la fonctionnalité sans attendre l'autorisation du fournisseur officiel."
+              ]
+            },
+            {
+              "title": "Séparer le besoin du fournisseur",
+              "paragraphs": [
+                "Je ne voulais toutefois pas que cette réponse temporaire devienne une dépendance permanente difficile à remplacer. J'ai donc conçu une séparation entre les besoins de l'application et la manière concrète de récupérer les informations auprès d'un fournisseur.",
+                "Pour cela, j'ai défini des interfaces décrivant les opérations attendues par l'application. Chaque fournisseur peut proposer sa propre implémentation de ce contrat, qu'il s'agisse d'une API de scraping ou de l'API officielle du réseau social.",
+                "J'ai associé cette abstraction à l'injection de dépendances. Les parties de l'application qui ont besoin des informations d'un compte utilisent l'interface commune sans dépendre directement du fournisseur actif. Le choix de l'implémentation peut ainsi évoluer sans obliger à réécrire toute la logique consommatrice."
+              ]
+            },
+            {
+              "title": "Le remplacement par l'API officielle",
+              "paragraphs": [
+                "Cette conception ne répondait pas seulement à un risque théorique. Une fois mon application autorisée par le fournisseur, j'ai effectivement pu remplacer l'API temporaire par l'API officielle. L'architecture mise en place a limité les changements nécessaires, puisque le reste de l'application continuait à s'appuyer sur le même contrat."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Ce problème m'a appris à intégrer les contraintes externes dans mes décisions d'architecture. Un service tiers peut modifier ses conditions, retarder une approbation ou ne pas fournir immédiatement les accès attendus. L'application doit donc, lorsque l'enjeu le justifie, éviter de confondre son besoin métier avec l'implémentation particulière d'un fournisseur.",
+                "Il fallait néanmoins conserver une solution proportionnée. L'objectif n'était pas de multiplier les abstractions partout dans le projet, mais de protéger précisément une fonctionnalité dont la dépendance externe avait déjà créé un blocage réel.",
+                "Cette expérience illustre ainsi deux dimensions de ma résolution de problèmes : trouver une réponse pragmatique pour ne pas interrompre le développement, puis structurer cette réponse afin qu'elle puisse être remplacée proprement lorsque la situation évolue."
+              ]
+            }
+          ],
+          "diagram": {
+            "title": "Remplacer le fournisseur sans reconstruire la fonctionnalité",
+            "steps": [
+              {
+                "title": "Besoin de l'application",
+                "text": "Afficher les informations publiques d'un compte."
+              },
+              {
+                "title": "Contrat commun",
+                "text": "Une interface décrit les opérations attendues, sans nommer de fournisseur."
+              },
+              {
+                "title": "Solution temporaire",
+                "text": "Une API de scraping légale respecte ce contrat et permet de continuer le développement."
+              },
+              {
+                "title": "Solution définitive",
+                "text": "Après l'autorisation, l'API officielle prend sa place derrière le même contrat."
+              }
+            ]
+          },
+          "result": [
+            "J'ai pu poursuivre le développement de Gliint avec une source de données temporaire, puis passer à l'API officielle après l'approbation de l'application. L'utilisation d'interfaces et de l'injection de dépendances a permis de remplacer le fournisseur sans reconstruire toute la fonctionnalité."
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée a été d'anticiper le caractère temporaire de la première solution. Plutôt que de disperser la dépendance à l'API de scraping dans le projet, j'ai isolé les fournisseurs derrière un contrat commun. J'ai ainsi transformé une contrainte externe bloquante en une architecture capable d'accompagner l'évolution réelle du projet."
+          ],
+          "relatedItems": [
+            {
+              "label": "Gliint",
+              "href": "/projects/gliint"
+            },
+            {
+              "label": "Architecture logicielle : le contrat des fournisseurs",
+              "href": "/competences/architecture-logicielle#anecdote-2"
+            }
+          ]
+        }
+      ],
+      "closing": [
+        {
+          "title": "Le lien entre ces deux expériences",
+          "paragraphs": [
+            "Ces deux expériences montrent que je n'associe pas la résolution de problèmes à une seule catégorie de difficultés. Chez Cikaba, le problème concernait la compréhension d'une fonctionnalité riche en données ; dans Gliint, il venait d'une dépendance externe qui empêchait le projet d'avancer comme prévu.",
+            "Dans les deux cas, la solution a reposé sur la même logique : comprendre la contrainte réelle, éviter de traiter uniquement le symptôme et proposer une structure capable d'évoluer. Cette démarche me permet de relier la conception d'interface, l'architecture logicielle et le diagnostic technique autour d'un même objectif : apporter une réponse utile, claire et maintenable."
+          ]
+        }
+      ]
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Aujourd'hui, je situe mon niveau en résolution de problèmes entre intermédiaire et avancé. Je suis capable de prendre en charge des difficultés variées, qu'elles concernent le comportement d'une application, son architecture ou la manière de présenter une information complexe.",
+          "L'une de mes forces est ma détermination. Lorsqu'un problème apparaît, je cherche à en comprendre l'origine et à trouver une solution plutôt que de rester bloqué dans l'attente. Avec l'expérience, cette persévérance s'est accompagnée d'une méthode plus structurée : reproduire le problème, consulter les logs, formuler des hypothèses, examiner ensuite le code et vérifier la réponse à l'aide des critères de validation.",
+          "Mon expérience chez Cikaba a également renforcé ma capacité à ne pas valider seul ma propre solution. Les revues par mes collaborateurs, les tests automatisés et la Definition of Done apportent des contrôles complémentaires. Ils réduisent les risques de régression et m'obligent à démontrer que la solution répond réellement au besoin attendu."
+        ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Je considère cette compétence comme centrale dans mon profil. Les technologies changent et les problèmes rencontrés ne se présentent jamais exactement de la même manière. Une méthode d'analyse solide me paraît donc plus durable que la connaissance d'une solution particulière. Elle me permet aussi d'intervenir au-delà de ma spécialisation front-end actuelle."
+        ]
+      },
+      {
+        "title": "Mes limites",
+        "paragraphs": [
+          "Je reste toutefois conscient d'une limite : il peut m'arriver de vouloir trouver une réponse trop rapidement. Lorsque j'ai déjà une intuition sur l'origine du problème, je peux être tenté de privilégier cette piste avant d'avoir suffisamment vérifié les autres hypothèses. Mon expérience me permet souvent de viser juste, mais elle ne doit pas remplacer l'observation et la collecte de preuves.",
+          "J'ai également tendance à imaginer des solutions trop complètes ou trop complexes. Une architecture capable de résoudre tous les cas possibles peut sembler séduisante, mais elle ajoute du code, augmente le coût du développement et crée de nouvelles responsabilités de maintenance. La solution la plus ambitieuse n'est donc pas toujours celle qui apporte le plus de valeur au produit."
+        ]
+      },
+      {
+        "title": "Mon principal axe de progression",
+        "paragraphs": [
+          "Mon principal axe de progression consiste à mieux estimer la réponse à adopter. Je veux continuer à développer ma capacité à limiter le périmètre d'une solution, à comparer son coût à sa valeur ajoutée et à préserver une possibilité d'évolution sans anticiper des besoins trop incertains."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Le conseil que je retiens de mes expériences est de ne pas commencer par le code. Il faut d'abord reproduire, observer et comprendre. Je retiens aussi qu'un problème bien résolu n'est pas simplement un comportement qui a disparu : sa cause est comprise, la solution est validée et son coût futur reste cohérent avec la valeur qu'elle apporte."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai d'abord progressé par l'expérience, en multipliant les essais. Ma progression s'est accélérée chez Cikaba lorsque j'ai adopté une méthode : reproduire, consulter les logs, formuler des hypothèses, puis vérifier. Je suis aujourd'hui rapide sur les problèmes d'interface, mais plus lent lorsque la cause traverse plusieurs couches techniques."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de ma démarche",
+        "paragraphs": [
+          "Au début de mon parcours, ma manière de résoudre les problèmes reposait principalement sur la recherche et les essais successifs. Je cherchais surtout à faire fonctionner la fonctionnalité ou à faire disparaître le comportement incorrect.",
+          "Mon expérience professionnelle chez Cikaba m'a permis de rendre cette démarche plus structurée. J'ai appris à reproduire un incident, à consulter les logs avant de modifier le code, à utiliser des checklists, à m'appuyer sur les tests automatisés et à faire valider une solution par d'autres collaborateurs.",
+          "Les post-mortems m'ont également appris à conserver une trace du raisonnement. Comprendre les causes d'un incident et le contexte d'une solution permet de gagner du temps lorsqu'une difficulté similaire réapparaît. Je souhaite continuer à intégrer cette logique de capitalisation dans ma manière de travailler."
+        ]
+      },
+      {
+        "title": "À moyen terme",
+        "paragraphs": [
+          "À moyen terme, mon objectif est de consolider mon niveau avancé en améliorant encore la précision de mes diagnostics. Je veux mieux hiérarchiser mes hypothèses, éviter de partir trop rapidement vers une solution et identifier plus tôt les situations dans lesquelles une réponse simple suffit.",
+          "Je souhaite également progresser dans l'évaluation du compromis entre le coût et la valeur ajoutée. Cela implique de mieux estimer le périmètre nécessaire, la complexité créée, le risque de régression et la maintenance future avant de retenir une approche."
+        ]
+      },
+      {
+        "title": "Le lien avec mon projet professionnel",
+        "paragraphs": [
+          "Cette évolution est directement liée à mon projet professionnel. Je souhaite devenir développeur full-stack et être capable de traiter un problème sur l'ensemble d'une application, depuis l'interface et l'expérience utilisateur jusqu'aux échanges avec les API, aux traitements back-end et aux données.",
+          "Mon expérience actuelle me donne déjà une vision solide des problèmes front-end, de la conception d'interfaces et de certaines décisions d'architecture. Pour atteindre mon objectif, je veux multiplier les situations où je dois suivre un comportement de bout en bout et comprendre les interactions entre toutes les couches du produit.",
+          "À terme, je veux être reconnu comme un développeur capable non seulement de trouver une solution, mais aussi d'expliquer pourquoi elle est adaptée, quelles alternatives ont été écartées et comment elle pourra être maintenue. Pour moi, c'est cette capacité de décision, autant que la résolution technique elle-même, qui marque le passage vers une maîtrise avancée."
+        ]
+      }
+    ],
+    "plan": {
+      "targetLevel": 4,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Étudier les pratiques de post-mortem et de supervision décrites par Google dans ses ouvrages sur la fiabilité des services.",
+          "resource": {
+            "label": "La culture du post-mortem, Google SRE",
+            "href": "https://sre.google/workbook/postmortem-culture/"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Pour chaque problème important, écrire au moins deux hypothèses et l'observation qui permettrait d'écarter chacune d'elles avant de modifier le code."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, prendre en charge des incidents qui concernent à la fois l'interface et l'API, puis rédiger et présenter le post-mortem à l'équipe."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre le temps de diagnostic, le nombre d'incidents rouverts et la part des corrections accompagnées d'un test de non-régression."
+        }
+      ]
+    }
+  },
+  "relatedProjects": [
+    {
+      "label": "Plyo",
+      "href": "/projects/plyo"
+    },
+    {
+      "label": "Expérience Cikaba",
+      "href": "/parcours/cikaba"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "SFHelper",
+      "href": "/projects/sfhelper"
+    },
+    {
+      "label": "Canap",
+      "href": "/projects/canap"
+    },
+    {
+      "label": "Squad",
+      "href": "/projects/squad"
+    },
+    {
+      "label": "INRAE",
+      "href": "/parcours/inrae"
+    }
+  ]
+}

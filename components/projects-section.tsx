@@ -7,6 +7,8 @@ type ProjectCardProps = {
   title: string;
   description: string;
   image: string;
+  video?: string;
+  videoPoster?: string;
   logo: string;
 };
 
@@ -15,6 +17,8 @@ export function ProjectCard({
   title,
   description,
   image,
+  video,
+  videoPoster,
   logo,
 }: Readonly<ProjectCardProps>) {
   return (
@@ -24,12 +28,26 @@ export function ProjectCard({
     >
       <article>
         <div className="relative h-50 overflow-hidden rounded-[22px]">
-          <Image
-            src={image}
-            alt={title}
-            fill
-            className="rounded-[22px] object-cover object-[50%_0%] border border-black/10"
-          />
+          {video ? (
+            <video
+              src={video}
+              poster={videoPoster ?? image}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              aria-label={title}
+              className="absolute inset-0 size-full rounded-[22px] object-cover border border-black/10"
+            />
+          ) : (
+            <Image
+              src={image}
+              alt={title}
+              fill
+              className="rounded-[22px] object-cover object-[50%_0%] border border-black/10"
+            />
+          )}
         </div>
 
         <div className="relative px-2 pb-2 pt-7">
@@ -66,13 +84,15 @@ export function ProjectsSection() {
       </h2>
 
       <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-        {allProjects.slice(0, 5).map((project, index) => (
+        {allProjects.map((project, index) => (
           <ProjectCard
             key={`${project.title}-${index}`}
             slug={project.slug}
             title={project.title}
             description={project.shortDescription}
             image={project.coverImage}
+            video={project.coverVideo}
+            videoPoster={project.coverVideoPoster}
             logo={project.logo}
           />
         ))}

@@ -1,0 +1,79 @@
+{
+  "slug": "mastere-iscod",
+  "facts": [
+    {
+      "label": "Titre préparé",
+      "value": "Expert en ingénierie du logiciel"
+    },
+    {
+      "label": "Niveau",
+      "value": "RNCP niveau 7, équivalent bac +5"
+    },
+    {
+      "label": "Rythme",
+      "value": "Alternance chez Cikaba"
+    },
+    {
+      "label": "Format",
+      "value": "À distance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "etablissement",
+      "title": "L'établissement",
+      "blocks": [
+        {
+          "paragraphs": [
+            "L'ISCOD est une école en ligne spécialisée dans le business et l'informatique. Ses formations sont entièrement suivies en alternance et à distance.",
+            "Le mastère prépare au titre d'Expert en ingénierie du logiciel. Il prolonge mon BUT en ajoutant une vision plus large : concevoir une architecture, organiser un projet, contrôler la qualité et justifier ses choix."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedagogie",
+      "title": "Ma vision de la pédagogie",
+      "blocks": [
+        {
+          "title": "Apprendre, puis appliquer",
+          "paragraphs": [
+            "L'alternance est ce qui donne le plus de valeur à cette formation. Une notion vue en cours peut être confrontée rapidement à une situation réelle chez Cikaba, et un problème rencontré en entreprise donne du sens à la théorie."
+          ]
+        },
+        {
+          "title": "Une autonomie exigeante",
+          "paragraphs": [
+            "Le format à distance laisse une grande liberté d'organisation. Il demande en contrepartie de planifier son travail et d'aller chercher de l'aide au bon moment. Les échanges spontanés d'une salle de classe sont moins présents : je les retrouve surtout avec mon équipe en entreprise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acquis",
+      "title": "Ce que j'y ai construit",
+      "blocks": [
+        {
+          "title": "PMT Project, un projet mené seul",
+          "paragraphs": [
+            "J'ai développé un outil de gestion de tickets organisé autour d'un tableau Kanban, avec Spring Boot pour le serveur. Ce projet m'a fait travailler les droits d'accès, les tests et l'automatisation des livraisons.",
+            "Le serveur compte 110 méthodes de test. La chaîne d'intégration est configurée pour échouer si la couverture passe sous 60 %."
+          ]
+        }
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "title": "Le back-end de PMT Project",
+      "description": "Back-end, anecdote 1",
+      "href": "/competences/back-end#anecdote-1"
+    },
+    {
+      "title": "Les pipelines et la qualité",
+      "description": "Déploiement & DevOps, anecdote 3",
+      "href": "/competences/deploiement-devops#anecdote-3"
+    }
+  ],
+  "projects": []
+}

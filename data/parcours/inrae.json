@@ -1,0 +1,131 @@
+{
+  "slug": "inrae",
+  "facts": [
+    {
+      "label": "Poste",
+      "value": "Développeur full-stack"
+    },
+    {
+      "label": "Statut",
+      "value": "Stagiaire, puis salarié en CDD"
+    },
+    {
+      "label": "Responsabilité",
+      "value": "Conception et développement d'un jeu sérieux"
+    },
+    {
+      "label": "Formation suivie",
+      "value": "2e année de BUT"
+    }
+  ],
+  "sections": [
+    {
+      "id": "entreprise",
+      "title": "L'organisme et le besoin",
+      "blocks": [
+        {
+          "title": "Un institut de recherche public",
+          "paragraphs": [
+            "INRAE est un institut de recherche public consacré à l'agriculture, à l'alimentation et à l'environnement. Il est né en 2020 de la fusion de l'INRA et de l'Irstea."
+          ]
+        },
+        {
+          "title": "Apprendre à protéger sa santé en jouant",
+          "paragraphs": [
+            "Le projet, mené pour des chercheurs, portait sur la santé et l'alimentation des jeunes. Il consistait à créer un jeu de questions qui donne un conseil après chaque réponse. L'enjeu était de rendre le message clair sans transformer le jeu en examen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "title": "Mon rôle",
+      "blocks": [
+        {
+          "paragraphs": [
+            "J'ai conçu l'architecture et développé la version web pendant mon stage. J'ai ensuite été recruté en CDD pour réaliser la version mobile avec Flutter. Les besoins scientifiques venaient des chercheurs. Mon travail était de les traduire en parcours, en règles de jeu et en interfaces."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missions",
+      "title": "Les étapes",
+      "blocks": [
+        {
+          "title": "Structurer la version web",
+          "paragraphs": [
+            "J'ai développé le site en PHP avec une conception MVC. Un contrôleur d'entrée reçoit chaque demande et l'oriente selon que la personne est connectée ou non. Les accès à la base de données sont regroupés dans des classes dédiées, séparées des pages affichées."
+          ]
+        },
+        {
+          "title": "Construire une partie",
+          "paragraphs": [
+            "Les questions sont réparties en quatre thèmes : alimentation, santé, activité physique et mise en situation. Chaque réponse rapporte des points dans son thème, puis le joueur lit un conseil avant de continuer. Les scores alimentent ensuite un classement."
+          ],
+          "diagram": {
+            "title": "Le déroulement d'une partie",
+            "steps": [
+              {
+                "title": "Connexion",
+                "text": "Le joueur retrouve son compte et ses résultats."
+              },
+              {
+                "title": "Question",
+                "text": "Une question est tirée au hasard dans le thème en cours."
+              },
+              {
+                "title": "Conseil",
+                "text": "Les points obtenus et une explication apparaissent après la réponse."
+              },
+              {
+                "title": "Bilan",
+                "text": "Le score est détaillé par thème et enregistré pour le classement."
+              }
+            ],
+            "caption": "Le conseil vient juste après la réponse, au moment où le joueur se demande pourquoi il a gagné ou perdu des points."
+          }
+        },
+        {
+          "title": "Passer au mobile avec Flutter",
+          "paragraphs": [
+            "J'ai recréé le parcours dans une application Flutter, destinée à Android et à iOS. L'application récupère les questions et envoie les scores au serveur du jeu : les deux versions partagent ainsi les mêmes contenus. Une partie compte vingt questions, soit cinq par thème, avec une barre de progression."
+          ]
+        },
+        {
+          "title": "Vérifier le fonctionnement",
+          "paragraphs": [
+            "J'ai écrit des tests PHPUnit sur les classes représentant les utilisateurs et les administrateurs. Une chaîne d'intégration continue les lançait à chaque envoi de code. Les parcours complets, sur le web comme sur mobile, étaient contrôlés à la main."
+          ]
+        }
+      ],
+      "layout": "steps"
+    },
+    {
+      "id": "resultats",
+      "title": "Les résultats et mon recul",
+      "blocks": [
+        {
+          "title": "Ce qui a été livré",
+          "paragraphs": [
+            "Le projet a abouti à une version web et à une version mobile. Le passage du stage au CDD a permis de prolonger le travail et de rendre le jeu utilisable sur téléphone."
+          ]
+        },
+        {
+          "title": "Pour moi",
+          "paragraphs": [
+            "C'était ma première expérience professionnelle de développeur. J'y ai appris à partir d'un besoin exprimé par des non-développeurs, puis à adapter un même parcours à deux supports. La pratique de Flutter m'a aussi servi dans JustMusic."
+          ]
+        },
+        {
+          "title": "Ce que je ferais autrement",
+          "paragraphs": [
+            "Dans l'application mobile, une même classe gère la navigation, les appels au serveur et les données du joueur. Je séparerais aujourd'hui ces responsabilités, ce qui faciliterait les tests. Je couvrirais aussi en priorité le calcul des scores, qui est la règle la plus importante du jeu."
+          ]
+        }
+      ]
+    }
+  ],
+  "proofs": [],
+  "projects": ["justmusic"]
+}

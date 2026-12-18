@@ -1,0 +1,417 @@
+{
+  "slug": "design-ui-ux",
+  "category": "technique",
+  "title": "Design UI/UX",
+  "description": "Conception d'interfaces modernes, cohérentes et adaptées aux besoins des utilisateurs, de l'analyse du besoin jusqu'à leur intégration, avec une maîtrise avancée de Figma.",
+  "level": 4,
+  "accentColor": "#FF7A90",
+  "icon": "PaintBrushIcon",
+  "heroImage": "/images/illustration-3.png",
+  "galleryImage": "/images/photo-about-me-3.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Au-delà de l'esthétique",
+        "paragraphs": [
+          "Pour moi, le design UI/UX ne consiste pas simplement à créer une interface esthétique. Il s'agit avant tout de réfléchir à la manière dont un utilisateur va comprendre une application, retrouver les informations dont il a besoin et effectuer ses actions de manière simple et intuitive."
+        ]
+      },
+      {
+        "title": "UI et UX, deux aspects complémentaires",
+        "paragraphs": [
+          "Je distingue deux aspects complémentaires. L'UI concerne principalement la partie visuelle : les couleurs, les espacements, la typographie, les composants et la cohérence graphique. L'UX concerne davantage l'expérience globale, notamment l'organisation des informations, la navigation et la compréhension des fonctionnalités.",
+          "Une interface peut être visuellement réussie, mais rester difficile à utiliser si les informations sont mal hiérarchisées. À l'inverse, une interface relativement simple peut être particulièrement efficace si elle présente les bonnes informations au bon endroit. C'est cet équilibre entre esthétique et facilité d'utilisation qui m'intéresse particulièrement."
+        ]
+      },
+      {
+        "title": "Sa place dans mon métier",
+        "paragraphs": [
+          "Cette compétence occupe une place importante dans mon profil de développeur front-end. Chez Cikaba, je ne me contente pas d'intégrer des maquettes existantes : je suis également à l'origine de nombreuses propositions de conception. Je dispose d'une grande autonomie dans mes choix UI/UX, ce qui me permet de réfléchir à l'organisation des écrans avant leur développement."
+        ]
+      },
+      {
+        "title": "Mon outil principal : Figma",
+        "paragraphs": [
+          "Au fil de mes expériences, j'ai également acquis une maîtrise avancée de Figma. Je l'utilise aussi bien pour concevoir des interfaces que pour construire des design systems, organiser des composants réutilisables et préparer leur intégration technique."
+        ]
+      }
+    ],
+    "news": {
+      "title": "Figma ouvre son espace de travail aux agents d'IA",
+      "date": "24 mars 2026",
+      "source": {
+        "label": "Figma, Agents, meet the Figma canvas",
+        "href": "https://www.figma.com/blog/the-figma-canvas-is-now-open-to-agents/"
+      },
+      "summary": [
+        "Figma a annoncé que des agents d'IA peuvent désormais créer et modifier directement des éléments dans un fichier, grâce à son serveur MCP. Jusqu'ici, ces agents servaient surtout à lire une maquette pour produire du code.",
+        "Les agents s'appuient sur les composants et les variables du design system. Les équipes peuvent aussi leur fournir des consignes écrites qui décrivent leurs règles de conception."
+      ],
+      "link": [
+        "J'utilise déjà le MCP de Figma pour transmettre mes maquettes à des agents de développement. Cette annonce prolonge donc une pratique que je connais.",
+        "Elle renforce surtout l'intérêt d'un design system bien construit. Un agent reproduit les règles qu'on lui donne : si les variables et les variantes sont incohérentes, il multiplie les incohérences. Le travail du designer se déplace vers la définition de ces règles et la validation auprès des utilisateurs."
+      ]
+    },
+    "proof": {
+      "intro": [
+        {
+          "title": "Ma façon d'aborder un besoin",
+          "paragraphs": [
+            "J'ai principalement développé mes compétences en design UI/UX à travers mes projets personnels et mon expérience professionnelle chez Cikaba. Dans mon entreprise, j'ai la liberté de proposer l'apparence et l'organisation des interfaces. Lorsqu'une nouvelle fonctionnalité doit être conçue, je commence généralement par analyser le besoin et les informations qui devront être présentées à l'utilisateur.",
+            "Je prends ensuite le temps de rechercher des inspirations, à la fois dans des applications existantes dont les interfaces ont déjà fait leurs preuves et sur des plateformes comme Dribbble, qui me permettent de découvrir des approches graphiques plus modernes.",
+            "Je ne cherche pas à reproduire directement ces interfaces, mais plutôt à comprendre certains choix de conception et à déterminer s'ils peuvent être adaptés au contexte du projet."
+          ]
+        },
+        {
+          "title": "Des échanges avec mon Product Owner",
+          "paragraphs": [
+            "J'échange ensuite avec mon Product Owner pour vérifier que mes propositions correspondent au besoin métier, ou pour clarifier certains points lorsque le fonctionnement attendu n'est pas suffisamment précis. Cette méthode m'a progressivement permis de développer une approche dans laquelle je réfléchis autant à l'organisation des informations qu'à leur apparence."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Repenser le dashboard de Cikaba pour moderniser et harmoniser l'expérience utilisateur",
+          "blocks": [
+            {
+              "title": "Le contexte : reprendre ma première version",
+              "paragraphs": [
+                "L'une de mes réalisations les plus représentatives est la refonte récente du dashboard de Cikaba. Ce projet possède une importance particulière dans mon parcours, car j'avais déjà conçu une première version de cette interface lors de mon arrivée dans l'entreprise, environ trois ans auparavant.",
+                "À cette époque, je disposais de moins d'expérience en design UI/UX et ma maîtrise de Figma était moins approfondie. Mes choix de conception étaient davantage guidés par le rendu visuel immédiat, sans toujours prendre suffisamment de recul sur la cohérence globale de l'application.",
+                "Avec les années, j'ai acquis une meilleure connaissance du produit, de ses différentes fonctionnalités et des besoins auxquels il répond. J'ai également progressé techniquement, aussi bien sur Figma que sur les technologies utilisées pour développer les interfaces."
+              ]
+            },
+            {
+              "title": "Mon objectif : une structure de lecture commune",
+              "paragraphs": [
+                "Lorsque j'ai eu l'occasion de reprendre le dashboard, j'ai donc souhaité aller au-delà d'une simple modernisation esthétique. Mon objectif principal était d'unifier les styles et de construire une structure de lecture commune entre les différents écrans de l'application.",
+                "En effet, lorsque des pages présentent des informations comparables avec des organisations trop différentes, l'utilisateur doit constamment s'adapter à de nouveaux repères. Je voulais donc rendre la lecture plus naturelle en conservant une structure simple, générique et réutilisable."
+              ]
+            },
+            {
+              "title": "Ma démarche sur Figma",
+              "paragraphs": [
+                "J'ai commencé par reprendre l'organisation des différentes interfaces et réfléchir à la manière dont les informations pouvaient être hiérarchisées. J'ai ensuite travaillé sur Figma pour proposer une direction visuelle plus homogène, en accordant une attention particulière aux espacements, à la typographie, aux composants et à la disposition des contenus.",
+                "Pour cela, je me suis appuyé sur les fonctionnalités avancées de Figma, notamment l'Auto Layout, les composants réutilisables et les variables de design.",
+                "L'Auto Layout me permet de construire des éléments dont les espacements et les dimensions sont organisés selon des règles précises. Les composants et leurs variants me permettent de conserver une cohérence entre les différents écrans, tandis que les variables facilitent la centralisation des propriétés visuelles comme les couleurs ou les espacements.",
+                "J'ai également cherché à concevoir des structures suffisamment génériques pour pouvoir être réutilisées dans plusieurs parties de l'application, plutôt que de créer une organisation différente pour chaque écran."
+              ]
+            },
+            {
+              "title": "Le recul sur mon propre travail",
+              "paragraphs": [
+                "Cette refonte m'a demandé de prendre du recul sur mes propres réalisations et de remettre en question certains choix que j'avais effectués trois ans auparavant."
+              ]
+            }
+          ],
+          "result": [
+            "Cette refonte a permis de proposer une interface modernisée, construite autour d'une organisation plus homogène des informations et d'une identité visuelle commune aux différents écrans du dashboard. Les vues de workflow, d'entreprise et d'action ci-dessous illustrent cette harmonisation : les panneaux latéraux, les boutons, les champs et les statuts conservent des repères visuels communs, tandis que les informations sont regroupées selon leur rôle.",
+            "Cette refonte illustre également mon évolution professionnelle : j'ai pu reprendre une interface que j'avais moi-même conçue à mes débuts et lui appliquer les méthodes, les outils et les connaissances que j'ai acquis depuis."
+          ],
+          "resultImages": [
+            {
+              "src": "/images/competences/front-end/cikaba-workflow.png",
+              "alt": "Vue d'un workflow Cikaba avec une progression synthétique et des informations détaillées organisées dans un panneau latéral.",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Workflow : la progression, les statuts et les réponses aux formulaires suivent une hiérarchie visuelle qui distingue la synthèse des détails. Cliquer sur le visuel pour l'agrandir."
+            },
+            {
+              "src": "/images/competences/front-end/cikaba-company.png",
+              "alt": "Fiche entreprise Cikaba présentant les informations générales, les contacts et l'historique avec des sections et des composants visuellement cohérents.",
+              "width": 3840,
+              "height": 2160,
+              "caption": "Entreprise : les champs, les espacements et les séparations entre sections reprennent les mêmes règles graphiques pour conserver des repères d'une vue à l'autre. Cliquer sur le visuel pour l'agrandir."
+            },
+            {
+              "src": "/images/competences/front-end/cikaba-action.png",
+              "alt": "Fiche action Cikaba reprenant la même structure de panneau latéral, avec une barre d'actions et des sections pour les dates et les responsables.",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Action : les boutons sont placés en haut et les informations sont regroupées par thème, dans une structure cohérente avec les autres écrans. Cliquer sur le visuel pour l'agrandir."
+            }
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée a été de ne pas traiter cette refonte comme un simple changement graphique. J'ai cherché à améliorer la cohérence de l'application dans son ensemble, en privilégiant une organisation réutilisable et des repères visuels communs.",
+            "Cette réalisation montre également ma capacité à prendre des décisions de conception en autonomie, mais aussi à remettre en question mon propre travail lorsque mon expérience me permet d'identifier des améliorations possibles."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Simplifier la lecture de workflows complexes grâce à une hiérarchisation des informations",
+          "blocks": [
+            {
+              "title": "Le problème : trop d'informations à afficher",
+              "paragraphs": [
+                "Une autre réalisation qui m'a particulièrement demandé de réfléchir à l'expérience utilisateur concerne la visualisation des workflows dans l'application Cikaba.",
+                "La difficulté venait principalement de la quantité et de la complexité des informations à afficher. Un workflow peut être composé de plusieurs étapes, chacune contenant différents formulaires. Ces formulaires et ces étapes possèdent également leurs propres statuts, ce qui représente plusieurs niveaux d'informations que l'utilisateur doit pouvoir consulter et comprendre.",
+                "Le problème était donc de trouver une manière de représenter l'ensemble du workflow sans surcharger l'interface, tout en permettant d'accéder aux détails de chaque élément."
+              ]
+            },
+            {
+              "title": "Choisir l'essentiel",
+              "paragraphs": [
+                "Afficher directement toutes les étapes, les formulaires, les statuts et les historiques aurait rendu la lecture plus difficile. Je devais donc déterminer quelles informations étaient réellement nécessaires à la compréhension immédiate du workflow et lesquelles pouvaient être consultées dans un second temps."
+              ]
+            },
+            {
+              "title": "La solution : des étapes reliées et un panneau latéral",
+              "paragraphs": [
+                "J'ai choisi de représenter les workflows à l'aide de points reliés entre eux par des lignes, chaque point correspondant à une étape. Ce choix permet de visualiser rapidement la structure générale du processus sans afficher immédiatement l'intégralité des informations associées.",
+                "Lorsqu'un utilisateur clique sur un point, un panneau latéral, appelé drawer, permet d'accéder aux informations détaillées de l'étape sélectionnée. L'utilisateur peut alors consulter les formulaires associés, leurs informations et l'historique de l'étape.",
+                "Cette solution repose sur une logique de hiérarchisation progressive. Dans un premier temps, l'utilisateur dispose d'une représentation synthétique du workflow. Il peut ensuite choisir une étape pour accéder à davantage d'informations, sans quitter complètement la vue d'ensemble."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "J'ai particulièrement apprécié cette réalisation, car elle m'a demandé de réfléchir au-delà de l'apparence des composants. La véritable difficulté consistait à organiser les données de manière compréhensible et à déterminer le bon niveau d'information à présenter à chaque moment.",
+                "Ce travail m'a également permis de mieux comprendre qu'en UI/UX, simplifier une interface ne signifie pas nécessairement supprimer des informations. Il peut simplement s'agir de mieux organiser leur affichage et de permettre à l'utilisateur de les consulter lorsqu'il en a besoin."
+              ]
+            }
+          ],
+          "result": [
+            "J'ai conçu une représentation visuelle des workflows reposant sur une vue synthétique des étapes, complétée par un panneau latéral permettant de consulter les formulaires, les statuts et les historiques associés.",
+            "Le visuel ci-dessous montre cette hiérarchie : les informations générales et la progression apparaissent en haut, puis les réponses aux formulaires sont regroupées dans des sections repliables. Cette organisation permet de distinguer la vue d'ensemble du processus de ses détails, que l'utilisateur peut consulter au fur et à mesure."
+          ],
+          "resultImages": [
+            {
+              "src": "/images/competences/front-end/cikaba-workflow.png",
+              "alt": "Panneau latéral d'un workflow Cikaba avec les informations générales et la progression en haut, puis les réponses aux formulaires regroupées par pages repliables.",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Hiérarchisation des informations : la progression donne une lecture synthétique du workflow, tandis que les sections repliables permettent de consulter les réponses sans tout afficher simultanément. Cliquer sur le visuel pour l'agrandir."
+            }
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée a été de proposer une solution de conception adaptée à une problématique métier complexe. Plutôt que d'afficher toutes les données disponibles, j'ai réfléchi à leur importance et à leur ordre de présentation.",
+            "Cette expérience démontre ma capacité à transformer des informations complexes en une interface structurée, en accordant une attention particulière à la compréhension de l'utilisateur et à la navigation entre les différents niveaux de détail."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Structurer un design system avancé sur Figma et faciliter le passage au développement",
+          "blocks": [
+            {
+              "title": "Figma, mon principal outil de conception",
+              "paragraphs": [
+                "Au fil de mes projets, Figma est devenu mon principal outil de conception. Je l'utilise aujourd'hui à un niveau avancé, en exploitant ses fonctionnalités de structuration et de réutilisation."
+              ]
+            },
+            {
+              "title": "Centraliser les règles visuelles",
+              "paragraphs": [
+                "Chez Cikaba, j'ai notamment travaillé à la mise en place d'un design system pour centraliser les règles visuelles de l'application et conserver une cohérence entre les différentes interfaces. L'objectif était d'éviter de traiter chaque écran indépendamment et de disposer d'une base commune pour les futurs développements.",
+                "J'ai ainsi organisé des variables correspondant notamment aux couleurs, aux espacements et aux tailles de texte. Cette approche permet de définir des valeurs communes et de les réutiliser dans les différents composants, plutôt que de les renseigner manuellement à chaque fois.",
+                "Par exemple, lorsqu'une couleur ou un espacement doit évoluer, le fait de l'avoir centralisé permet de modifier la valeur concernée plutôt que de devoir reprendre individuellement tous les éléments qui l'utilisent."
+              ]
+            },
+            {
+              "title": "Construire des éléments réutilisables",
+              "paragraphs": [
+                "J'utilise également les composants Figma avec leurs variants et leurs propriétés afin de construire des éléments réutilisables et configurables. Cela me permet de conserver une structure commune pour un même type de composant, tout en prenant en compte ses différentes déclinaisons.",
+                "L'Auto Layout est aussi une fonctionnalité que je maîtrise particulièrement bien. Je l'utilise pour organiser les éléments selon des règles précises d'espacement, d'alignement et de dimensionnement. Cette approche est directement liée à mes connaissances en développement front-end, puisque je retrouve des logiques comparables lorsque je travaille avec Flexbox en CSS.",
+                "Je maîtrise également les variables et leurs modes, les contraintes responsive ainsi que les prototypes interactifs, qui me permettent de représenter les comportements et les parcours d'une interface avant son développement."
+              ]
+            },
+            {
+              "title": "Relier la maquette au développement",
+              "paragraphs": [
+                "L'un des aspects que je trouve particulièrement intéressants dans cette compétence est le lien entre la conception sur Figma et l'intégration technique. Étant également développeur front-end, je ne considère pas la maquette comme une simple image à reproduire. Je cherche à construire une interface dont les composants, les propriétés et l'organisation pourront être repris de manière cohérente pendant le développement."
+              ]
+            },
+            {
+              "title": "Transmettre les maquettes avec le MCP de Figma",
+              "paragraphs": [
+                "Dans cette logique, j'utilise notamment le MCP de Figma pour permettre à des agents de développement d'accéder directement aux informations de mes maquettes.",
+                "Au lieu de devoir interpréter uniquement une capture d'écran, ces agents peuvent s'appuyer sur les propriétés des composants, comme les dimensions, les espacements, les couleurs ou l'organisation des éléments. L'objectif est de réduire les approximations lors de la reconstruction d'une interface et de transmettre les informations de conception de manière plus précise.",
+                "Cette utilisation me pousse également à conserver des fichiers Figma correctement structurés, car la qualité de l'organisation des composants et de leurs propriétés facilite leur exploitation lors du développement."
+              ]
+            }
+          ],
+          "result": [
+            "La création du design system de Cikaba m'a permis de structurer les éléments visuels de l'application autour de règles communes et de composants réutilisables. Les trois captures ci-dessous montrent cette organisation à plusieurs niveaux : les écrans et leurs déclinaisons, les variables avec leurs modes Light et Dark, puis les composants et leurs variantes.",
+            "On y retrouve notamment les boutons, les sélecteurs, les filtres et les barres de recherche utilisés pour construire les interfaces. J'ai également intégré l'utilisation de Figma MCP à ma méthode de travail pour permettre aux agents de développement d'accéder aux propriétés des maquettes et de s'appuyer sur des informations plus précises lors de l'intégration."
+          ],
+          "resultImages": [
+            {
+              "src": "/images/competences/design-ui-ux/figma-screens-overview.png",
+              "alt": "Vue d'ensemble du fichier Figma Cikaba regroupant les écrans des actions, workflows, zones, intervenants, opérations et plans de prévention avec leurs déclinaisons.",
+              "width": 1173,
+              "height": 895,
+              "caption": "Organisation des écrans : les vues et leurs déclinaisons sont regroupées par fonctionnalité pour conserver une vue d'ensemble des interfaces. Cliquer sur la capture pour l'agrandir."
+            },
+            {
+              "src": "/images/competences/design-ui-ux/figma-variables-light-dark.png",
+              "alt": "Tableau des variables Figma de Cikaba avec les collections Colors, Dimensions et Primitives et les modes Light et Dark.",
+              "width": 1346,
+              "height": 821,
+              "caption": "Variables : les couleurs sont centralisées par usage, notamment pour les fonds, les textes et la navigation, avec des valeurs distinctes dans les modes Light et Dark. Cliquer sur la capture pour l'agrandir."
+            },
+            {
+              "src": "/images/competences/design-ui-ux/figma-components-variants.png",
+              "alt": "Bibliothèque de composants Figma Cikaba montrant plusieurs variantes de boutons, des sélecteurs, des filtres et des barres de recherche.",
+              "width": 1182,
+              "height": 831,
+              "caption": "Composants réutilisables : les variantes de boutons, sélecteurs, filtres et barres de recherche permettent de composer les écrans à partir d'une base visuelle commune. Cliquer sur la capture pour l'agrandir."
+            }
+          ],
+          "valueAdded": [
+            "Ma valeur ajoutée réside dans ma capacité à utiliser Figma comme un véritable outil de conception technique, et pas uniquement comme un logiciel de création graphique. Je cherche à appliquer au design des principes que je retrouve dans le développement logiciel : réutilisation, organisation, cohérence et facilité de maintenance.",
+            "Cette double compétence me permet de concevoir des interfaces en anticipant leur intégration, tout en utilisant des outils récents pour rapprocher les étapes de design et de développement."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Aujourd'hui, je considère le design UI/UX comme l'une de mes compétences les plus solides. Je suis autonome dans la conception d'interfaces et je maîtrise les principales fonctionnalités avancées de Figma, notamment l'Auto Layout, les composants, les variants, les variables, les modes et les design systems.",
+          "Mon expérience chez Cikaba m'a également permis de développer ma capacité à comprendre les besoins métier et à proposer des solutions de conception adaptées aux fonctionnalités de l'application."
+        ]
+      },
+      {
+        "title": "Une limite : les méthodes UX",
+        "paragraphs": [
+          "Cependant, je distingue ma maîtrise de la conception UI de ma maîtrise de l'ensemble des méthodes UX. Même si je réfléchis régulièrement aux besoins des utilisateurs, à la navigation et à la hiérarchisation des informations, je n'ai pas encore eu l'occasion de mettre en place de véritables tests utilisateurs structurés.",
+          "Aujourd'hui, mes choix reposent principalement sur ma connaissance du produit, les échanges avec mon Product Owner, l'observation de solutions existantes et les retours qui me sont communiqués. Ces éléments me permettent de prendre des décisions réfléchies, mais ils ne remplacent pas totalement l'observation directe des utilisateurs.",
+          "Je suis conscient qu'une interface que je considère comme intuitive ne sera pas nécessairement comprise de la même manière par toutes les personnes qui l'utilisent."
+        ]
+      },
+      {
+        "title": "Le poids du contexte professionnel",
+        "paragraphs": [
+          "Cette limite est également liée au contexte professionnel. Les délais, les priorités et les ressources disponibles ne permettent pas toujours de mettre en œuvre l'ensemble des méthodes UX que l'on souhaiterait."
+        ]
+      },
+      {
+        "title": "Mon principal axe de progression",
+        "paragraphs": [
+          "Je considère donc que mon principal axe de progression ne concerne plus uniquement la maîtrise des outils, mais davantage la validation de mes choix auprès de véritables utilisateurs."
+        ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "Le design UI/UX est la compétence qui distingue le plus mon profil de celui d'un développeur front-end classique. Elle me permet d'intervenir avant le développement, de proposer une solution à mon Product Owner, puis de la réaliser moi-même."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "J'ai appris Figma progressivement, par la pratique. Ma première version du dashboard de Cikaba était surtout visuelle. La refonte réalisée environ trois ans plus tard repose sur des variables, des modes et des composants. La maîtrise de l'outil a été plus rapide que celle des méthodes UX, que je n'ai pas encore pratiquées de façon structurée."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de construire les règles avant les écrans. Quelques variables de couleurs et d'espacements, ainsi que des composants bien nommés, font gagner plus de temps qu'une première maquette très aboutie. Et il faut montrer tôt son travail, car une interface évidente pour son auteur ne l'est pas toujours pour les autres."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de mon approche",
+        "paragraphs": [
+          "Depuis mon arrivée chez Cikaba, ma manière de concevoir des interfaces a beaucoup évolué.",
+          "Au début, je me concentrais davantage sur l'aspect visuel et sur la réalisation de maquettes correspondant aux fonctionnalités demandées. Avec l'expérience, j'ai progressivement développé une approche plus globale, dans laquelle je prends davantage en compte la cohérence du produit, la hiérarchisation des informations et la réutilisation des composants.",
+          "La refonte du dashboard de Cikaba illustre particulièrement cette progression. Le fait de reprendre, trois ans plus tard, une interface que j'avais moi-même conçue m'a permis de constater l'évolution de mes compétences et de mon regard sur le design.",
+          "Aujourd'hui, je cherche davantage à construire des interfaces durables, cohérentes et faciles à faire évoluer, plutôt que de traiter chaque nouvel écran comme une réalisation indépendante."
+        ]
+      },
+      {
+        "title": "Approfondir mes méthodes de conception",
+        "paragraphs": [
+          "Je souhaite continuer à approfondir cette compétence en faisant évoluer mes méthodes de conception, notamment autour des design systems et des outils qui permettent de rapprocher Figma du développement."
+        ]
+      },
+      {
+        "title": "Expérimenter de vrais tests utilisateurs",
+        "paragraphs": [
+          "À plus long terme, j'aimerais surtout expérimenter de véritables tests utilisateurs afin de confronter mes décisions de conception aux comportements réels des personnes qui utilisent les interfaces.",
+          "Cela me permettrait d'identifier des difficultés que je n'aurais pas anticipées, de mieux comprendre les attentes des utilisateurs et de valider certains choix avant de passer au développement."
+        ]
+      },
+      {
+        "title": "Mon objectif",
+        "paragraphs": [
+          "Mon objectif est de continuer à développer un profil associant la réflexion UI/UX, la maîtrise avancée des outils de conception et les compétences techniques nécessaires pour transformer ces maquettes en applications fonctionnelles."
+        ]
+      }
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Suivre les modules de recherche utilisateur et de tests d'utilisabilité du certificat UX de Google.",
+          "resource": {
+            "label": "Google UX Design, Coursera",
+            "href": "https://www.coursera.org/professional-certificates/google-ux-design"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Organiser un premier test sur Gliint avec cinq personnes : créer une page, ajouter un contenu et retrouver une statistique, sans aide de ma part."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, proposer au Product Owner un court test utilisateur avant le développement d'une fonctionnalité importante, puis en présenter les résultats à l'équipe."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Suivre le taux de réussite de chaque tâche et le nombre de blocages observés, puis comparer ces résultats avant et après correction."
+        }
+      ]
+    }
+  },
+  "relatedProjects": [
+    {
+      "label": "Plyo",
+      "href": "/projects/plyo"
+    },
+    {
+      "label": "Expérience Cikaba",
+      "href": "/parcours/cikaba"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "JustMusic",
+      "href": "/projects/justmusic"
+    },
+    {
+      "label": "Portfolio personnel",
+      "href": "/"
+    },
+    {
+      "label": "Canap",
+      "href": "/projects/canap"
+    },
+    {
+      "label": "INRAE",
+      "href": "/parcours/inrae"
+    }
+  ]
+}

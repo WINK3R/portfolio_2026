@@ -5,7 +5,7 @@ const sections = [
   {
     eyebrow: "Présentation générale",
     paragraphs: [
-      "J’ai 23 ans et je poursuis actuellement un mastère Expert de l’ingénierie logicielle. En parallèle, je suis en alternance chez Cikaba, une entreprise qui digitalise les processus QHSE. Cette double expérience, entre formation et travail en entreprise, me permet de progresser à la fois sur le plan technique et sur la compréhension des besoins concrets d’une organisation.",
+      "J’ai 23 ans et je poursuis actuellement un mastère qui prépare au titre d’Expert en ingénierie du logiciel. En parallèle, je suis en alternance chez Cikaba, une entreprise qui digitalise les processus QHSE. Cette double expérience, entre formation et travail en entreprise, me permet de progresser à la fois sur le plan technique et sur la compréhension des besoins concrets d’une organisation.",
       "Ce qui m’intéresse dans l’informatique ne se limite pas au fait de coder. J’aime surtout comprendre un contexte, analyser un besoin, puis chercher une solution claire, utile et cohérente. Pour moi, la technique a d’autant plus de valeur lorsqu’elle sert réellement un usage, simplifie un processus ou rend un outil plus facile à comprendre.",
       "Le développement front-end, le design d’interface et l’organisation des projets occupent une place importante dans mon parcours. Ce sont des domaines que j’apprécie parce qu’ils relient la logique, la clarté et la qualité de présentation. Une bonne interface ne doit pas seulement être agréable visuellement. Elle doit aussi être lisible, bien structurée et aider l’utilisateur à comprendre facilement ce qu’il a à faire.",
       "Au fil de mes expériences, j’ai compris qu’un bon informaticien ne se définit pas uniquement par ses compétences techniques. Il doit aussi savoir écouter, travailler avec méthode et faire évoluer son travail avec exigence. C’est cette manière de voir mon métier qui guide aujourd’hui ma progression et la suite de mon parcours.",
@@ -43,6 +43,7 @@ const sections = [
     paragraphs: [
       "Le projet professionnel s'inscrit aujourd'hui dans une progression cohérente entre formation, expérience terrain et approfondissement des compétences numériques. Le développement front-end, la conception d'interfaces et la capacité à participer à des produits plus clairs et plus utiles constituent une direction forte. L'objectif n'est pas seulement de savoir produire, mais de devenir capable de contribuer à des projets bien structurés, bien pensés et techniquement crédibles.",
       "L'alternance chez Cikaba apporte dans cette trajectoire une dimension particulièrement importante : celle du lien entre solution numérique et réalité métier. Travailler dans une entreprise qui digitalise les processus QHSE permet de mieux comprendre comment un outil s'insère dans une organisation, comment il doit répondre à des besoins précis et pourquoi la qualité de conception compte autant que la qualité technique.",
+      "À la fin de mon alternance, je poursuivrai chez Cikaba en CDI. Cette embauche s'inscrit dans mon objectif de devenir développeur full-stack, tout en conservant une véritable expertise en front-end.",
       "À moyen terme, la progression recherchée porte sur une meilleure maîtrise des interfaces, de la structuration des projets et de la logique produit. Le BUT informatique réalisé à Clermont-Ferrand constitue à ce titre une base importante, à la fois pour consolider les fondamentaux et pour continuer à élargir les domaines de compétence, avant la poursuite actuelle en mastère.",
       "Sur le plan personnel, l'objectif reste de continuer à apprendre avec constance, de développer une culture technique et visuelle plus large, et de transformer chaque projet en occasion de progression réelle. Cette volonté d'évolution continue accompagne l'ensemble du parcours et donne une direction claire aux prochaines étapes.",
     ],
@@ -72,8 +73,9 @@ export default function AboutPage() {
                 Lucas Delanier
               </h1>
               <p className="mt-4 max-w-3xl text-base leading-7 text-white/84 sm:text-lg sm:leading-8">
-                Étudiant en mastère Expert de l&apos;ingénierie logicielle,
-                après un BUT informatique à Clermont, et alternant chez Cikaba
+                Étudiant en mastère, titre d&apos;Expert en ingénierie du
+                logiciel, après un BUT informatique à Clermont, et alternant
+                chez Cikaba
               </p>
             </div>
           </div>
@@ -85,9 +87,9 @@ export default function AboutPage() {
                   key={section.eyebrow}
                   className="rounded-[22px] sm:rounded-[30px]"
                 >
-                  <p className="text-xl font-bold uppercase tracking-wide text-black sm:text-2xl">
+                  <h2 className="text-xl font-bold uppercase tracking-wide text-black sm:text-2xl">
                     {section.eyebrow}
-                  </p>
+                  </h2>
                   <div className="mt-5 space-y-5 text-[1.02rem] leading-8 text-black/68">
                     {section.paragraphs.map((paragraph, paragraphIndex) => (
                       <p key={`${section.eyebrow}-${paragraphIndex}`}>

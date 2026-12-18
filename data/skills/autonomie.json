@@ -1,0 +1,363 @@
+{
+  "slug": "autonomie",
+  "category": "non-technique",
+  "title": "Autonomie",
+  "description": "Capacité à prendre des initiatives, à organiser mon travail et à mener des projets de manière indépendante, de l'identification d'un besoin jusqu'à sa réalisation.",
+  "level": 4,
+  "accentColor": "#EC4899",
+  "icon": "BoltIcon",
+  "heroImage": "/images/illustration-3.png",
+  "galleryImage": "/images/photo-about-me-3.png",
+  "sections": {
+    "definition": [
+      {
+        "title": "Savoir décider et s'organiser",
+        "paragraphs": [
+          "Pour moi, l'autonomie ne consiste pas simplement à être capable de travailler seul. C'est surtout savoir prendre des décisions, organiser son travail et avancer sur un sujet sans avoir besoin d'être constamment accompagné ou de recevoir des consignes précises à chaque étape.",
+          "Je considère qu'un développeur autonome ne doit pas uniquement être capable de réaliser une fonctionnalité qui lui a été demandée. Il doit également savoir analyser un besoin, proposer une solution adaptée, identifier les éventuelles difficultés et prendre les initiatives nécessaires pour faire avancer le projet."
+        ]
+      },
+      {
+        "title": "Sa place dans mon métier",
+        "paragraphs": [
+          "Cette compétence est particulièrement importante dans mon métier de développeur front-end, car les besoins qui me sont transmis ne précisent pas toujours la manière dont ils doivent être réalisés techniquement.",
+          "Chez Cikaba, par exemple, je dispose d'une grande liberté dans la conception et le développement des interfaces. Lorsqu'un besoin m'est présenté, je peux réfléchir à la solution qui me semble la plus adaptée, proposer une organisation visuelle et choisir la manière dont je vais la développer."
+        ]
+      },
+      {
+        "title": "Une responsabilité, pas un isolement",
+        "paragraphs": [
+          "Cette autonomie implique cependant une certaine responsabilité. Il ne suffit pas de faire ses propres choix : il faut également être capable de les expliquer, de les justifier et d'accepter qu'ils puissent être discutés lors d'une revue de code.",
+          "Je distingue donc l'autonomie de l'isolement. Être autonome ne signifie pas refuser de demander de l'aide ou chercher à tout faire individuellement. Au contraire, je considère que savoir identifier le moment où un échange avec un collègue peut être utile fait partie d'une bonne organisation.",
+          "Avec l'expérience, j'ai appris à trouver progressivement cet équilibre entre prise d'initiative, indépendance dans le travail et collaboration avec les autres développeurs."
+        ]
+      }
+    ],
+    "news": {
+      "title": "Les agents d'IA gagnent du terrain, mais restent sous contrôle humain",
+      "date": "27 mai 2026",
+      "source": {
+        "label": "Stack Overflow, Agents on a leash",
+        "href": "https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+      },
+      "summary": [
+        "Une enquête de Stack Overflow menée fin avril auprès de 1 100 professionnels montre que l'usage d'agents d'IA au travail est passé de 31 % à 59 % en un an.",
+        "Pourtant, 63 % des répondants ne les laissent que rarement ou jamais travailler sans surveillance, et 60 % les empêchent d'effectuer des modifications non approuvées."
+      ],
+      "link": [
+        "Cette étude parle d'outils, mais elle éclaire aussi l'autonomie professionnelle. Être autonome ne signifie pas agir sans contrôle : il faut un périmètre clair, des points de validation et la capacité d'expliquer ses décisions.",
+        "C'est la démarche que j'ai suivie pour la refonte du dashboard de Cikaba. J'ai pris l'initiative et conçu la proposition, puis je l'ai présentée pour la faire valider. Avec un assistant d'IA, la règle est identique : je reste responsable de ce que je livre."
+      ]
+    },
+    "proof": {
+      "intro": [
+        {
+          "title": "Une liberté encadrée chez Cikaba",
+          "paragraphs": [
+            "J'ai principalement développé cette compétence grâce à mon expérience professionnelle chez Cikaba et aux projets personnels que j'ai réalisés en dehors de ma formation. Dans mon entreprise, je bénéficie d'une grande liberté dans la conception des interfaces. Le besoin fonctionnel m'est généralement présenté, mais je reste libre de proposer la manière dont il sera traduit visuellement et techniquement.",
+            "Lorsque je prends en charge une fonctionnalité, je commence généralement par réfléchir à son fonctionnement et à son organisation. Je peux ensuite réaliser des maquettes sur Figma, développer les composants nécessaires et soumettre mon travail à une revue de code avec un autre développeur.",
+            "Lorsqu'une fonctionnalité possède également des implications back-end, le travail se fait généralement en collaboration avec un collègue. En revanche, je conserve une autonomie importante sur les choix d'implémentation front-end, que je dois être capable de justifier si nécessaire. Cette organisation m'a progressivement appris à prendre des décisions tout en restant responsable de leur qualité."
+          ]
+        },
+        {
+          "title": "Une autonomie complète dans mes projets",
+          "paragraphs": [
+            "En parallèle, mes projets personnels me permettent de développer une autre forme d'autonomie. Je dois moi-même identifier les besoins, définir les objectifs, choisir les technologies, organiser le développement et assurer la mise en ligne des applications."
+          ]
+        },
+        {
+          "title": "Deux expériences représentatives",
+          "paragraphs": [
+            "Deux expériences représentent particulièrement bien cette compétence : la refonte du dashboard de Cikaba, que j'ai initiée de ma propre initiative, et le développement de SFHelper, une application personnelle que j'ai conçue et réalisée de bout en bout."
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Prendre l'initiative de refondre le dashboard de Cikaba",
+          "blocks": [
+            {
+              "title": "Le contexte : une amélioration non demandée",
+              "paragraphs": [
+                "L'une des situations qui représente le mieux mon autonomie professionnelle concerne la refonte récente du dashboard de Cikaba. Ce projet possède une dimension particulière, car il ne faisait pas initialement partie des améliorations qui m'avaient été explicitement demandées.",
+                "Au cours de mes trois années dans l'entreprise, j'ai progressivement développé mes compétences en conception UI/UX et acquis une meilleure connaissance du fonctionnement global de l'application.",
+                "Avec cette expérience, j'ai commencé à porter un regard plus critique sur certaines interfaces existantes, notamment sur le dashboard que j'avais moi-même contribué à concevoir lors de mon arrivée."
+              ]
+            },
+            {
+              "title": "Mon constat",
+              "paragraphs": [
+                "Je trouvais que l'application pouvait gagner en cohérence visuelle et que certains choix de conception méritaient d'être harmonisés. Les différents écrans avaient évolué au fil du temps, et je souhaitais construire une identité visuelle plus homogène, avec des règles communes et des composants plus facilement réutilisables."
+              ]
+            },
+            {
+              "title": "Mon initiative et mon objectif",
+              "paragraphs": [
+                "J'ai donc pris l'initiative de commencer une refonte globale du dashboard, sans attendre qu'une demande précise me soit formulée. Mon objectif n'était pas simplement de modifier son apparence, mais de proposer une organisation plus cohérente, plus professionnelle et plus facile à faire évoluer par la suite."
+              ]
+            },
+            {
+              "title": "Ma démarche de conception",
+              "paragraphs": [
+                "J'ai commencé par réfléchir à la direction visuelle que je souhaitais donner à l'application. Pour cela, je me suis appuyé sur ma connaissance du produit, sur mon expérience en développement front-end et sur les compétences que j'avais progressivement acquises avec Figma. J'ai notamment travaillé sur l'harmonisation des composants, des espacements, des couleurs et des règles de présentation des informations.",
+                "Pour structurer cette refonte, j'ai également approfondi mon utilisation des fonctionnalités avancées de Figma, notamment celles disponibles avec le plan Premium. J'ai ainsi travaillé davantage avec les variables, les composants réutilisables et les fonctionnalités de structuration permettant de construire un véritable design system.",
+                "J'ai également découvert et intégré l'utilisation du MCP de Figma dans ma manière de travailler, afin de faciliter l'exploitation des propriétés de mes maquettes lors du développement."
+              ]
+            },
+            {
+              "title": "Une difficulté : organiser mon temps",
+              "paragraphs": [
+                "Cette expérience m'a demandé une certaine autonomie dans l'apprentissage, puisque j'ai dû me familiariser avec de nouvelles fonctionnalités de l'outil tout en continuant à avancer sur la conception. La principale difficulté ne concernait cependant pas directement la technique, mais plutôt l'organisation de mon temps.",
+                "Cette refonte étant une initiative personnelle, je devais trouver une manière de l'intégrer à mon travail sans compromettre les engagements déjà prévus dans le sprint. Il fallait donc réussir à avancer sur ce projet tout en conservant la priorité sur les tâches professionnelles qui m'avaient été confiées. Cette contrainte m'a amené à réfléchir à la place que je pouvais accorder à cette amélioration dans mon organisation.",
+                "Je ne pouvais pas simplement consacrer tout mon temps à la refonte sous prétexte qu'elle me semblait intéressante. Je devais également tenir compte des objectifs collectifs de l'équipe et de l'avancement des autres développements."
+              ]
+            },
+            {
+              "title": "Présenter et valider mes choix",
+              "paragraphs": [
+                "Une fois la nouvelle direction visuelle définie, j'ai présenté mon travail afin de recueillir les avis nécessaires et de valider la proposition. Même si je bénéficie d'une grande liberté sur les choix de design chez Cikaba, je considère que cette autonomie doit s'accompagner d'une capacité à expliquer mes décisions.",
+                "Lors des échanges et des revues, je peux ainsi justifier les choix effectués, notamment lorsqu'ils concernent l'organisation des composants, la cohérence visuelle ou la manière dont les interfaces pourront évoluer."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Cette réalisation m'a montré que l'autonomie ne consiste pas uniquement à exécuter efficacement un travail, mais aussi à être capable d'identifier soi-même une amélioration et de prendre les initiatives nécessaires pour la faire avancer."
+              ]
+            }
+          ],
+          "diagram": {
+            "title": "De l'initiative à la validation",
+            "steps": [
+              {
+                "title": "Constat",
+                "text": "Les écrans ont évolué séparément et manquent de cohérence."
+              },
+              {
+                "title": "Initiative",
+                "text": "Je commence une proposition de refonte sans attendre une demande."
+              },
+              {
+                "title": "Conception",
+                "text": "Je structure un projet Figma avec des variables et des composants communs."
+              },
+              {
+                "title": "Présentation",
+                "text": "J'explique mes choix et je recueille les avis."
+              },
+              {
+                "title": "Validation",
+                "text": "La direction visuelle est validée avant de servir de base aux interfaces suivantes."
+              }
+            ]
+          },
+          "result": [
+            "Cette initiative a abouti à une nouvelle conception du dashboard de Cikaba, avec une identité visuelle plus homogène et une organisation reposant davantage sur des composants et des règles communes.",
+            "J'ai notamment structuré un projet Figma autour d'un design system permettant de centraliser les propriétés visuelles et de faciliter la conception des futures interfaces. Cette nouvelle organisation constitue une base plus cohérente et plus facile à faire évoluer, aussi bien pour les nouvelles fonctionnalités que pour la maintenance des composants existants."
+          ],
+          "valueAdded": [
+            "Ma principale valeur ajoutée a été de ne pas me limiter aux tâches explicitement demandées, mais d'identifier une possibilité d'amélioration du produit et de prendre personnellement l'initiative de la développer. J'ai su mobiliser mes compétences en UI/UX, approfondir ma maîtrise de Figma et proposer une solution structurée, tout en tenant compte des contraintes de temps liées au fonctionnement de l'équipe.",
+            "Cette expérience démontre que je suis capable de prendre du recul sur mon travail, de proposer des évolutions et de les faire avancer sans avoir besoin d'un encadrement permanent. Elle montre également que mon autonomie ne s'oppose pas au travail collectif : même lorsque je prends seul une initiative, je veille à présenter mes propositions, à échanger avec mes collègues et à faire valider les décisions qui nécessitent un accord."
+          ],
+          "relatedItems": [
+            {
+              "label": "Expérience Cikaba",
+              "href": "/parcours/cikaba"
+            }
+          ]
+        },
+        {
+          "title": "Concevoir et développer SFHelper de manière entièrement autonome",
+          "blocks": [
+            {
+              "title": "Le besoin de départ",
+              "paragraphs": [
+                "Une autre expérience qui démontre particulièrement bien mon autonomie est le développement de mon projet personnel SFHelper. L'idée de cette application est née d'un besoin que j'ai rencontré en jouant à un jeu vidéo. Je souhaitais disposer d'un outil permettant de simuler et de concevoir certaines constructions avant de les réaliser directement dans le jeu.",
+                "L'objectif était de pouvoir réfléchir à leur organisation, tester différentes configurations et préparer un schéma sans devoir effectuer toutes les modifications directement dans ma partie.",
+                "Cependant, les outils et simulateurs que j'avais pu consulter ne me permettaient pas de réaliser exactement ce que je souhaitais, notamment avec le niveau de simplicité et de clarté que je recherchais."
+              ]
+            },
+            {
+              "title": "Un projet sans cadre imposé",
+              "paragraphs": [
+                "J'ai donc décidé de développer moi-même une application répondant à ce besoin. Contrairement à un projet réalisé pendant ma formation ou dans mon entreprise, je ne disposais ici d'aucun cahier des charges imposé, d'aucun Product Owner et d'aucune équipe pour définir les fonctionnalités à ma place. Je devais moi-même déterminer ce que je voulais construire, comment l'organiser et quelles technologies utiliser.",
+                "J'ai ainsi pris en charge l'ensemble du projet, depuis la réflexion initiale jusqu'à sa mise en production."
+              ]
+            },
+            {
+              "title": "Chercher une interface simple",
+              "paragraphs": [
+                "J'ai commencé par définir le fonctionnement général de l'application et la manière dont l'utilisateur devait pouvoir concevoir ses schémas. L'une de mes principales préoccupations concernait l'expérience utilisateur.",
+                "Je voulais que SFHelper soit suffisamment simple pour permettre de créer et de manipuler rapidement un schéma, sans devoir passer par une configuration longue ou complexe avant de pouvoir utiliser l'outil. Cette contrainte m'a obligé à réfléchir à l'organisation des fonctionnalités et à la manière de présenter les informations.",
+                "Il fallait trouver un équilibre entre les possibilités offertes par l'application et la simplicité de son interface. En effet, un outil proposant de nombreuses options peut rapidement devenir difficile à comprendre si toutes les fonctionnalités sont présentées au même niveau ou si l'utilisateur doit réaliser trop d'actions avant d'obtenir un premier résultat.",
+                "J'ai donc accordé une attention particulière à la conception UI/UX pour chercher à rendre les interactions aussi compréhensibles que possible."
+              ]
+            },
+            {
+              "title": "Assumer mes choix techniques",
+              "paragraphs": [
+                "J'ai également choisi moi-même la stack technique du projet et organisé son développement. Cette liberté représentait à la fois un avantage et une responsabilité. Je pouvais sélectionner les technologies et les solutions qui me semblaient les plus adaptées, mais je devais également assumer les conséquences de ces choix et résoudre les difficultés rencontrées.",
+                "Lorsque je ne maîtrisais pas suffisamment un sujet, je devais rechercher les informations nécessaires, consulter la documentation et expérimenter différentes approches avant de poursuivre. Le fait de développer seul m'a également obligé à gérer plusieurs aspects d'un même projet : conception, développement, tests, corrections et déploiement.",
+                "Je ne pouvais pas me concentrer uniquement sur la partie que je préférais, puisque chaque étape était nécessaire pour obtenir une application réellement utilisable."
+              ]
+            },
+            {
+              "title": "Mettre l'application en ligne",
+              "paragraphs": [
+                "Une fois une première version fonctionnelle obtenue, j'ai également pris en charge sa mise en ligne sur Vercel. Cette étape était importante pour moi, car elle permettait de faire passer le projet d'une application fonctionnant uniquement sur mon environnement local à un outil accessible en ligne. Aujourd'hui, SFHelper est une application fonctionnelle, déployée en production et qui reçoit des visiteurs chaque semaine.",
+                "Je continue également à y apporter ponctuellement des améliorations lorsque j'identifie de nouvelles possibilités ou des éléments que je souhaite faire évoluer."
+              ]
+            },
+            {
+              "title": "Ce que j'ai appris",
+              "paragraphs": [
+                "Ce projet m'a particulièrement appris à assumer l'ensemble des décisions nécessaires à la réalisation d'une application. Il m'a également permis de constater que l'autonomie demande de savoir avancer malgré l'absence de cadre extérieur, en définissant soi-même les prochaines étapes."
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/projects/sfhelper/image-2.png",
+            "alt": "Planificateur de SFHelper : un schéma relie les ressources brutes aux produits fabriqués, avec un panneau récapitulatif des ressources et des machines.",
+            "width": 1512,
+            "height": 982,
+            "caption": "Le planificateur de SFHelper. À partir d'un objet et d'une quantité, l'application construit la chaîne de production et calcule les ressources et les machines nécessaires."
+          },
+          "result": [
+            "SFHelper est aujourd'hui une application fonctionnelle, hébergée sur Vercel et accessible aux utilisateurs. Le projet a dépassé le stade de la simple idée ou du prototype local, puisqu'il est utilisé et reçoit des visiteurs de manière hebdomadaire. Je continue à le faire évoluer ponctuellement, en fonction des améliorations que je souhaite y apporter."
+          ],
+          "valueAdded": [
+            "Ma principale valeur ajoutée a été de transformer un besoin personnel en une application réelle, sans dépendre d'un cadre de développement imposé. J'ai pris en charge toutes les étapes du projet, depuis la définition des fonctionnalités jusqu'au choix des technologies, à la conception de l'interface et à la mise en production.",
+            "Cette expérience démontre ma capacité à prendre des décisions techniques et fonctionnelles de manière indépendante, mais également à dépasser la phase de conception pour livrer une réalisation concrète. Elle m'a aussi permis de développer une vision plus globale du travail de développeur, puisque j'ai dû prendre en compte non seulement le fonctionnement de l'application, mais également son accessibilité et ses évolutions futures."
+          ],
+          "relatedItems": [
+            {
+              "label": "SFHelper",
+              "href": "/projects/sfhelper"
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    "selfReview": [
+      {
+        "title": "Mon niveau et mes points forts",
+        "paragraphs": [
+          "Aujourd'hui, je considère l'autonomie comme l'une de mes principales qualités professionnelles. Je suis capable de prendre en charge des développements avec peu d'accompagnement, de rechercher les informations nécessaires et de proposer mes propres solutions. Mon expérience chez Cikaba m'a progressivement permis de gagner en confiance dans mes décisions techniques et de prendre davantage d'initiatives.",
+          "Mes projets personnels m'ont également appris à avancer sans dépendre d'un cadre extérieur, en assumant directement les choix de conception et de développement."
+        ]
+      },
+      {
+        "title": "Une limite : le perfectionnisme",
+        "paragraphs": [
+          "Cependant, je considère que mon principal axe d'amélioration concerne ma tendance au perfectionnisme. Lorsque je travaille sur un projet, notamment personnel, j'ai parfois tendance à vouloir améliorer continuellement certains détails avant de considérer qu'une fonctionnalité est suffisamment aboutie. Cela peut concerner l'apparence d'une interface, l'organisation du code ou la manière dont une fonctionnalité a été conçue.",
+          "Même si cette exigence me pousse à rechercher un travail de qualité, elle peut également ralentir ma progression lorsque je consacre trop de temps à des améliorations qui ne sont pas indispensables."
+        ]
+      },
+      {
+        "title": "Mon axe de progression",
+        "paragraphs": [
+          "Avec le recul, je me rends compte qu'il n'est pas toujours nécessaire de rechercher immédiatement la solution la plus aboutie possible. Une première version fonctionnelle, correctement conçue et répondant au besoin peut parfois être préférable à une réalisation plus ambitieuse qui nécessite beaucoup plus de temps.",
+          "Je souhaite donc progresser dans ma capacité à déterminer quand un travail est suffisamment terminé pour passer à l'étape suivante. Cette difficulté est particulièrement importante lorsque je travaille en autonomie, car je suis souvent le seul à décider du niveau de qualité que je souhaite atteindre et du moment où je considère une fonctionnalité comme finalisée.",
+          "Je dois donc apprendre à mieux encadrer mes propres exigences pour éviter qu'elles ne deviennent un frein à l'avancement."
+        ]
+      },
+      {
+        "title": "Sa place dans mon profil",
+        "paragraphs": [
+          "L'autonomie est une qualité centrale dans mon profil. Elle me permet de mener seul des projets comme SFHelper ou Gliint et d'être force de proposition en entreprise. Elle prend toute sa valeur lorsqu'elle s'accompagne d'échanges réguliers avec l'équipe."
+        ]
+      },
+      {
+        "title": "Ma vitesse d'acquisition",
+        "paragraphs": [
+          "Mon autonomie technique s'est construite assez vite, grâce à mes projets personnels. L'autonomie de décision est venue plus lentement : il m'a fallu plusieurs années chez Cikaba pour remettre en question une interface existante et proposer une refonte que personne ne m'avait demandée."
+        ]
+      },
+      {
+        "title": "Mon conseil",
+        "paragraphs": [
+          "Je conseille de définir ce que signifie « terminé » avant de commencer, surtout lorsque l'on travaille seul. Cette limite écrite aide à livrer une première version utile, puis à décider si une amélioration mérite vraiment du temps supplémentaire."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "title": "L'évolution de cette compétence",
+        "paragraphs": [
+          "Au début de mon parcours, mon autonomie reposait principalement sur ma capacité à réaliser les tâches qui m'étaient confiées sans avoir besoin d'un accompagnement permanent. Avec les années, notamment chez Cikaba, cette compétence a progressivement évolué.",
+          "Je ne me limite plus à développer des fonctionnalités dont les solutions ont déjà été définies. Je suis aujourd'hui capable d'analyser un besoin, de proposer une approche, de prendre des décisions de conception et de justifier mes choix auprès de mes collègues.",
+          "La refonte du dashboard représente particulièrement bien cette évolution, puisqu'il s'agit d'une amélioration que j'ai personnellement initiée en prenant du recul sur le produit existant. Mes projets personnels, comme SFHelper, m'ont également permis de développer cette autonomie dans un contexte différent, où je suis responsable de l'ensemble du projet."
+        ]
+      },
+      {
+        "title": "Mieux planifier mon travail",
+        "paragraphs": [
+          "Aujourd'hui, je souhaite continuer à renforcer cette compétence en améliorant principalement mon organisation personnelle et ma capacité à planifier les différentes étapes d'un développement.",
+          "Je veux notamment apprendre à définir plus clairement les objectifs à atteindre, à distinguer les fonctionnalités essentielles des améliorations secondaires et à mieux répartir le temps que je consacre à chaque étape. Cela doit me permettre de limiter ma tendance au perfectionnisme et de conserver une progression plus régulière, même lorsque je travaille seul."
+        ]
+      },
+      {
+        "title": "Élargir mon autonomie technique",
+        "paragraphs": [
+          "Je souhaite également continuer à gagner en autonomie sur des sujets techniques plus larges, notamment en approfondissant mes compétences back-end pour être capable de prendre en charge davantage de développements full-stack."
+        ]
+      },
+      {
+        "title": "À plus long terme",
+        "paragraphs": [
+          "À plus long terme, mon objectif est de pouvoir mener des projets de plus en plus complets, en assumant les décisions nécessaires à leur conception, à leur réalisation et à leur évolution.",
+          "Je veux surtout développer une autonomie qui ne repose pas uniquement sur ma capacité à travailler sans aide, mais sur ma capacité à prendre les bonnes décisions, à organiser efficacement mon travail et à produire des résultats concrets tout en collaborant lorsque cela est nécessaire."
+        ]
+      }
+    ],
+    "plan": {
+      "targetLevel": 4.5,
+      "horizon": "d'ici fin 2027",
+      "steps": [
+        {
+          "label": "Me former",
+          "text": "Étudier le cadrage de projet avec Shape Up, en particulier l'idée de fixer d'abord le temps disponible, puis d'adapter le périmètre.",
+          "resource": {
+            "label": "Shape Up, Basecamp",
+            "href": "https://basecamp.com/shapeup"
+          }
+        },
+        {
+          "label": "Pratiquer",
+          "text": "Pour chaque évolution de SFHelper ou de Gliint, écrire l'objectif, trois critères de fin et une durée maximale avant de commencer."
+        },
+        {
+          "label": "Prendre des responsabilités",
+          "text": "Chez Cikaba, mener une fonctionnalité du cadrage à la mise en production, en présentant des points d'avancement réguliers au Product Owner."
+        },
+        {
+          "label": "Mesurer",
+          "text": "Comparer la durée prévue et la durée réelle, et compter les améliorations ajoutées en cours de route qui n'étaient pas nécessaires à la première version."
+        }
+      ]
+    }
+  },
+  "relatedProjects": [
+    {
+      "label": "Plyo",
+      "href": "/projects/plyo"
+    },
+    {
+      "label": "Expérience Cikaba",
+      "href": "/parcours/cikaba"
+    },
+    {
+      "label": "SFHelper",
+      "href": "/projects/sfhelper"
+    },
+    {
+      "label": "Gliint",
+      "href": "/projects/gliint"
+    },
+    {
+      "label": "Portfolio personnel",
+      "href": "/"
+    }
+  ]
+}

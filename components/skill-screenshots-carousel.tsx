@@ -3,12 +3,12 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import type { SkillIllustration } from "@/lib/skills";
+import type { Illustration } from "@/lib/content";
 
 export function SkillScreenshotsCarousel({
   title,
   images,
-}: Readonly<{ title: string; images: SkillIllustration[] }>) {
+}: Readonly<{ title: string; images: Illustration[] }>) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 

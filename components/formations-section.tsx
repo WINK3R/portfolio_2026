@@ -1,6 +1,8 @@
 import Image from "next/image";
+import { JourneyDetailLink } from "@/components/journey-detail-link";
 
 export type Formation = {
+  slug: string;
   title: string;
   level: string;
   school: string;
@@ -14,10 +16,11 @@ export type Formation = {
 
 export const formations: Formation[] = [
   {
-    title: "BAC général",
-    level: "Spécialités Mathématiques / informatique",
+    slug: "baccalaureat",
+    title: "Baccalauréat général",
+    level: "Spécialités mathématiques et informatique",
     school: "Lycée Édouard Herriot",
-    place: "Lyon 6ème",
+    place: "Lyon 6e",
     period: "2021",
     timelineOrder: 1,
     logo: "/formation/lycee.png",
@@ -26,11 +29,12 @@ export const formations: Formation[] = [
       "Un parcours général qui m'a donné une base scientifique solide et une première orientation vers les sujets informatiques.",
   },
   {
+    slug: "but-informatique",
     title: "BUT Informatique",
     level: "Développement d'applications",
     school: "Université Clermont Auvergne",
     place: "Clermont-Ferrand",
-    period: "2021 - 2024",
+    period: "2021 à 2024",
     timelineOrder: 2,
     logo: "/formation/uca.png",
     website: "https://www.uca.fr/",
@@ -38,11 +42,12 @@ export const formations: Formation[] = [
       "Une formation professionnalisante centrée sur le développement, les projets applicatifs, les bases de données et le travail en équipe.",
   },
   {
+    slug: "mastere-iscod",
     title: "Mastère Informatique",
     level: "Expert en ingénierie du logiciel - RNCP niveau 7",
     school: "ISCOD",
-    place: "ISCOD",
-    period: "12 nov. 2024 — 30 nov. 2026",
+    place: "À distance",
+    period: "2024 à 2026",
     timelineOrder: 5,
     logo: "/formation/iscod.jpg",
     website: "https://www.iscod.fr/",
@@ -98,9 +103,15 @@ export function FormationTile({
         <p className="text-sm leading-6 text-black/54">
           {formation.description}
         </p>
-        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-black/36">
-          {formation.place}
-        </p>
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-black/60">
+            {formation.place}
+          </p>
+          <JourneyDetailLink
+            href={`/parcours/${formation.slug}`}
+            label={formation.title}
+          />
+        </div>
       </div>
     </article>
   );

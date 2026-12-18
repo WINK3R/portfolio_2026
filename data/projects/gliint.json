@@ -1,0 +1,345 @@
+{
+  "slug": "gliint",
+  "title": "Gliint",
+  "subtitle": "Application web de liens personnalisés avec analytics avancés",
+  "description": "Une application pensée comme une alternative moderne à Linktree, avec un accent fort sur le responsive, l'UI/UX et la lisibilité des analyses.",
+  "shortDescription": "Application web de type link-in-bio avec analytics avancés, conçue avec une approche moderne, responsive et orientée UI/UX.",
+  "coverImage": "/images/projects/gliint/gliint-banner.png",
+  "logo": "/images/projects/gliint/gliint-logo.png",
+  "icon": "/images/projects/gliint/gliint-icon.png",
+  "screenshots": [
+    "/images/projects/gliint/image-1.png",
+    "/images/projects/gliint/image-2.png",
+    "/images/projects/gliint/image-3.png",
+    "/images/projects/gliint/image-4.png",
+    "/images/projects/gliint/image-5.png",
+    "/images/projects/gliint/image-6.png",
+    "/images/projects/gliint/image-7.png",
+    "/images/projects/gliint/image-8.png",
+    "/images/projects/gliint/image-9.png",
+    "/images/projects/gliint/image-10.png"
+  ],
+  "primaryResource": {
+    "label": "Accéder au site",
+    "href": "https://gliint.app"
+  },
+  "screenPlaceholders": 8,
+  "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Conception, design et développement"
+    },
+    {
+      "label": "Équipe",
+      "value": "Projet personnel, réalisé seul"
+    },
+    {
+      "label": "Période",
+      "value": "Depuis février 2026"
+    },
+    {
+      "label": "État",
+      "value": "En ligne, pas encore commercialisée"
+    }
+  ],
+  "currentStatus": {
+    "done": [
+      "Création, personnalisation et publication d'une page.",
+      "Ajout de contenus depuis plusieurs plateformes, dont YouTube, Spotify et Deezer.",
+      "Collecte des visites et des clics, puis affichage dans le tableau de bord.",
+      "Liaison entre Stripe et les droits d'accès de chaque formule."
+    ],
+    "checked": [
+      "Tests automatisés avec Vitest, notamment sur les données des plateformes, les tuiles et l'éditeur.",
+      "Contrôles manuels de l'affichage sur plusieurs largeurs d'écran."
+    ],
+    "next": [
+      "Ouvrir une bêta restreinte et observer de vrais utilisateurs.",
+      "Améliorer le suivi des erreurs et des coûts des services externes.",
+      "Éprouver tout le cycle de vie d'un abonnement avant la commercialisation."
+    ]
+  },
+  "sections": {
+    "presentation": [
+      {
+        "title": "Une page publique pour réunir ses contenus",
+        "paragraphs": [
+          "Gliint est un projet personnel né de mon envie de concevoir une application complète et de la faire évoluer au-delà d'un simple exercice technique. Le produit reprend le principe des outils de type link-in-bio : permettre à un créateur, une marque ou un indépendant de réunir ses contenus sur une page publique unique.",
+          "J'ai toutefois cherché à aller plus loin qu'une succession de boutons en travaillant des tuiles enrichies, une personnalisation plus poussée et un tableau de bord capable de restituer les performances de chaque contenu."
+        ]
+      },
+      {
+        "title": "De la réflexion produit au déploiement",
+        "paragraphs": [
+          "J'ai mené le projet de la réflexion produit jusqu'au déploiement. Cela m'a amené à intervenir sur la comparaison des solutions existantes, la conception des parcours, les maquettes Figma, le développement avec Next.js, la modélisation des données dans Supabase, l'intégration de services externes et la préparation d'une offre par abonnement avec Stripe.",
+          "Cette approche m'a permis de confronter les choix visuels aux contraintes réelles d'une application : sécurité des données, états de chargement, responsive, erreurs provenant d'API tierces et évolution du modèle de données."
+        ]
+      },
+      {
+        "title": "Un produit fonctionnel, pas encore commercialisé",
+        "paragraphs": [
+          "Gliint n'est pas encore commercialisé. La version actuelle constitue un produit fonctionnel en phase de consolidation, utilisé pour éprouver les parcours et préparer une ouverture plus large. Cette situation est importante dans mon analyse du projet : elle me permet de présenter un travail abouti sur le plan technique sans confondre une application opérationnelle avec un produit ayant déjà démontré sa viabilité commerciale."
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "title": "Objectifs : créer et publier simplement",
+        "paragraphs": [
+          "Mon premier objectif était de construire un parcours suffisamment simple pour qu'un utilisateur puisse créer son profil, ajouter ses contenus, personnaliser sa page et la publier sans avoir à comprendre la structure technique de l'outil.",
+          "En parallèle, je voulais que le tableau de bord apporte une information réellement exploitable : connaître les contenus consultés, comparer leurs performances et observer leur évolution dans le temps."
+        ]
+      },
+      {
+        "title": "Enjeu et risques : rester riche sans perdre en lisibilité",
+        "paragraphs": [
+          "Le principal enjeu résidait dans l'équilibre entre richesse et lisibilité. Les tuiles devaient accepter plusieurs formats et plusieurs styles sans rendre la page publique incohérente.",
+          "De la même manière, les analytics devaient présenter de nombreuses données sans transformer le tableau de bord en accumulation de graphiques. Le risque était donc double : produire un clone sans identité propre ou, à l'inverse, multiplier les options au détriment de la prise en main."
+        ]
+      },
+      {
+        "title": "Contexte : préparer une future commercialisation",
+        "paragraphs": [
+          "Je souhaitais également construire une base crédible pour une future commercialisation. Cela impliquait de prévoir des droits d'accès par formule, de sécuriser les données de chaque compte et d'éviter qu'une dépendance externe coûteuse devienne indispensable au fonctionnement du produit. Ces contraintes ont orienté plusieurs décisions d'architecture avant même l'ouverture au public."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Étudier les services existants",
+        "paragraphs": [
+          "J'ai commencé par étudier plusieurs services de link-in-bio afin d'identifier leurs parcours communs, leurs limites et les éléments qui rendaient leur utilisation immédiate.",
+          "Cette veille m'a servi à cadrer un premier périmètre : authentification, création d'une page, ajout et réorganisation de liens, personnalisation, publication et consultation des statistiques. J'ai volontairement écarté certaines fonctions secondaires pour concentrer la première version sur ce parcours principal."
+        ]
+      },
+      {
+        "title": "Concevoir les parcours sur Figma",
+        "paragraphs": [
+          "J'ai ensuite traduit ce périmètre en parcours et en maquettes sur Figma. J'ai d'abord conçu les écrans mobiles, car la page publique est majoritairement destinée à être ouverte depuis un téléphone, puis j'ai décliné le tableau de bord sur des écrans plus larges.",
+          "Plusieurs variantes ont été comparées pour la navigation, l'éditeur et la prévisualisation. Des essais informels auprès de proches m'ont notamment conduit à rapprocher l'aperçu des outils d'édition et à rendre les actions de publication plus visibles."
+        ]
+      },
+      {
+        "title": "Structurer l'application et les données",
+        "paragraphs": [
+          "Une fois le parcours stabilisé, j'ai structuré l'application avec Next.js et modélisé dans Supabase les profils, les liens, leurs paramètres d'affichage et les événements analytiques.",
+          "Les politiques Row Level Security ont été définies au niveau des tables afin qu'un compte authentifié ne puisse consulter ou modifier que ses propres données. Les pages publiques disposent uniquement des accès nécessaires à leur affichage, ce qui évite de faire reposer la séparation des comptes sur la seule interface."
+        ],
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : qui peut lire les statistiques d'une page",
+            "source": "Gliint, migration SQL de Supabase. Extrait raccourci, commentaires ajoutés pour le portfolio.",
+            "lines": [
+              "create policy \"Owners with analytics access can read page daily stats\"",
+              "on analytics.page_daily_stats",
+              "for select",
+              "to authenticated",
+              "using (",
+              "  -- 1. La formule du compte donne-t-elle accès aux statistiques ?",
+              "  public.billing_can_access_analytics_for_user(auth.uid())",
+              "  -- 2. La page appartient-elle bien à la personne connectée ?",
+              "  and exists (",
+              "    select 1",
+              "    from public.pages",
+              "    where pages.id = page_daily_stats.page_id",
+              "      and pages.owner_id = auth.uid()",
+              "  )",
+              ");"
+            ],
+            "explanation": [
+              "La base applique elle-même les deux contrôles. Si un écran oubliait de filtrer les données, la requête ne renverrait pas pour autant les statistiques d'un autre compte.",
+              "En contrepartie, une partie des règles se trouve dans des migrations SQL. Il faut donc les relire avec la même attention que le code de l'application."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Construire des tuiles réutilisables",
+        "paragraphs": [
+          "La réalisation des tuiles a constitué l'une des étapes les plus exigeantes. Une même donnée devait pouvoir être affichée sous plusieurs formes, comme un bouton compact, une carte avec illustration ou un contenu mis en avant, tout en restant lisible du mobile au desktop.",
+          "Une première approche reposait sur des composants distincts et répétait une grande partie de la logique. Je l'ai remplacée par une structure commune chargée du comportement, complétée par des variantes de présentation. Cette organisation a simplifié l'ajout de styles et réduit les écarts de comportement entre les formats d'écran."
+        ]
+      },
+      {
+        "title": "Intégrer les plateformes de contenu",
+        "paragraphs": [
+          "Pour enrichir les liens YouTube, Spotify, Deezer ou LinkedIn, l'application récupère les métadonnées disponibles et les transforme dans un format commun avant de les transmettre aux tuiles. J'ai d'abord utilisé des API de scraping pour développer les intégrations en attendant d'obtenir les accès aux API officielles.",
+          "Cette solution était temporaire, d'autant que son coût par requête était difficilement viable à grande échelle. Une fois les accès nécessaires obtenus, j'ai remplacé ces intégrations par les API officielles. Les fournisseurs restent isolés derrière un contrat commun, ce qui m'a permis d'effectuer cette transition sans réécrire les composants d'affichage. Un affichage de secours est prévu lorsqu'une source ne répond pas."
+        ]
+      },
+      {
+        "title": "Mettre en place les statistiques",
+        "paragraphs": [
+          "La partie analytics a été construite autour d'événements enregistrés lors des consultations et des clics. Les données brutes sont ensuite regroupées par période, contenu, appareil ou provenance afin d'alimenter les indicateurs et graphiques du tableau de bord.",
+          "TanStack Query est utilisé côté interface pour gérer le chargement, la mise en cache et le rafraîchissement des différentes vues sans multiplier la logique asynchrone dans les composants. J'ai également prévu des états vides et des périodes de comparaison, afin que l'écran reste compréhensible avant même qu'un profil ait généré beaucoup de trafic.",
+          "Un clic peut être envoyé deux fois, par exemple lorsque le réseau est instable et que le navigateur réessaie. Pour ne pas le compter en double, chaque événement reçoit un identifiant unique dès sa création."
+        ],
+        "diagram": {
+          "title": "D'un clic au graphique",
+          "steps": [
+            {
+              "title": "Page publique",
+              "text": "Si le visiteur a accepté la mesure d'audience, une visite ou un clic crée un événement avec un identifiant unique."
+            },
+            {
+              "title": "Route de collecte",
+              "text": "Le serveur limite le nombre de requêtes, ignore les robots connus et vérifie le format des données."
+            },
+            {
+              "title": "Enregistrement",
+              "text": "La base refuse un identifiant déjà présent. Un événement reçu deux fois n'est donc compté qu'une fois."
+            },
+            {
+              "title": "Regroupement",
+              "text": "Une fonction SQL calcule les totaux par jour. Elle recalcule les trois derniers jours pour intégrer les événements arrivés en retard."
+            },
+            {
+              "title": "Tableau de bord",
+              "text": "La personne connectée consulte les totaux de ses propres pages."
+            }
+          ],
+          "caption": "Schéma simplifié. Le regroupement évite de relire tous les événements à chaque ouverture du tableau de bord."
+        }
+      },
+      {
+        "title": "Préparer les abonnements avec Stripe",
+        "paragraphs": [
+          "J'ai enfin préparé la gestion des abonnements avec Stripe. Le paiement est initié depuis l'application, puis les événements Stripe reçus par webhook mettent à jour le statut de l'abonnement dans Supabase.",
+          "Les fonctionnalités payantes sont contrôlées à partir de cet état côté serveur et pas uniquement masquées dans l'interface. Cette séparation permet de traiter les renouvellements, annulations ou paiements échoués sans demander à l'utilisateur de resynchroniser manuellement son compte."
+        ],
+        "diagram": {
+          "title": "Du paiement à l'ouverture des droits",
+          "steps": [
+            {
+              "title": "Paiement",
+              "text": "La personne paie sur une page de Stripe. Ses données bancaires ne passent pas par Gliint."
+            },
+            {
+              "title": "Message signé",
+              "text": "Stripe prévient Gliint. Le serveur vérifie la signature et refuse un message qui n'en a pas."
+            },
+            {
+              "title": "Synchronisation",
+              "text": "La formule, le statut et la fin de période sont enregistrés dans Supabase."
+            },
+            {
+              "title": "Contrôle d'accès",
+              "text": "Le serveur lit cet état avant d'autoriser une fonctionnalité payante."
+            }
+          ],
+          "caption": "Ce trajet sert aussi aux changements et aux annulations : Stripe reste la référence de l'abonnement."
+        }
+      },
+      {
+        "title": "Tester avant chaque mise en ligne",
+        "paragraphs": [
+          "Avant chaque mise en ligne sur Vercel, j'ai complété les vérifications manuelles par des tests automatisés ciblés. Les tests unitaires couvrent notamment la normalisation des métadonnées et les règles de présentation des tuiles ; des scénarios de parcours contrôlent la création d'un profil, l'ajout d'un lien et l'accès aux options selon l'abonnement.",
+          "Une vérification responsive sur plusieurs largeurs complète ces tests, car les variations de contenu et de format restent difficiles à sécuriser uniquement par des assertions techniques."
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "title": "Un projet mené seul",
+        "paragraphs": [
+          "J'ai réalisé Gliint seul, en prenant en charge le cadrage fonctionnel, la conception de l'interface, le développement, les intégrations et le déploiement. Cette autonomie m'a donné une vision complète du produit, mais elle m'a aussi obligé à hiérarchiser les sujets : une amélioration graphique pouvait, par exemple, être reportée lorsqu'un problème de sécurité ou de fiabilité des données avait davantage d'impact."
+        ]
+      },
+      {
+        "title": "Des retours extérieurs et des services intégrés",
+        "paragraphs": [
+          "Les retours recueillis pendant la conception ont joué le rôle de regard extérieur. Ils ne constituent pas encore une campagne de recherche utilisateur complète, mais ils m'ont aidé à détecter des incompréhensions que je ne voyais plus en travaillant quotidiennement sur l'application.",
+          "Les autres acteurs du système sont les services intégrés, notamment Supabase, Stripe et les différentes plateformes de contenu. Leurs contraintes techniques influencent directement l'expérience proposée."
+        ]
+      }
+    ],
+    "results": [
+      {
+        "title": "Une application qui couvre le parcours essentiel",
+        "paragraphs": [
+          "Le résultat est une application fonctionnelle couvrant le parcours essentiel : création et personnalisation d'un profil, composition d'une page publique à partir de plusieurs types de tuiles, suivi des interactions et gestion technique d'un abonnement. La même base de composants permet de proposer différents rendus sans dupliquer chaque fonctionnalité, ce qui facilite déjà les évolutions de l'éditeur."
+        ]
+      },
+      {
+        "title": "Pour moi : passer à une logique de produit",
+        "paragraphs": [
+          "Gliint m'a surtout permis de passer d'une logique de réalisation d'écrans à une logique de produit. J'ai dû considérer ensemble le modèle de données, l'expérience sur mobile, les coûts des services externes, la sécurité entre comptes et les cas où une intégration échoue.",
+          "Le remplacement de la solution de scraping trop coûteuse illustre ce changement : la solution la plus spectaculaire techniquement n'était pas nécessairement la plus soutenable pour le produit."
+        ]
+      },
+      {
+        "title": "Des résultats commerciaux à confirmer",
+        "paragraphs": [
+          "Le projet n'étant pas encore commercialisé, je ne peux pas présenter de résultats fiables en matière d'acquisition ou de chiffre d'affaires. À ce stade, le résultat se mesure donc par la couverture fonctionnelle, la cohérence du parcours et la capacité de la base technique à accueillir de premiers utilisateurs dans de bonnes conditions. La confrontation à un usage plus large constituera la prochaine validation importante."
+        ]
+      }
+    ],
+    "aftermath": [
+      {
+        "title": "Ouvrir une bêta restreinte",
+        "paragraphs": [
+          "La prochaine étape consiste à préparer une phase de bêta restreinte afin d'observer l'utilisation réelle de l'éditeur, la compréhension des statistiques et les abandons dans les principaux parcours. Ces retours permettront de prioriser les évolutions à partir de comportements observés plutôt que de préférences personnelles."
+        ]
+      },
+      {
+        "title": "Maîtriser les coûts et le suivi des erreurs",
+        "paragraphs": [
+          "Je souhaite également renforcer la maîtrise des coûts liés aux services externes, améliorer le suivi des erreurs et approfondir les analytics sans collecter de données inutiles. Une ouverture commerciale ne serait envisagée qu'après avoir validé ces points, clarifié les limites de chaque formule et éprouvé le traitement complet du cycle de vie d'un abonnement."
+        ]
+      }
+    ],
+    "criticalView": [
+      {
+        "title": "Valider le besoin plus tôt",
+        "paragraphs": [
+          "Avec du recul, j'ai parfois accordé trop tôt beaucoup d'attention à la variété visuelle des tuiles alors que certains parcours fondamentaux méritaient encore d'être simplifiés.",
+          "Cette tendance est naturelle sur un projet très orienté UI, mais elle peut retarder la validation du besoin. Si je recommençais, je définirais plus tôt quelques indicateurs de réussite et je confronterais une version moins complète à davantage d'utilisateurs."
+        ]
+      },
+      {
+        "title": "Estimer le coût d'exploitation dès le départ",
+        "paragraphs": [
+          "L'expérience des API de scraping m'a également appris à intégrer le coût d'exploitation dès l'étude d'une fonctionnalité. Une intégration peut être rapide à développer et pourtant devenir un mauvais choix dès que le volume augmente. J'ai corrigé cette direction avant la commercialisation, mais une estimation préalable du nombre de requêtes et des solutions de repli aurait évité une partie de ce travail."
+        ]
+      },
+      {
+        "title": "Éprouver l'application en conditions réelles",
+        "paragraphs": [
+          "Enfin, l'application doit encore être éprouvée dans des conditions réelles. Les tests automatisés sécurisent des comportements connus, mais ils ne remplacent ni la diversité des contenus publiés ni les retours d'un nombre significatif d'utilisateurs. Mon niveau de confiance est donc élevé sur la structure actuelle et plus mesuré sur l'adéquation commerciale, qui reste à démontrer."
+        ]
+      }
+    ]
+  },
+  "stack": ["Next.js", "Supabase", "Vercel", "Stripe"],
+  "skills": [
+    {
+      "label": "Front-end",
+      "href": "/competences/front-end"
+    },
+    {
+      "label": "Design UI/UX",
+      "href": "/competences/design-ui-ux"
+    },
+    {
+      "label": "Architecture logicielle",
+      "href": "/competences/architecture-logicielle"
+    },
+    {
+      "label": "Déploiement & DevOps",
+      "href": "/competences/deploiement-devops"
+    },
+    {
+      "label": "Adaptabilité",
+      "href": "/competences/adaptabilite"
+    },
+    {
+      "label": "Autonomie",
+      "href": "/competences/autonomie"
+    },
+    {
+      "label": "Résolution de problèmes",
+      "href": "/competences/resolution-de-problemes"
+    }
+  ]
+}
