@@ -13,6 +13,7 @@ import {
 import { NavigationBar } from "@/components/navigation-bar";
 import { PageSummary } from "@/components/page-summary";
 import { ProjectScreenshotsMarquee } from "@/components/project-screenshots-marquee";
+import { ProjectVideoCarousel } from "@/components/project-video-carousel";
 import { ProjectStatusCard } from "@/components/project-status-card";
 import { SkillIcon } from "@/components/skill-icon";
 import { allProjects, getProjectBySlug } from "@/lib/projects";
@@ -198,37 +199,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 <h2 className="text-base font-semibold text-black">
                   Démonstration en vidéo
                 </h2>
-                <div className="mt-6 space-y-10 sm:mt-8 sm:space-y-12">
-                  {project.videos.map((video, index) => (
-                    <div
-                      key={video.src}
-                      className={`flex flex-col items-center gap-5 sm:justify-center sm:gap-10 lg:gap-16 ${
-                        index % 2 === 0 ? "sm:flex-row" : "sm:flex-row-reverse"
-                      }`}
-                    >
-                      <video
-                        src={video.src}
-                        poster={video.poster}
-                        autoPlay
-                        muted
-                        loop
-                        playsInline
-                        controls
-                        preload="metadata"
-                        aria-label={video.title}
-                        className="aspect-[9/16] w-full max-w-[280px] shrink-0 rounded-xl bg-neutral-100 object-contain ring-1 ring-black/8 sm:w-[260px] lg:w-[300px] lg:max-w-none"
-                      />
-                      <div className="w-full max-w-[280px] sm:max-w-md">
-                        <h3 className="text-balance text-xl font-semibold tracking-[-0.02em] text-black">
-                          {video.title}
-                        </h3>
-                        <p className="mt-3 text-pretty text-base leading-7 text-black/75 sm:text-[1.0625rem] sm:leading-8">
-                          {video.description ?? video.caption}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
+                <ProjectVideoCarousel videos={project.videos} />
               </div>
             </section>
           ) : (
