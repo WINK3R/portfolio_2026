@@ -1,6 +1,7 @@
 import canap from "@/data/projects/canap.json";
 import gliint from "@/data/projects/gliint.json";
 import justmusic from "@/data/projects/justmusic.json";
+import plyo from "@/data/projects/plyo.json";
 import sfhelper from "@/data/projects/sfhelper.json";
 import squad from "@/data/projects/squad.json";
 import type { TextBlock } from "@/lib/content";
@@ -52,6 +53,7 @@ export type Project = {
 
 // Cet ordre est celui du menu, des listes et de la navigation entre fiches.
 export const allProjects = [
+  plyo,
   gliint,
   justmusic,
   canap,

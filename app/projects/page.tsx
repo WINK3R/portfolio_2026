@@ -5,7 +5,7 @@ import { allProjects } from "@/lib/projects";
 
 export const metadata: Metadata = {
   title: "Mes réalisations | Lucas Delanier",
-  description: "Mes cinq réalisations, avec un accès à chaque fiche projet.",
+  description: "Mes six réalisations, avec un accès à chaque fiche projet.",
 };
 
 export default function ProjectsPage() {
@@ -13,7 +13,7 @@ export default function ProjectsPage() {
     <PageLayout
       eyebrow="Projets & contributions"
       title="Mes réalisations"
-      description="Cinq réalisations regroupées sur une page commune, avec un accès direct à chaque fiche projet et une lecture pensée comme un portfolio structuré."
+      description="Six réalisations regroupées sur une page commune, avec un accès direct à chaque fiche projet et une lecture pensée comme un portfolio structuré."
     >
       <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
         {allProjects.map((project) => (

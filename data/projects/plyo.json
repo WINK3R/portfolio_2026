@@ -1,0 +1,373 @@
+{
+  "slug": "plyo",
+  "title": "Plyo",
+  "subtitle": "Application mobile pour gérer sa collection de jeux de société",
+  "description": "Une application iOS et Android pour gérer sa ludothèque, noter ses parties et jouer entre amis, appuyée sur le catalogue de BoardGameGeek et publiée sur l'App Store.",
+  "shortDescription": "Application mobile publiée sur l'App Store pour gérer sa collection de jeux de société, suivre ses parties et partager sa ludothèque, avec une API NestJS et un back-office web.",
+  "coverImage": "/images/projects/plyo/plyo-banner.png",
+  "logo": "/images/projects/plyo/plyo-logo.png",
+  "icon": "/images/projects/plyo/plyo-icon.png",
+  "screenshotDisplay": "phone",
+  "screenshots": [
+    "/images/projects/plyo/image-1.png",
+    "/images/projects/plyo/image-2.png",
+    "/images/projects/plyo/image-3.png",
+    "/images/projects/plyo/image-4.png",
+    "/images/projects/plyo/image-5.png",
+    "/images/projects/plyo/image-6.png",
+    "/images/projects/plyo/image-7.png",
+    "/images/projects/plyo/image-8.png"
+  ],
+  "primaryResource": {
+    "label": "Voir sur l'App Store",
+    "href": "https://apps.apple.com/app/id6832363724"
+  },
+  "screenPlaceholders": 8,
+  "status": "detailled",
+  "facts": [
+    {
+      "label": "Mon rôle",
+      "value": "Conception, design, développement et publication"
+    },
+    {
+      "label": "Équipe",
+      "value": "Projet personnel, réalisé seul"
+    },
+    {
+      "label": "Période",
+      "value": "Depuis novembre 2026"
+    },
+    {
+      "label": "État",
+      "value": "Publiée sur l'App Store, bêta fermée sur Android"
+    }
+  ],
+  "currentStatus": {
+    "done": [
+      "Application iOS publiée sur l'App Store, en version 1.5.1.",
+      "Bibliothèque de jeux, import depuis BoardGameGeek et MyLudo, scan d'un jeu par photo.",
+      "Suivi des parties, feuilles de score, parties en direct entre amis et foyer partagé.",
+      "API NestJS, site vitrine en sept langues et back-office d'administration en ligne.",
+      "Abonnement Plyo+ développé avec RevenueCat, prêt mais pas encore activé."
+    ],
+    "checked": [
+      "Tests automatisés avec Vitest sur l'API, dont des tests de bout en bout sur une base PostgreSQL jetable.",
+      "Lint, vérification TypeScript et tests lancés par GitHub Actions sur chaque pull request.",
+      "Bêta TestFlight avant la sortie, puis bêta fermée Android avec 20 testeurs.",
+      "480 téléchargements en sept jours et de nombreux retours positifs d'utilisateurs."
+    ],
+    "next": [
+      "Obtenir la licence commerciale de BoardGameGeek, puis activer l'abonnement Plyo+.",
+      "Publier la version Android après la bêta fermée.",
+      "Livrer les prochains correctifs par mise à jour OTA plutôt que par une nouvelle version sur les stores."
+    ]
+  },
+  "sections": {
+    "presentation": [
+      {
+        "title": "Une application née de ma propre pratique",
+        "paragraphs": [
+          "Plyo est un projet personnel. Je joue moi-même régulièrement aux jeux de société, et les applications que j'utilisais pour suivre ma collection et mes parties me semblaient vieillissantes, tant dans leur interface que dans leurs usages. J'ai voulu proposer une application plus moderne, pensée d'abord pour le téléphone.",
+          "Le projet répondait aussi à un objectif personnel : publier une vraie application sur les stores, utilisée par des inconnus, et assumer tout ce que cela implique au-delà du développement, de la vérification par Apple au suivi des retours."
+        ]
+      },
+      {
+        "title": "Gérer sa ludothèque et ses parties",
+        "paragraphs": [
+          "L'application permet de constituer sa bibliothèque de jeux à partir du catalogue de BoardGameGeek, la principale base de données du domaine. Une collection existante peut être importée depuis BoardGameGeek ou MyLudo, et un jeu peut être ajouté en le prenant en photo.",
+          "Autour de cette bibliothèque, Plyo propose le suivi des parties, des feuilles de score numériques, des parties en direct auxquelles les amis rejoignent la table par QR code, un foyer pour partager une ludothèque commune, et des statistiques de jeu."
+        ]
+      },
+      {
+        "title": "Un système complet, du téléphone au back-office",
+        "paragraphs": [
+          "Plyo ne se limite pas à l'application mobile. Le projet est organisé en monorepo et réunit l'application React Native, une API NestJS reliée à une base PostgreSQL, un site vitrine traduit en sept langues et un back-office qui me sert à modérer les contenus, enrichir le catalogue et répondre aux retours des utilisateurs.",
+          "C'est aujourd'hui ma réalisation la plus aboutie : l'application est publiée sur l'App Store, utilisée, et je la fais évoluer à partir des retours reçus."
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "title": "Objectifs : publier une application réellement utilisée",
+        "paragraphs": [
+          "Mon premier objectif était de sortir sur l'App Store une application stable, rapide et agréable, capable de remplacer les outils existants dans l'usage quotidien d'un joueur.",
+          "Je voulais ensuite qu'elle tienne la charge de vrais utilisateurs : des données fiables, des écrans qui s'ouvrent vite même avec une grosse collection et des mises à jour régulières."
+        ]
+      },
+      {
+        "title": "Enjeu et risques : dépendre d'un catalogue externe",
+        "paragraphs": [
+          "Tout le catalogue de jeux vient de BoardGameGeek. Son API impose des limites strictes : au plus 20 jeux par requête et une requête toutes les cinq secondes environ. Interroger BoardGameGeek à chaque ouverture d'une fiche aurait rendu l'application lente pour tous dès les premiers utilisateurs.",
+          "L'usage commercial de ces données dépend aussi d'une licence accordée par BoardGameGeek. Ce point conditionne le modèle économique du projet, indépendamment de la qualité du code."
+        ]
+      },
+      {
+        "title": "Contexte : un projet mené seul, avec des outils d'IA",
+        "paragraphs": [
+          "J'ai mené Plyo seul, sur un périmètre large. J'ai utilisé un assistant de programmation par IA pour m'aider à concevoir certaines parties et pour relire mon code. Je suis resté décisionnaire sur l'architecture, les fonctionnalités et ce qui était fusionné, et je connais l'ensemble du code. Ce mode de travail fait partie de mon recul sur le projet."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cadrer à partir de mon propre usage",
+        "paragraphs": [
+          "J'ai commencé par lister ce qui me manquait dans les applications que j'utilisais : une interface lisible, l'ajout rapide d'un jeu, un suivi des parties qui ne demande pas de ressaisie, et la possibilité de partager sa ludothèque avec son foyer.",
+          "J'ai ensuite structuré le projet en monorepo avec pnpm et Turborepo, avec un package partagé qui contient les types et les schémas communs à l'application et à l'API. Une même définition de données sert ainsi des deux côtés."
+        ]
+      },
+      {
+        "title": "Contourner les limites de BoardGameGeek",
+        "paragraphs": [
+          "La contrainte de BoardGameGeek a orienté toute l'architecture des données. Plutôt que d'appeler son API à la demande, je précharge d'abord le catalogue dans ma base PostgreSQL à partir du classement que BoardGameGeek publie, ce qui permet une recherche locale rapide sur l'ensemble des jeux.",
+          "Les fiches complètes, avec descriptions, extensions et noms traduits, ne sont chargées que lorsqu'un utilisateur ouvre réellement un jeu. Elles sont ensuite gardées en base et rafraîchies en arrière-plan quand elles ont plus d'une semaine, sans bloquer l'affichage.",
+          "Toutes les requêtes vers BoardGameGeek passent par une file unique qui les espace et regroupe les demandes par paquets de 20. Les demandes d'un utilisateur passent avant les tâches de préchargement, pour que l'application reste réactive."
+        ],
+        "diagram": {
+          "title": "D'une recherche à la fiche complète",
+          "steps": [
+            {
+              "title": "Préchargement",
+              "text": "Le catalogue de BoardGameGeek est importé dans PostgreSQL : nom, classement, image. La recherche se fait ensuite sans appeler BoardGameGeek."
+            },
+            {
+              "title": "Ouverture d'une fiche",
+              "text": "Si la fiche complète existe déjà en base, elle est affichée tout de suite, même si elle est un peu ancienne."
+            },
+            {
+              "title": "Chargement à la demande",
+              "text": "Sinon, l'API demande la fiche à BoardGameGeek, dans une file qui respecte cinq secondes entre deux requêtes et regroupe jusqu'à 20 jeux."
+            },
+            {
+              "title": "Traduction",
+              "text": "La description, fournie en anglais, est traduite une seule fois puis gardée en base."
+            },
+            {
+              "title": "Rafraîchissement",
+              "text": "Une fiche de plus de sept jours est mise à jour en arrière-plan, sans retarder l'écran."
+            }
+          ],
+          "caption": "Schéma simplifié. Seuls les jeux réellement consultés coûtent une requête à BoardGameGeek."
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : afficher tout de suite, rafraîchir ensuite",
+            "source": "Plyo, apps/api/src/games/games.service.ts. Extrait raccourci, commentaires adaptés pour le portfolio.",
+            "lines": [
+              "async getByBggId(bggId: number, signal?: AbortSignal) {",
+              "  const [cached] = await this.db",
+              "    .select().from(games)",
+              "    .where(eq(games.bggId, bggId)).limit(1);",
+              "",
+              "  if (cached?.bggSyncedAt) {",
+              "    // Une fiche complète reste utilisable même périmée :",
+              "    // elle est rafraîchie en arrière-plan, sans retarder l'écran.",
+              "    if (!isFresh(cached)) this.refreshInBackground(cached);",
+              "    return this.details(cached.id);",
+              "  }",
+              "",
+              "  // Jeu seulement préchargé : on demande la fiche complète",
+              "  // à BoardGameGeek, via la file qui espace les requêtes.",
+              "  const row = await this.refresh(bggId, cached, { signal });",
+              "  return this.details(row.id);",
+              "}"
+            ],
+            "explanation": [
+              "Un jeu déjà consulté par un utilisateur s'ouvre immédiatement pour tous les suivants. Une seule requête vers BoardGameGeek sert donc l'ensemble des utilisateurs.",
+              "La contrepartie est qu'une fiche peut afficher pendant quelques instants des informations datant de plus d'une semaine. Pour un catalogue de jeux, ce compromis est acceptable."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Construire l'application mobile",
+        "paragraphs": [
+          "L'application est développée avec React Native et Expo, en TypeScript. TanStack Query gère le chargement et le cache des données, et une copie locale de la collection permet de la consulter hors ligne.",
+          "J'ai porté une attention particulière aux détails propres à chaque plateforme : titres natifs et Live Activities sur iOS pour suivre une partie en cours, raccourcis Siri et Spotlight, composants Material 3 sur Android, et une traduction de l'interface en sept langues."
+        ]
+      },
+      {
+        "title": "Développer l'API et le back-office",
+        "paragraphs": [
+          "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth. Les parties en direct utilisent des WebSockets avec Socket.IO.",
+          "Le back-office, développé avec Next.js, me permet de suivre l'activité, de modérer les commentaires et les signalements, de corriger le catalogue et de répondre par e-mail aux retours des utilisateurs."
+        ]
+      },
+      {
+        "title": "Automatiser la qualité et les livraisons",
+        "paragraphs": [
+          "Chaque pull request déclenche sur GitHub Actions le lint, la vérification TypeScript et les tests unitaires. Lorsque l'API change, les migrations et les tests de bout en bout sont aussi joués sur une base PostgreSQL jetable. L'API est déployée sur Railway et les migrations de production ne sont jamais lancées depuis mon poste.",
+          "Côté mobile, un tag Git suffit à lancer le build de production sur EAS et son envoi sur TestFlight. La publication sur l'App Store reste une étape manuelle, que je déclenche après vérification."
+        ]
+      },
+      {
+        "title": "Passer aux mises à jour OTA",
+        "paragraphs": [
+          "Une fois l'application publiée, j'ai été confronté à la lenteur de la vérification par Apple : chaque correctif, même minime, demandait une nouvelle version et une nouvelle attente avant d'arriver chez les utilisateurs.",
+          "J'ai donc mis en place les mises à jour OTA avec EAS Update. La partie JavaScript de l'application peut désormais être mise à jour sans repasser par les stores. Pour éviter d'envoyer du code incompatible, chaque mise à jour est liée à la version de l'application installée : un changement du code natif impose toujours une nouvelle version sur les stores."
+        ],
+        "diagram": {
+          "title": "Deux chemins pour livrer une évolution",
+          "parallel": true,
+          "steps": [
+            {
+              "title": "Changement natif",
+              "text": "Nouvelle bibliothèque native, permission, icône : build sur EAS, envoi sur TestFlight puis vérification par Apple avant publication."
+            },
+            {
+              "title": "Changement JavaScript",
+              "text": "Correctif d'écran ou de logique : publication par EAS Update. L'application télécharge la mise à jour au lancement et l'applique au démarrage suivant."
+            }
+          ],
+          "caption": "La version de l'application sert de frontière : une mise à jour OTA ne vise que les installations qui ont le même code natif."
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : lier les mises à jour OTA à la version installée",
+            "source": "Plyo, apps/mobile/app.config.ts. Extrait raccourci.",
+            "lines": [
+              "// Mises à jour OTA (EAS Update) : liées à la version d'app.json (ex. 1.5.1)",
+              "// pour ne jamais livrer de JS incompatible à un ancien binaire natif.",
+              "runtimeVersion: { policy: 'appVersion' },",
+              "updates: {",
+              "  url: `https://u.expo.dev/${projectId}`,",
+              "  // Vérifie s'il existe une mise à jour à chaque lancement.",
+              "  checkAutomatically: 'ON_LOAD',",
+              "  // N'attend pas le réseau : l'app s'ouvre avec la version en cache.",
+              "  fallbackToCacheTimeout: 0,",
+              "},"
+            ],
+            "explanation": [
+              "La règle appVersion garantit qu'une mise à jour publiée pour la version 1.5.1 ne sera jamais appliquée à une installation plus ancienne, dont le code natif pourrait ne pas la supporter.",
+              "Le démarrage n'attend pas le réseau : l'utilisateur ne paie pas la vérification par un écran de chargement, au prix d'une mise à jour appliquée seulement au lancement suivant."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Préparer la monétisation",
+        "paragraphs": [
+          "J'ai développé l'abonnement Plyo+ avec RevenueCat : écran d'abonnement, formules mensuelle, annuelle et à vie, et fonctionnalités réservées comme des thèmes ou un foyer élargi. Les droits sont vérifiés par l'API et pas seulement dans l'interface.",
+          "L'ensemble est placé derrière un interrupteur global et reste désactivé tant que BoardGameGeek n'a pas répondu à ma demande de licence commerciale."
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "title": "Un projet mené seul",
+        "paragraphs": [
+          "J'ai réalisé Plyo seul : cadrage, design de l'interface, développement mobile et serveur, infrastructure, publication et support. Le seul élément externe est une animation de dés réalisée avec Rive, sous licence libre MIT.",
+          "Pour certaines tâches de conception et pour la relecture du code, je me suis appuyé sur un assistant de programmation par IA. Je l'ai utilisé comme un relecteur et un appui, en gardant la main sur les décisions et en vérifiant ce qui était intégré."
+        ]
+      },
+      {
+        "title": "Les utilisateurs et les services intégrés",
+        "paragraphs": [
+          "Les utilisateurs sont devenus des acteurs à part entière du projet : leurs retours, reçus depuis l'application et traités dans le back-office, orientent les évolutions. Les testeurs de la bêta TestFlight, puis les 20 testeurs de la bêta fermée Android, m'ont permis de corriger des problèmes avant la sortie.",
+          "BoardGameGeek, Apple et Google, RevenueCat, Neon et Railway sont les autres acteurs du système. Leurs règles, leurs délais et leurs limites ont directement pesé sur mes choix."
+        ]
+      }
+    ],
+    "results": [
+      {
+        "title": "Une application publiée et adoptée",
+        "paragraphs": [
+          "Plyo est publiée sur l'App Store et a atteint 480 téléchargements en sept jours. Les nombreux retours positifs confirment le constat de départ : plusieurs utilisateurs expliquent avoir quitté les applications qu'ils utilisaient auparavant pour Plyo.",
+          "La version Android est en bêta fermée avec 20 testeurs, et l'application a déjà connu plusieurs versions depuis sa sortie."
+        ]
+      },
+      {
+        "title": "Une base technique prête à grandir",
+        "paragraphs": [
+          "La stratégie de préchargement permet de servir un grand nombre d'utilisateurs en respectant les limites de BoardGameGeek. L'automatisation des tests et des livraisons me permet de publier souvent sans régression majeure.",
+          "Je n'ai pas encore de revenus à présenter : l'abonnement est prêt, mais il dépend de la licence commerciale de BoardGameGeek."
+        ]
+      },
+      {
+        "title": "Pour moi : de développeur à responsable d'un produit",
+        "paragraphs": [
+          "Plyo m'a fait passer d'un projet que je présente à un produit que je maintiens. J'ai dû gérer des utilisateurs réels, des délais de vérification que je ne maîtrise pas, des contraintes juridiques sur les données et des coûts d'hébergement, en plus du code."
+        ]
+      }
+    ],
+    "aftermath": [
+      {
+        "title": "Activer le modèle économique",
+        "paragraphs": [
+          "La prochaine étape dépend de la réponse de BoardGameGeek à ma demande de licence commerciale. Une fois obtenue, j'activerai l'abonnement Plyo+ et je pourrai mesurer la conversion des utilisateurs gratuits."
+        ]
+      },
+      {
+        "title": "Sortir sur Android et livrer plus vite",
+        "paragraphs": [
+          "Je souhaite publier la version Android à l'issue de la bêta fermée, puis utiliser les mises à jour OTA pour livrer les correctifs en quelques heures plutôt qu'en plusieurs jours."
+        ]
+      }
+    ],
+    "criticalView": [
+      {
+        "title": "Sécuriser plus tôt la dépendance juridique",
+        "paragraphs": [
+          "Avec du recul, j'aurais dû demander la licence commerciale de BoardGameGeek dès le début du projet. Le code de l'abonnement est prêt, mais je ne peux pas l'activer. Une dépendance externe ne se limite pas à une contrainte technique : ses conditions d'utilisation peuvent bloquer un produit entier."
+        ]
+      },
+      {
+        "title": "Prévoir la livraison dès la première version",
+        "paragraphs": [
+          "J'ai mis en place les mises à jour OTA après la sortie, une fois confronté aux délais de vérification d'Apple. Les prévoir dès la première version aurait permis de corriger plus vite les premiers retours, au moment où ils étaient les plus nombreux."
+        ]
+      },
+      {
+        "title": "Garder la maîtrise en travaillant avec l'IA",
+        "paragraphs": [
+          "L'assistant de programmation m'a permis d'avancer vite sur un périmètre très large pour une seule personne. En contrepartie, il demande une vraie discipline : relire chaque modification, comprendre ce qui est intégré et rester capable d'expliquer chaque choix. C'est ce qui me permet aujourd'hui de maintenir et de faire évoluer l'ensemble du code.",
+          "Je retiens aussi que le rythme de livraison doit rester compatible avec la qualité. Les tests automatisés et la CI ont été indispensables pour publier souvent sans casser l'existant."
+        ]
+      }
+    ]
+  },
+  "stack": [
+    "React Native",
+    "Expo",
+    "NestJS",
+    "PostgreSQL",
+    "Next.js",
+    "Railway",
+    "GitHub Actions",
+    "RevenueCat"
+  ],
+  "skills": [
+    {
+      "label": "Front-end",
+      "href": "/competences/front-end"
+    },
+    {
+      "label": "Back-end",
+      "href": "/competences/back-end"
+    },
+    {
+      "label": "Architecture logicielle",
+      "href": "/competences/architecture-logicielle"
+    },
+    {
+      "label": "Déploiement & DevOps",
+      "href": "/competences/deploiement-devops"
+    },
+    {
+      "label": "Design UI/UX",
+      "href": "/competences/design-ui-ux"
+    },
+    {
+      "label": "Autonomie",
+      "href": "/competences/autonomie"
+    },
+    {
+      "label": "Résolution de problèmes",
+      "href": "/competences/resolution-de-problemes"
+    },
+    {
+      "label": "Adaptabilité",
+      "href": "/competences/adaptabilite"
+    }
+  ]
+}

@@ -79,6 +79,12 @@ const stackLogoPaths: Record<string, string> = {
   "Spring Boot": "/images/stacks/spring_boot.webp",
   Python: "/images/stacks/python.png",
   "Discord Bot": "/images/stacks/discord.webp",
+  Expo: "/images/stacks/expo.png",
+  NestJS: "/images/stacks/nestjs.png",
+  PostgreSQL: "/images/stacks/postgresql.png",
+  Railway: "/images/stacks/railway.png",
+  "GitHub Actions": "/images/stacks/github-actions.png",
+  RevenueCat: "/images/stacks/revenuecat.png",
 };
 
 export default async function ProjectDetailPage({ params }: ProjectPageProps) {
