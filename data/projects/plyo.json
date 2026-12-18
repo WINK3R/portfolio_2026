@@ -23,25 +23,29 @@
       "src": "/videos/plyo/plyo-scan.mp4",
       "poster": "/videos/plyo/plyo-scan-poster.jpg",
       "title": "Ajouter un jeu en le prenant en photo",
-      "caption": "L'utilisateur photographie la boîte : le jeu est reconnu et ajouté à sa bibliothèque."
+      "caption": "L'utilisateur photographie la boîte : le jeu est reconnu et ajouté à sa bibliothèque.",
+      "description": "L'utilisateur photographie une boîte ou toute une étagère. L'IA lit le titre écrit sur chaque boîte, puis je le rapproche de ma base de jeux, noms traduits compris. Il ne reste qu'à valider les jeux trouvés pour les ajouter à sa bibliothèque."
     },
     {
       "src": "/videos/plyo/plyo-fiche-jeu.mp4",
       "poster": "/videos/plyo/plyo-fiche-jeu-poster.jpg",
       "title": "Consulter la fiche d'un jeu",
-      "caption": "Jaquette, vidéos de règles, commentaires des joueurs et questions posées à l'assistant Plyo IA."
+      "caption": "Jaquette, vidéos de règles, commentaires des joueurs et questions posées à l'assistant Plyo IA.",
+      "description": "La fiche complète d'un jeu est chargée depuis BoardGameGeek la première fois qu'on l'ouvre, puis gardée en base pour les utilisateurs suivants. On y retrouve la jaquette, des vidéos de règles, les commentaires des joueurs et un accès direct au chat Plyo IA."
     },
     {
       "src": "/videos/plyo/plyo-chat-ia.mp4",
       "poster": "/videos/plyo/plyo-chat-ia-poster.jpg",
       "title": "Poser une question sur les règles",
-      "caption": "Le chat Plyo IA répond à une question sur les règles d'Harmonies et cite ses sources, puis la fiche de Plyo sur l'App Store."
+      "caption": "Le chat Plyo IA répond à une question sur les règles d'Harmonies et cite ses sources, puis la fiche de Plyo sur l'App Store.",
+      "description": "Depuis la fiche d'un jeu, on peut poser une question sur ses règles au chat Plyo IA. La réponse reste courte et cite les sources utilisées, pour que l'on puisse la vérifier. La vidéo se termine sur la fiche de Plyo dans l'App Store."
     },
     {
       "src": "/videos/plyo/plyo-partie-direct.mp4",
       "poster": "/videos/plyo/plyo-partie-direct-poster.jpg",
       "title": "Lancer une partie en direct",
-      "caption": "Choix du jeu et des joueurs, puis saisie des scores pendant la partie, synchronisée en temps réel."
+      "caption": "Choix du jeu et des joueurs, puis saisie des scores pendant la partie, synchronisée en temps réel.",
+      "description": "Pour lancer une partie, on choisit le jeu et les joueurs, puis on ajoute les points au fil de la partie. Les invités qui ont rejoint la table avec le QR code suivent les scores en temps réel grâce aux WebSockets. À la fin, la partie est enregistrée avec son récapitulatif."
     }
   ],
   "primaryResource": {

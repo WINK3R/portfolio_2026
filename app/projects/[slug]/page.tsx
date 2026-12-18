@@ -179,24 +179,20 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             </div>
           </div>
 
-          <ProjectScreenshotsMarquee
-            projectTitle={project.title}
-            screenshots={project.screenshots ?? []}
-            display={project.screenshotDisplay}
-            placeholderCount={project.screenPlaceholders}
-          />
-
+          {/* Les vidéos remplacent le défilé des captures quand il y en a. */}
           {project.videos?.length ? (
             <section className="px-5 pt-7 sm:px-8 sm:pt-10 lg:px-12 lg:pt-12">
               <div className="rounded-[22px] bg-neutral-50 p-4 sm:rounded-[28px] sm:p-6">
                 <h2 className="text-base font-semibold text-black">
                   Démonstration en vidéo
                 </h2>
-                <div className="mt-5 grid justify-items-center gap-8 sm:grid-cols-2 sm:gap-x-6 lg:grid-cols-4">
-                  {project.videos.map((video) => (
-                    <figure
+                <div className="mt-6 space-y-10 sm:mt-8 sm:space-y-12">
+                  {project.videos.map((video, index) => (
+                    <div
                       key={video.src}
-                      className="flex w-full max-w-[280px] flex-col"
+                      className={`flex flex-col items-center gap-5 sm:justify-center sm:gap-10 lg:gap-16 ${
+                        index % 2 === 0 ? "sm:flex-row" : "sm:flex-row-reverse"
+                      }`}
                     >
                       <video
                         src={video.src}
@@ -208,22 +204,29 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                         controls
                         preload="metadata"
                         aria-label={video.title}
-                        className="aspect-[9/16] w-full rounded-xl bg-neutral-100 object-contain ring-1 ring-black/8"
+                        className="aspect-[9/16] w-full max-w-[280px] shrink-0 rounded-xl bg-neutral-100 object-contain ring-1 ring-black/8 sm:w-[260px] lg:w-[300px] lg:max-w-none"
                       />
-                      <figcaption className="mt-4">
-                        <p className="font-semibold leading-6 text-black">
+                      <div className="w-full max-w-[280px] sm:max-w-md">
+                        <h3 className="text-balance text-xl font-semibold tracking-[-0.02em] text-black">
                           {video.title}
+                        </h3>
+                        <p className="mt-3 text-pretty text-base leading-7 text-black/75 sm:text-[1.0625rem] sm:leading-8">
+                          {video.description ?? video.caption}
                         </p>
-                        <p className="mt-1 text-sm leading-6 text-black/62">
-                          {video.caption}
-                        </p>
-                      </figcaption>
-                    </figure>
+                      </div>
+                    </div>
                   ))}
                 </div>
               </div>
             </section>
-          ) : null}
+          ) : (
+            <ProjectScreenshotsMarquee
+              projectTitle={project.title}
+              screenshots={project.screenshots ?? []}
+              display={project.screenshotDisplay}
+              placeholderCount={project.screenPlaceholders}
+            />
+          )}
 
           <div className="px-5 py-7 sm:px-8 sm:py-10 lg:px-12 lg:py-12">
             <section className="mb-4 rounded-[22px] bg-neutral-50 p-4 sm:rounded-[28px] sm:p-6">
