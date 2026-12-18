@@ -262,7 +262,7 @@
         "paragraphs": [
           "Plyo utilise l'IA pour le chat sur les règles, la traduction des fiches et la lecture des photos. Pour garder ces coûts sous contrôle, je choisis un modèle par tâche. Le chat et les tâches de texte passent par GPT-6 Luna, un modèle peu coûteux. Pour les photos, j'utilise Gemini 3.8 Flash : il est entraîné à renvoyer la position des objets sur une image, ce qui lui permet de situer chaque boîte bien plus précisément que le modèle GPT.",
           "Tous les appels passent par la passerelle IA de Neon, qui offre 100 $ de crédit à l'inscription. Si elle ne répond pas, l'API bascule automatiquement vers les API directes d'OpenAI ou de Google, sans que l'utilisateur ne s'en aperçoive. Chaque appel compte aussi dans un quota quotidien par utilisateur, plus élevé avec Plyo+, et dans un plafond de dépense mensuel global : une fois ce plafond atteint, la fonction est suspendue jusqu'au mois suivant. Le back-office garde un journal de chaque demande, avec le modèle utilisé, les jetons consommés et le coût estimé.",
-          "L'objectif est que les abonnements Plyo+ couvrent à terme les coûts d'infrastructure et d'IA, pour que l'application puisse rester gratuite dans son usage de base."
+          "Plyo suit un modèle freemium : l'usage de base reste gratuit, et l'objectif est que les abonnements Plyo+ couvrent à terme les coûts d'infrastructure et d'IA."
         ],
         "diagram": {
           "title": "Une requête IA",
