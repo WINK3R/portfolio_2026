@@ -23,6 +23,8 @@ export default function ProjectsPage() {
             title={project.title}
             description={project.shortDescription}
             image={project.coverImage}
+            video={project.coverVideo}
+            videoPoster={project.coverVideoPoster}
             logo={project.logo}
           />
         ))}

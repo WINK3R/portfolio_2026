@@ -5,6 +5,8 @@
   "description": "Une application iOS et Android pour gérer sa ludothèque, noter ses parties et jouer entre amis, appuyée sur le catalogue de BoardGameGeek et publiée sur l'App Store.",
   "shortDescription": "Application mobile publiée sur l'App Store pour gérer sa collection de jeux de société, suivre ses parties et partager sa ludothèque, avec une API NestJS et un back-office web.",
   "coverImage": "/images/projects/plyo/plyo-banner.png",
+  "coverVideo": "/videos/plyo/plyo-cover.mp4",
+  "coverVideoPoster": "/videos/plyo/plyo-cover-poster.jpg",
   "logo": "/images/projects/plyo/plyo-logo.png",
   "icon": "/images/projects/plyo/plyo-icon.png",
   "screenshotDisplay": "phone",

@@ -25,6 +25,9 @@ export type Project = {
   description: string;
   shortDescription: string;
   coverImage: string;
+  /** Vidéo affichée à la place de coverImage sur les cartes, si elle existe. */
+  coverVideo?: string;
+  coverVideoPoster?: string;
   logo: string;
   /** Logo recadré sans marge, pour les petits formats. */
   icon: string;
