@@ -208,7 +208,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                         controls
                         preload="metadata"
                         aria-label={video.title}
-                        className="aspect-[9/16] w-full rounded-[22px] bg-neutral-100 object-contain ring-1 ring-black/8 sm:rounded-[28px]"
+                        className="aspect-[9/16] w-full rounded-xl bg-neutral-100 object-contain ring-1 ring-black/8"
                       />
                       <figcaption className="mt-4">
                         <p className="font-semibold leading-6 text-black">
