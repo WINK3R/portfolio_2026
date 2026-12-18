@@ -192,7 +192,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 <h2 className="text-base font-semibold text-black">
                   Démonstration en vidéo
                 </h2>
-                <div className="mt-5 flex flex-col items-center gap-8 sm:flex-row sm:items-start sm:justify-center sm:gap-10">
+                <div className="mt-5 grid justify-items-center gap-8 sm:grid-cols-2 sm:gap-x-6 lg:grid-cols-4">
                   {project.videos.map((video) => (
                     <figure
                       key={video.src}
@@ -208,7 +208,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                         controls
                         preload="metadata"
                         aria-label={video.title}
-                        className="aspect-[9/16] w-full rounded-[22px] bg-neutral-200 object-cover ring-1 ring-black/8 sm:rounded-[28px]"
+                        className="aspect-[9/16] w-full rounded-[22px] bg-neutral-100 object-contain ring-1 ring-black/8 sm:rounded-[28px]"
                       />
                       <figcaption className="mt-4">
                         <p className="font-semibold leading-6 text-black">

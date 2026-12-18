@@ -30,6 +30,18 @@
       "poster": "/videos/plyo/plyo-fiche-jeu-poster.jpg",
       "title": "Consulter la fiche d'un jeu",
       "caption": "Jaquette, vidéos de règles, commentaires des joueurs et questions posées à l'assistant Plyo IA."
+    },
+    {
+      "src": "/videos/plyo/plyo-chat-ia.mp4",
+      "poster": "/videos/plyo/plyo-chat-ia-poster.jpg",
+      "title": "Poser une question sur les règles",
+      "caption": "Le chat Plyo IA répond à une question sur les règles d'Harmonies et cite ses sources."
+    },
+    {
+      "src": "/videos/plyo/plyo-partie-direct.mp4",
+      "poster": "/videos/plyo/plyo-partie-direct-poster.jpg",
+      "title": "Lancer une partie en direct",
+      "caption": "Choix du jeu et des joueurs, puis saisie des scores pendant la partie, synchronisée en temps réel."
     }
   ],
   "primaryResource": {
