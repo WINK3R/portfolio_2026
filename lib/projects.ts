@@ -28,6 +28,8 @@ export type Project = {
   /** Vidéo affichée à la place de coverImage sur les cartes, si elle existe. */
   coverVideo?: string;
   coverVideoPoster?: string;
+  /** Visuel de l'en-tête de la fiche, à la place de coverImage (affiché en entier). */
+  headerImage?: { src: string; width: number; height: number };
   logo: string;
   /** Logo recadré sans marge, pour les petits formats. */
   icon: string;

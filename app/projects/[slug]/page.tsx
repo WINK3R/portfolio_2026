@@ -120,14 +120,26 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
       <section className="mx-auto w-full max-w-6xl px-4 pb-14 pt-4 sm:px-10 lg:px-12 lg:pb-24 lg:pt-6">
         <article className="overflow-clip rounded-[24px] bg-white shadow-[0_28px_80px_rgba(0,0,0,0.08)] ring-1 ring-black/6 sm:rounded-[36px]">
-          <div className="relative aspect-[16/10] min-h-[210px] overflow-hidden sm:aspect-[16/7] sm:min-h-[320px] lg:min-h-[420px]">
+          {project.headerImage ? (
             <Image
-              src={project.coverImage}
+              src={project.headerImage.src}
               alt={project.title}
-              fill
-              className="object-cover object-top bg-white"
+              width={project.headerImage.width}
+              height={project.headerImage.height}
+              priority
+              sizes="(min-width: 1152px) 1104px, 100vw"
+              className="block h-auto w-full"
             />
-          </div>
+          ) : (
+            <div className="relative aspect-[16/10] min-h-[210px] overflow-hidden sm:aspect-[16/7] sm:min-h-[320px] lg:min-h-[420px]">
+              <Image
+                src={project.coverImage}
+                alt={project.title}
+                fill
+                className="object-cover object-top bg-white"
+              />
+            </div>
+          )}
           <div className="grid gap-8 px-5 py-7 sm:px-8 sm:py-10 lg:px-12 lg:py-12">
             <div>
               <div className="mt-4 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">

@@ -7,6 +7,11 @@
   "coverImage": "/images/projects/plyo/plyo-banner.png",
   "coverVideo": "/videos/plyo/plyo-cover.mp4",
   "coverVideoPoster": "/videos/plyo/plyo-cover-poster.jpg",
+  "headerImage": {
+    "src": "/images/projects/plyo/plyo-header.png",
+    "width": 1024,
+    "height": 500
+  },
   "logo": "/images/projects/plyo/plyo-logo.png",
   "icon": "/images/projects/plyo/plyo-icon.png",
   "screenshotDisplay": "phone",
