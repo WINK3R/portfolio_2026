@@ -143,16 +143,31 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                     {project.title}
                   </h1>
                 </div>
-                {project.primaryResource ? (
-                  <a
-                    href={project.primaryResource.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex w-fit items-center gap-2 rounded-full bg-black px-5 py-3 text-sm font-semibold text-white transition hover:bg-black/84"
-                  >
-                    {project.primaryResource.label}
-                    <ExternalLink className="size-4" aria-hidden="true" />
-                  </a>
+                {project.primaryResource || project.secondaryResource ? (
+                  <div className="flex flex-wrap gap-3">
+                    {project.primaryResource ? (
+                      <a
+                        href={project.primaryResource.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex w-fit items-center gap-2 rounded-full bg-black px-5 py-3 text-sm font-semibold text-white transition hover:bg-black/84"
+                      >
+                        {project.primaryResource.label}
+                        <ExternalLink className="size-4" aria-hidden="true" />
+                      </a>
+                    ) : null}
+                    {project.secondaryResource ? (
+                      <a
+                        href={project.secondaryResource.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex w-fit items-center gap-2 rounded-full border border-black/15 bg-white px-5 py-3 text-sm font-semibold text-black transition hover:border-black/30 hover:bg-neutral-50"
+                      >
+                        {project.secondaryResource.label}
+                        <ExternalLink className="size-4" aria-hidden="true" />
+                      </a>
+                    ) : null}
+                  </div>
                 ) : null}
               </div>
               <p className="mt-5 max-w-3xl text-lg leading-7 text-black/82 sm:text-2xl sm:leading-9">

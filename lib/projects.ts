@@ -34,6 +34,10 @@ export type Project = {
     label: string;
     href: string;
   };
+  secondaryResource?: {
+    label: string;
+    href: string;
+  };
   screenPlaceholders: number;
   status: "detailled" | "placeholder";
   facts: { label: string; value: string }[];

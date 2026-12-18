@@ -22,6 +22,10 @@
     "label": "Voir sur l'App Store",
     "href": "https://apps.apple.com/app/id6832363724"
   },
+  "secondaryResource": {
+    "label": "Voir le site web",
+    "href": "https://www.getplyo.fr"
+  },
   "screenPlaceholders": 8,
   "status": "detailled",
   "facts": [
