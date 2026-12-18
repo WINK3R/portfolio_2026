@@ -31,7 +31,7 @@
       "poster": "/videos/plyo/plyo-scan-poster.jpg",
       "title": "Ajouter un jeu en le prenant en photo",
       "caption": "L'utilisateur photographie la boîte : le jeu est reconnu et ajouté à sa bibliothèque.",
-      "description": "L'utilisateur photographie une boîte ou toute une étagère. L'IA lit le titre écrit sur chaque boîte, puis je le rapproche de ma base de jeux, noms traduits compris. Il ne reste qu'à valider les jeux trouvés pour les ajouter à sa bibliothèque."
+      "description": "L'utilisateur photographie une boîte ou toute une étagère. L'IA lit le titre écrit sur chaque boîte, puis l'API le rapproche de ma base de jeux, noms traduits compris. Il ne reste qu'à valider les jeux trouvés pour les ajouter à sa bibliothèque."
     },
     {
       "src": "/videos/plyo/plyo-fiche-jeu.mp4",
@@ -230,8 +230,9 @@
       {
         "title": "Rendre le scan de boîte moins coûteux",
         "paragraphs": [
-          "Pour ajouter un jeu sans le chercher, l'utilisateur peut prendre en photo une boîte ou toute son étagère. Pendant mes essais en local, ma première approche cherchait à reconnaître chaque jeu à partir des visuels de sa boîte, c'est-à-dire ses illustrations et ses motifs. Cette détection coûtait cher, alors que chaque scan compte déjà dans le quota quotidien de Plyo IA et dans un plafond de dépense mensuel.",
-          "En regardant les boîtes, j'ai fait un constat simple : la grande majorité affiche son nom en gros sur le couvercle ou sur la tranche. J'ai donc changé de modèle et réécrit la consigne pour réduire le travail demandé à l'IA, avant la mise en production : elle lit uniquement le titre écrit sur chaque boîte et indique où se trouve la boîte sur la photo. Ce texte est ensuite rapproché de ma base de jeux, qui garde pour chaque jeu son nom d'origine, ses autres noms et ses noms traduits issus des éditions BoardGameGeek. Une boîte française comme « Les Aventuriers du Rail » retrouve ainsi « Ticket to Ride ».",
+          "Pour ajouter un jeu sans le chercher, l'utilisateur peut prendre en photo une boîte ou toute son étagère. Lors de mes essais en local, avant la première version publiée, j'ai d'abord demandé à l'IA de reconnaître chaque jeu à partir des visuels de sa boîte, c'est-à-dire ses illustrations et ses motifs. Cette approche coûtait cher, alors que chaque scan compte dans le quota quotidien de Plyo IA et dans un plafond de dépense mensuel.",
+          "En regardant les boîtes, j'ai fait un constat simple : la grande majorité affiche son nom en gros sur le couvercle ou sur la tranche. J'ai donc changé de modèle et de consigne. J'utilise Gemini 3.8 Flash, qui sait renvoyer la position de chaque boîte sur la photo, et je lui demande seulement de lire le titre écrit sur chaque boîte.",
+          "La correspondance avec le bon jeu se fait ensuite à deux niveaux. La consigne demande d'abord à Gemini de donner directement le titre BoardGameGeek lorsqu'il reconnaît une édition traduite : « Les Aventuriers du Rail » donne ainsi « Ticket to Ride ». L'API rapproche ensuite ce titre de ma base de jeux, qui garde pour chaque jeu son nom d'origine, ses autres noms et ses noms traduits issus des éditions BoardGameGeek.",
           "Cette approche a une limite : une boîte dont le nom est illisible, caché ou absent n'est pas reconnue. L'application affiche alors « Aucun jeu reconnu sur cette photo » et propose de reprendre la photo, et un titre lu qui ne correspond à aucun jeu est signalé comme introuvable dans le catalogue. Le scan du code-barres reste disponible pour ces cas."
         ],
         "diagram": {
@@ -243,7 +244,7 @@
             },
             {
               "title": "Lecture des titres",
-              "text": "L'IA lit seulement le nom écrit sur chaque boîte et la situe sur la photo, sans chercher à reconnaître les illustrations."
+              "text": "L'IA lit seulement le nom écrit sur chaque boîte et la situe sur la photo. Pour une édition traduite connue, elle donne directement le titre BoardGameGeek."
             },
             {
               "title": "Rapprochement",
