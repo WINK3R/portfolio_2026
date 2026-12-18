@@ -86,7 +86,6 @@ export function Footer() {
 
         <div className="flex flex-wrap items-center justify-between gap-3 py-5 text-xs font-medium text-black/45">
           <span>© {new Date().getFullYear()} Lucas Delanier</span>
-          <span>Portfolio réalisé avec Next.js</span>
         </div>
       </div>
 
