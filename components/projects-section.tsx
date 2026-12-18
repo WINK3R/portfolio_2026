@@ -66,7 +66,7 @@ export function ProjectsSection() {
       </h2>
 
       <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-        {allProjects.slice(0, 5).map((project, index) => (
+        {allProjects.map((project, index) => (
           <ProjectCard
             key={`${project.title}-${index}`}
             slug={project.slug}
