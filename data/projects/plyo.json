@@ -205,6 +205,36 @@
         ]
       },
       {
+        "title": "Rendre le scan de boîte moins coûteux",
+        "paragraphs": [
+          "Pour ajouter un jeu sans le chercher, l'utilisateur peut prendre en photo une boîte ou toute son étagère. Ma première approche cherchait à reconnaître chaque jeu à partir des visuels de sa boîte, c'est-à-dire ses illustrations et ses motifs. Cette détection coûtait cher, alors que chaque scan compte déjà dans le quota quotidien de Plyo IA et dans un plafond de dépense mensuel.",
+          "En regardant les boîtes, j'ai fait un constat simple : la grande majorité affiche son nom en gros sur le couvercle ou sur la tranche. J'ai donc réduit le travail demandé à l'IA : elle lit uniquement le titre écrit sur chaque boîte et indique où se trouve la boîte sur la photo. Ce texte est ensuite rapproché de ma base de jeux, qui garde pour chaque jeu son nom d'origine, ses autres noms et ses noms traduits issus des éditions BoardGameGeek. Une boîte française comme « Les Aventuriers du Rail » retrouve ainsi « Ticket to Ride ».",
+          "Cette approche a une limite : une boîte dont le nom est illisible, caché ou absent n'est pas reconnue. L'application affiche alors « Aucun jeu reconnu sur cette photo » et propose de reprendre la photo, et un titre lu qui ne correspond à aucun jeu est signalé comme introuvable dans le catalogue. Le scan du code-barres reste disponible pour ces cas."
+        ],
+        "diagram": {
+          "title": "De la photo à la bibliothèque",
+          "steps": [
+            {
+              "title": "Photo",
+              "text": "L'utilisateur photographie une boîte ou une étagère. Le scan est d'abord compté dans son quota Plyo IA."
+            },
+            {
+              "title": "Lecture des titres",
+              "text": "L'IA lit seulement le nom écrit sur chaque boîte et la situe sur la photo, sans chercher à reconnaître les illustrations."
+            },
+            {
+              "title": "Rapprochement",
+              "text": "Chaque titre lu est cherché dans ma base, parmi les noms d'origine, les autres noms et les noms traduits des jeux."
+            },
+            {
+              "title": "Validation",
+              "text": "L'utilisateur voit les jeux trouvés, retire ceux qui ne conviennent pas et ajoute les autres à sa bibliothèque."
+            }
+          ],
+          "caption": "Schéma simplifié. Lire un titre suffit pour la plupart des boîtes, et la base de jeux fait le reste."
+        }
+      },
+      {
         "title": "Développer l'API",
         "paragraphs": [
           "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth.",
@@ -382,6 +412,12 @@
         "paragraphs": [
           "L'assistant de programmation m'a permis d'avancer vite sur un périmètre très large pour une seule personne. En contrepartie, il demande une vraie discipline : relire chaque modification, comprendre ce qui est intégré et rester capable d'expliquer chaque choix. C'est ce qui me permet aujourd'hui de maintenir et de faire évoluer l'ensemble du code.",
           "Je retiens aussi que le rythme de livraison doit rester compatible avec la qualité. Les tests automatisés et la CI ont été indispensables pour publier souvent sans casser l'existant."
+        ]
+      },
+      {
+        "title": "Choisir la solution la plus simple qui suffit",
+        "paragraphs": [
+          "Le scan de boîte m'a appris à repartir de l'usage réel avant de complexifier : lire le nom écrit sur la boîte suffit dans la grande majorité des cas, pour un coût bien plus faible que reconnaître ses visuels."
         ]
       }
     ]
