@@ -38,19 +38,19 @@
       }
     ],
     "news": {
-      "title": "Le contrôle d'accès reste le premier risque des applications web",
-      "date": "11 novembre 2025",
+      "title": "Les API qui ne vérifient les droits que côté client restent une faille majeure",
+      "date": "11 février 2026",
       "source": {
-        "label": "The Register, OWASP Top 10: Broken access control still tops app security list",
-        "href": "https://www.theregister.com/2025/11/11/new_owasp_top_ten_broken/"
+        "label": "42Crunch, 42Crunch Publishes State of API Security 2026",
+        "href": "https://42crunch.com/news/42crunch-publishes-state-of-api-security-2026.html"
       },
       "summary": [
-        "L'OWASP, la fondation de référence sur la sécurité des applications, a publié l'édition 2025 de son classement des dix principaux risques, la première depuis 2021. Le contrôle d'accès défaillant conserve la première place.",
-        "Cette catégorie regroupe par exemple les API qui oublient de vérifier les droits ou les pages privilégiées accessibles en devinant leur adresse. Le conseil principal de l'OWASP est de tout refuser par défaut, sauf pour les ressources publiques."
+        "L'entreprise de sécurité 42Crunch a publié son rapport « State of API Security 2026 ». Il s'appuie sur plus de 200 vulnérabilités d'API réelles signalées dans le monde en 2024 et 2025.",
+        "L'absence d'authentification représente 17 % des vulnérabilités relevées. C'est la faille la plus souvent signalée en 2025, surtout dans des API qui ne contrôlent l'accès que dans l'interface ou l'application cliente, et pas sur le serveur. Près de 20 % des cas analysés reposent sur cette confiance accordée au client. Le rapport rappelle aussi que les défauts d'autorisation restent une cause majeure de fuites de données."
       ],
       "link": [
         "Cette actualité rejoint la principale difficulté de mon projet PMT : être connecté ne suffit pas pour avoir le droit d'agir sur une ressource. La vérification doit se faire côté serveur, en fonction de l'appartenance à l'espace et du rôle.",
-        "Je retrouve le même besoin chez Cikaba, où certaines ressources envoyées au front-end dépendent des autorisations de l'utilisateur. C'est pour cette raison que la sécurité des accès figure en tête de mon plan de progression."
+        "Sur Plyo, j'applique la même règle : les droits sont vérifiés par l'API, et pas seulement dans l'application. Je retrouve ce besoin chez Cikaba, où certaines ressources envoyées au front-end dépendent des autorisations de l'utilisateur. C'est pour cette raison que la sécurité des accès figure en tête de mon plan de progression."
       ]
     },
     "proof": {
