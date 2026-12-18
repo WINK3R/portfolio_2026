@@ -249,8 +249,64 @@
       {
         "title": "Développer l'API",
         "paragraphs": [
-          "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth.",
-          "Les parties en direct utilisent des WebSockets avec Socket.IO : chaque joueur qui rejoint la table suit les scores de l'hôte en temps réel."
+          "L'API est écrite avec NestJS et organisée en modules : catalogue, collection, parties, amis, foyers, feuilles de score, abonnements. Les données sont modélisées avec Drizzle sur PostgreSQL, hébergé chez Neon en production, et l'authentification repose sur Better Auth."
+        ]
+      },
+      {
+        "title": "Synchroniser les parties en direct avec les WebSockets",
+        "paragraphs": [
+          "Pendant une partie en direct, l'hôte peut inviter la table avec un QR code : chaque joueur le scanne, rejoint la partie avec son propre compte et note ses scores depuis son téléphone. La première version suivait la partie en interrogeant l'API toutes les 3 secondes. Cela fonctionnait, mais chaque téléphone envoyait des requêtes en continu, même quand rien ne changeait, et un score pouvait mettre jusqu'à 3 secondes à apparaître chez les autres.",
+          "J'ai donc ajouté une connexion WebSocket avec Socket.IO. À l'ouverture, l'API vérifie la session de l'utilisateur avec le même cookie que pour les appels REST, et refuse les connexions venant d'une page web inconnue. Le téléphone demande ensuite à suivre une table ; l'API vérifie qu'il en est l'hôte ou un membre, puis le place dans la « salle » de cette table. À chaque écriture, l'API envoie à cette salle un simple signal qui dit ce qui a changé : les scores, les joueurs, ou la fin de la partie. Les téléphones relisent alors l'état par l'API. Les écritures restent donc en REST, et le WebSocket ne sert qu'à prévenir.",
+          "Je n'ai pas supprimé les requêtes répétées : elles restent en secours, toutes les 30 secondes quand le WebSocket est connecté et toutes les 3 secondes quand il ne l'est pas. Après une coupure réseau, l'application se reconnecte, suit de nouveau ses tables et relit tout ce qui est affiché, car des signaux ont pu être manqués. Enfin, une table sans nouvelle de l'hôte pendant 6 heures est fermée définitivement, pour qu'un ancien QR code ne permette plus de la rejoindre."
+        ],
+        "diagram": {
+          "title": "Un score saisi pendant une partie en direct",
+          "steps": [
+            {
+              "title": "Connexion",
+              "text": "Le téléphone ouvre un WebSocket. L'API vérifie la session avec le cookie de connexion, puis l'appareil suit la table s'il en est l'hôte ou un membre."
+            },
+            {
+              "title": "Saisie",
+              "text": "Un joueur ajoute des points. L'écriture part en REST et l'API l'enregistre en base."
+            },
+            {
+              "title": "Signal",
+              "text": "L'API envoie « table:changed » à la salle de la table, en précisant ce qui a changé."
+            },
+            {
+              "title": "Mise à jour",
+              "text": "Chaque téléphone de la table relit l'état par l'API et affiche le nouveau score."
+            }
+          ],
+          "caption": "Schéma simplifié. Le WebSocket prévient, l'API reste la seule source de vérité."
+        },
+        "codeExcerpts": [
+          {
+            "title": "Extrait de code : prévenir la table sans transporter les données",
+            "source": "Plyo, apps/api/src/realtime/realtime.service.ts. Extrait raccourci, commentaires adaptés pour le portfolio.",
+            "lines": [
+              "export const tableRoom = (id: string) => `table:${id}`;",
+              "",
+              "// Après chaque écriture REST, on prévient ceux qui suivent la table.",
+              "// Ils relisent ensuite l'état par l'API.",
+              "tableChanged(id: string, change: 'state' | 'members' | 'closed') {",
+              "  this.emit(tableRoom(id), 'table:changed', { id, change });",
+              "}",
+              "private emit(room: string, event: string, payload: object) {",
+              "  if (!this.server) return;",
+              "  try {",
+              "    this.server.to(room).emit(event, payload);",
+              "  } catch (error) {",
+              "    // Jamais bloquant : les clients relisent de toute façon en repli.",
+              "  }",
+              "}"
+            ],
+            "explanation": [
+              "Le signal ne contient que l'identifiant de la table et le type de changement. Les données passent toujours par l'API, avec ses contrôles d'accès, ce qui évite d'avoir deux chemins à sécuriser.",
+              "La contrepartie est une requête supplémentaire après chaque signal. Pour une table de quelques joueurs, ce coût est faible, et l'application reste correcte même si un signal se perd."
+            ]
+          }
         ]
       },
       {
