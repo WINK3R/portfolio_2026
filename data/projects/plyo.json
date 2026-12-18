@@ -205,6 +205,15 @@
           "Il couvre aussi la modération et la relation avec les utilisateurs : file des signalements, commentaires, filtre lexical, gestion des comptes, et réponse par e-mail aux retours reçus dans l'application. Un tableau de bord affiche les personnes connectées et les dernières parties, et des journaux suivent l'usage des fonctions d'IA, dont le coût dépend du nombre d'appels.",
           "L'accès est contrôlé côté serveur : chaque route d'administration vérifie que le compte figure dans une liste autorisée et que son adresse e-mail est vérifiée. Ces règles sont couvertes par des tests automatisés."
         ],
+        "images": [
+          {
+            "src": "/images/projects/plyo/plyo-admin.png",
+            "alt": "Tableau de bord du back-office de Plyo : utilisateurs inscrits, parties enregistrées, jeux en collection, modération et retours, avec un graphique de l'activité quotidienne sur 30 jours.",
+            "width": 1600,
+            "height": 965,
+            "caption": "Tableau de bord du back-office le 18 décembre 2026 : 486 utilisateurs inscrits, 11 472 parties enregistrées et 14 215 jeux en collection."
+          }
+        ],
         "diagram": {
           "title": "Ce que le back-office me permet de gérer",
           "parallel": true,
