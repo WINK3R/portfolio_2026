@@ -38,19 +38,19 @@
       }
     ],
     "news": {
-      "title": "Les API qui ne vérifient les droits que côté client restent une faille majeure",
-      "date": "11 février 2026",
+      "title": "NestJS 12 passe à l'ESM et à la validation par schéma",
+      "date": "27 août 2026",
       "source": {
-        "label": "42Crunch, 42Crunch Publishes State of API Security 2026",
-        "href": "https://42crunch.com/news/42crunch-publishes-state-of-api-security-2026.html"
+        "label": "NestJS, notes de version v12.0.0",
+        "href": "https://github.com/nestjs/nest/releases/tag/v12.0.0"
       },
       "summary": [
-        "L'entreprise de sécurité 42Crunch a publié son rapport « State of API Security 2026 ». Il s'appuie sur plus de 200 vulnérabilités d'API réelles signalées dans le monde en 2024 et 2025.",
-        "L'absence d'authentification représente 17 % des vulnérabilités relevées. C'est la faille la plus souvent signalée en 2025, surtout dans des API qui ne contrôlent l'accès que dans l'interface ou l'application cliente, et pas sur le serveur. Près de 20 % des cas analysés reposent sur cette confiance accordée au client. Le rapport rappelle aussi que les défauts d'autorisation restent une cause majeure de fuites de données."
+        "NestJS, l'un des principaux frameworks back-end de l'écosystème Node.js, est sorti en version 12. Ses paquets officiels sont désormais publiés en ESM, le format de modules standard de JavaScript. Grâce à la prise en charge de require(esm) par Node.js, la plupart des applications CommonJS existantes continuent de fonctionner sans réécriture.",
+        "Les décorateurs @Body, @Query et @Param acceptent maintenant une option schema, compatible avec les bibliothèques Standard Schema comme Zod, Valibot ou ArkType, et la validation de la configuration suit le même principe. L'outillage change aussi : une commande nest upgrade aide à passer de la version 11 à la 12, Vitest devient le lanceur de tests par défaut des projets ESM et oxlint remplace ESLint dans les projets générés. Cette version demande Node.js 20.19 ou 22.12 au minimum."
       ],
       "link": [
-        "Cette actualité rejoint la principale difficulté de mon projet PMT : être connecté ne suffit pas pour avoir le droit d'agir sur une ressource. La vérification doit se faire côté serveur, en fonction de l'appartenance à l'espace et du rôle.",
-        "Sur Plyo, j'applique la même règle : les droits sont vérifiés par l'API, et pas seulement dans l'application. Je retrouve ce besoin chez Cikaba, où certaines ressources envoyées au front-end dépendent des autorisations de l'utilisateur. C'est pour cette raison que la sécurité des accès figure en tête de mon plan de progression."
+        "L'API de Plyo utilise déjà NestJS 12, en ESM, avec Vitest pour les tests, oxlint pour le lint et des schémas Zod passés directement aux décorateurs @Body. C'est exactement la configuration que cette version met en avant.",
+        "La validation par schéma rejoint ce que je fais avec le package partagé du monorepo, dont les types et les schémas servent à la fois l'application et l'API. Je retiens aussi un point de vigilance : une montée de version majeure d'un framework doit d'abord passer sur une branche, avec la CI et les tests de bout en bout, avant d'aller en production."
       ]
     },
     "proof": {
