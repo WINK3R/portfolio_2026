@@ -1,5 +1,6 @@
 "use client";
 
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 type ProjectVideo = {
@@ -145,6 +146,15 @@ export function ProjectVideoCarousel({
             </svg>
           )}
         </button>
+        <button
+          type="button"
+          onClick={() => goTo(index - 1)}
+          aria-label="Vidéo précédente"
+          aria-hidden={index === 0}
+          className={`flex size-8 items-center justify-center rounded-full bg-white text-black ring-1 ring-black/10 transition hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black ${index === 0 ? "invisible" : ""}`}
+        >
+          <ChevronLeft className="size-4" aria-hidden="true" />
+        </button>
         <div className="flex items-center gap-1.5">
           {videos.map((video, i) => (
             <button
@@ -172,6 +182,15 @@ export function ProjectVideoCarousel({
             </button>
           ))}
         </div>
+        <button
+          type="button"
+          onClick={() => goTo(index + 1)}
+          aria-label="Vidéo suivante"
+          aria-hidden={index === count - 1}
+          className={`flex size-8 items-center justify-center rounded-full bg-white text-black ring-1 ring-black/10 transition hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black ${index === count - 1 ? "invisible" : ""}`}
+        >
+          <ChevronRight className="size-4" aria-hidden="true" />
+        </button>
       </div>
     </div>
   );
