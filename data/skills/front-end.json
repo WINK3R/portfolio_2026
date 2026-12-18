@@ -216,7 +216,7 @@
             {
               "title": "Des projets aux contextes différents",
               "paragraphs": [
-                "Le deuxième exemple de mise en pratique de cette compétence concerne les différents projets présentés dans mon portfolio, notamment Gliint, JustMusic, Canap, Squad et SFHelper.",
+                "Le deuxième exemple de mise en pratique de cette compétence concerne les différents projets présentés dans mon portfolio, notamment Plyo, Gliint, JustMusic, Canap, Squad et SFHelper.",
                 "Contrairement à mon portfolio personnel, qui poursuit essentiellement un objectif de présentation professionnelle, ces projets s'inscrivent dans des contextes différents et nécessitent des approches front-end adaptées à leurs fonctionnalités.",
                 "Selon le projet, l'interface peut prendre la forme d'une application web, d'une application mobile, d'un outil métier ou d'un support numérique destiné à présenter ou organiser certaines informations.",
                 "Cette diversité représente un aspect important de mon expérience, car elle m'a permis de comprendre qu'il n'existe pas une seule manière de développer une interface. Chaque produit possède ses propres contraintes, ses utilisateurs, ses objectifs et ses besoins en matière de navigation.",
@@ -275,7 +275,7 @@
             }
           ],
           "result": [
-            "Ces projets ont abouti à cinq interfaces aux usages différents. Gliint et SFHelper sont accessibles en ligne, JustMusic a été publiée sur le Google Play Store, Canap fonctionne comme application iOS et Squad est encore en développement.",
+            "Ces projets ont abouti à six interfaces aux usages différents. Plyo est publiée sur l'App Store et en bêta fermée sur Android, Gliint et SFHelper sont accessibles en ligne, JustMusic a été publiée sur le Google Play Store, Canap fonctionne comme application iOS et Squad est encore en développement.",
             "Les deux captures ci-dessous montrent ce que change le contexte : Gliint organise des indicateurs en grille pour une lecture rapide, tandis que SFHelper laisse presque tout l'écran au schéma de production et regroupe les totaux dans un panneau."
           ],
           "resultImages": [
@@ -299,6 +299,10 @@
             "Ces projets m'ont aussi fait travailler avec Flutter, Swift, React Native et Next.js. Je peux donc choisir une approche en fonction du support, plutôt que de reproduire uniquement ce que je connais dans Vue.js."
           ],
           "relatedItems": [
+            {
+              "label": "Plyo",
+              "href": "/projects/plyo"
+            },
             {
               "label": "Gliint",
               "href": "/projects/gliint"
@@ -414,6 +418,10 @@
     }
   },
   "relatedProjects": [
+    {
+      "label": "Plyo",
+      "href": "/projects/plyo"
+    },
     {
       "label": "Expérience Cikaba",
       "href": "/parcours/cikaba"

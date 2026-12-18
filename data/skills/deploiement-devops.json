@@ -438,6 +438,10 @@
   },
   "relatedProjects": [
     {
+      "label": "Plyo",
+      "href": "/projects/plyo"
+    },
+    {
       "label": "Expérience Cikaba",
       "href": "/parcours/cikaba"
     },

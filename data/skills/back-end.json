@@ -412,6 +412,10 @@
   },
   "relatedProjects": [
     {
+      "label": "Plyo",
+      "href": "/projects/plyo"
+    },
+    {
       "label": "PMT Project (Kanban)",
       "href": "/competences/back-end#anecdote-1"
     },
